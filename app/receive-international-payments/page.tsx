@@ -101,8 +101,8 @@ export default async function ReceiveInternationalPaymentsPage() {
           <p className="pa-intro">
             For most freelancers the cheapest way to receive international payments is a Wise
             account with US account details, where your country allows one: your client pays
-            you like a local supplier and Wise converts at the mid-market rate. Where Wise is
-            closed to residents, as in Pakistan and Bangladesh, Payoneer is the usual route at
+            you like a local supplier and Wise converts at the mid-market rate. Where Wise will
+            not hold money for residents, as in Pakistan and Bangladesh, Payoneer is the usual route at
             roughly 3.6% all in. In Nigeria and Brazil, local services such as Cleva and
             Higlobe come out cheaper than either. The choice matters more than it looks. The
             cost runs from a fraction of a percent to almost 9% of every invoice, and on $3,000 a
@@ -135,7 +135,7 @@ export default async function ReceiveInternationalPaymentsPage() {
             you the way they would pay a supplier down the road.
           </p>
           <p className={P}>
-            Where Wise is closed to residents, as in Pakistan and Bangladesh, Payoneer is usually
+            Where Wise will not hold money for residents, as in Pakistan and Bangladesh, Payoneer is usually
             what is left, and it costs more. Our model puts it at about 3.6% on a typical payment,
             and that figure rests on the middle of a range Payoneer publishes rather than a rate.
           </p>
