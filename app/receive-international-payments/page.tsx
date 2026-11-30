@@ -135,7 +135,7 @@ export default async function ReceiveInternationalPaymentsPage() {
             you the way they would pay a supplier down the road.
           </p>
           <p className={P}>
-            Where Wise is closed to residents, as in Pakistan and Bangladesh, Payoneer is usually
+            Where Wise will not hold money for residents, as in Pakistan and Bangladesh, Payoneer is usually
             what is left, and it costs more. Our model puts it at about 3.6% on a typical payment,
             and that figure rests on the middle of a range Payoneer publishes rather than a rate.
           </p>
