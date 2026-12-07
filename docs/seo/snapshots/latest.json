@@ -1,6 +1,6 @@
 {
  "base": "https://paidacross.com",
- "takenAt": "2026-11-16T14:23:52.792Z",
+ "takenAt": "2026-12-07T15:11:59.142Z",
  "paths": [
   "/",
   "/receive-international-payments",
@@ -37,7 +37,7 @@
  "pages": {
   "/": {
    "title": "Paid Across: what receiving USD really costs, by country",
-   "description": "What Wise, Payoneer, Western Union, PayPal and bank wire leave you after fees and the FX margin, in 17 countries. Live mid-market rates; nobody pays to rank.",
+   "description": "What Wise, Payoneer, Western Union, PayPal and bank wire leave you after fees and the FX margin, in 17 countries. Mid-market rates; nobody pays to rank.",
    "canonical": "https://paidacross.com",
    "robots": null,
    "og": {
@@ -265,8 +265,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 1004,
-   "mainTextHash": "e6284e87663f"
+   "wordCount": 1003,
+   "mainTextHash": "5b269e2023af"
   },
   "/receive-international-payments": {
    "title": "Receive international payments: real costs by country",
@@ -506,6 +506,11 @@
      "rel": null
     },
     {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
+     "rel": "noopener noreferrer"
+    },
+    {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
      "rel": "noopener noreferrer"
@@ -564,8 +569,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 2550,
-   "mainTextHash": "8b627e6c189d"
+   "wordCount": 2576,
+   "mainTextHash": "7b81a1b3cfa8"
   },
   "/pay-freelancers-internationally": {
    "title": "How to pay freelancers internationally: real costs",
@@ -825,7 +830,7 @@
    ],
    "status": 200,
    "wordCount": 1142,
-   "mainTextHash": "631a89f06e77"
+   "mainTextHash": "b469a188e9c7"
   },
   "/freelancer-payment-cost-index": {
    "title": "Freelancer payment cost index: 17 countries (Oct 2026)",
@@ -1214,6 +1219,11 @@
      "rel": null
     },
     {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
+     "rel": "noopener noreferrer"
+    },
+    {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
      "rel": "noopener noreferrer"
@@ -1287,8 +1297,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 1069,
-   "mainTextHash": "4654349f3748"
+   "wordCount": 1101,
+   "mainTextHash": "29488703f83f"
   },
   "/about/author": {
    "title": "About the author: George I. | Paid Across",
@@ -1378,6 +1388,11 @@
      "rel": null
     },
     {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
+     "rel": "noopener noreferrer"
+    },
+    {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
      "rel": "noopener noreferrer"
@@ -1435,24 +1450,24 @@
    "imgs": [],
    "tables": [],
    "status": 200,
-   "wordCount": 451,
-   "mainTextHash": "104950a2a5dc"
+   "wordCount": 479,
+   "mainTextHash": "d53a7342c5e0"
   },
   "/receive/usd-to-pkr": {
    "title": "Receive USD in Pakistan: real costs compared 2026 | Paid Across",
-   "description": "Compare the real cost of receiving USD in Pakistan. Payoneer runs about 3.6% all in. PayPal and Wise cannot receive. Live FX rates and a worked example.",
+   "description": "Compare the real cost of receiving USD in Pakistan. Payoneer runs about 2.2% to 5% all in. PayPal cannot receive, and Wise cannot hold money for residents.",
    "canonical": "https://paidacross.com/receive/usd-to-pkr",
    "robots": null,
    "og": {
     "og:title": "Receive USD in Pakistan: real costs compared 2026",
-    "og:description": "Compare the real cost of receiving USD in Pakistan. Payoneer runs about 3.6% all in. PayPal and Wise cannot receive. Live FX rates and a worked example.",
+    "og:description": "Compare the real cost of receiving USD in Pakistan. Payoneer runs about 2.2% to 5% all in. PayPal cannot receive, and Wise cannot hold money for residents.",
     "og:url": "https://paidacross.com/receive/usd-to-pkr",
     "og:type": "article"
    },
    "twitter": {
     "twitter:card": "summary_large_image",
     "twitter:title": "Receive USD in Pakistan: real costs compared 2026",
-    "twitter:description": "Compare the real cost of receiving USD in Pakistan. Payoneer runs about 3.6% all in. PayPal and Wise cannot receive. Live FX rates and a worked example."
+    "twitter:description": "Compare the real cost of receiving USD in Pakistan. Payoneer runs about 2.2% to 5% all in. PayPal cannot receive, and Wise cannot hold money for residents."
    },
    "jsonld": [
     {
@@ -1483,7 +1498,7 @@
        "@id": "https://paidacross.com/receive/usd-to-pkr#article",
        "headline": "How to receive USD in Pakistan: fees, FX spread, and what you actually net",
        "datePublished": "2026-06-03T00:00:00+00:00",
-       "dateModified": "2026-11-12T00:00:00+00:00",
+       "dateModified": "2026-11-30T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-pkr",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -1553,7 +1568,7 @@
          "name": "What is the cheapest way to receive USD in Pakistan?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "For Pakistani residents, Payoneer is still the most practical option, at roughly 3.6% all in on our model: a 1% receiving fee plus 2.6% on the withdrawal. Be aware that second number is our estimate, not a quote. Payoneer publishes a range of 1.2% to 4% for a withdrawal involving conversion and does not say where the rupee sits in it, so we model the midpoint and flag it. You can measure your own figure. Payoneer shows the fees for each withdrawal on the withdrawal summary page, but the rate matters as much, so multiply the dollars you are withdrawing by the mid-market USD to PKR rate at that moment and compare the result with the rupees that arrive. The gap, as a share of the mid-market figure, is what the withdrawal cost you, fees and rate together. Do not plan on Wise as a cheaper workaround for client invoices: Wise says it cannot send to a business account in Pakistan, and a PKR transfer must go to a private individual. If you earn on Upwork specifically, price its own Direct to Local Bank withdrawal before defaulting to Payoneer: it pays PKR into a Pakistani bank account for a flat fee widely reported at $0.99, arriving within about four business days. We could not open Upwork's own fee page to confirm that figure. The catch is the rate, not the fee: Upwork states that its payment partners set the exchange rate and may add a markup, and it does not publish what that markup is, so a $0.99 flat fee on its own does not make this cheaper than Payoneer. Compare the PKR figure Upwork quotes you against the mid-market rate on the day, and if you claim the 0.25% PSEB rate, ask your bank how a Direct to Local Bank deposit is classified before switching."
+          "text": "For Pakistani residents, Payoneer is still the most practical option, at roughly 3.6% all in on our model: a 1% receiving fee plus 2.6% on the withdrawal. Be aware that second number is our estimate, not a quote. Payoneer publishes a range of 1.2% to 4% for a withdrawal involving conversion and does not say where the rupee sits in it, so we model the midpoint and flag it. You can measure your own figure. Payoneer shows the fees for each withdrawal on the withdrawal summary page, but the rate matters as much, so multiply the dollars you are withdrawing by the mid-market USD to PKR rate at that moment and compare the result with the rupees that arrive. The gap, as a share of the mid-market figure, is what the withdrawal cost you, fees and rate together. Do not plan on Wise as a cheaper workaround for client invoices: Wise says it cannot send to a business account in Pakistan, and a PKR transfer must go to a private individual. If you earn on Upwork specifically, price its own Direct to Local Bank withdrawal before defaulting to Payoneer: it pays PKR into a Pakistani bank account for a flat fee that Upwork's own help centre lists as $0.99 per transfer, and third-party guides say it arrives within about four business days. Upwork also offers a Direct to Wallet option for Pakistan. Pakistani tech press reported in November 2026 that it pays to wallets including JazzCash and Easypaisa and that the in-app screen shows a flat $1.99 per withdrawal, a figure we could not confirm from Upwork, so check what your own Upwork account shows before using it. The catch is the rate, not the fee: Upwork states that its payment partners set the exchange rate and may add a markup, and it does not publish what that markup is, so a $0.99 flat fee on its own does not make this cheaper than Payoneer. Compare the PKR figure Upwork quotes you against the mid-market rate on the day, and if you claim the 0.25% PSEB rate, ask your bank how a Direct to Local Bank or wallet deposit is classified before switching."
          }
         },
         {
@@ -1561,7 +1576,7 @@
          "name": "How long does it take to receive international payments in Pakistan?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Payoneer to a local PKR bank account: within minutes via the real-time HBL or Meezan Bank app integrations. For a standard bank withdrawal Payoneer gives two figures: its withdrawals page says one to three business days, and its help centre says most withdrawals land the same day and some take up to 2 business days once you receive the withdrawal confirmation email, which gives a more exact arrival time. Neither is specific to Pakistan, so treat them as indicative. Payoneer balance to balance is near-instant. Western Union bank deposit: Western Union lists transfers from the US to Pakistani bank accounts as real time for major banks such as HBL and National Bank of Pakistan, though a name or account mismatch can delay it. SWIFT wire from a US bank to a Pakistani bank: 3 to 7 business days, sometimes longer if intermediate correspondent banks add delays. The Pakistan banking system adds no unusual delays compared to other developing-country corridors."
+          "text": "Payoneer to a local PKR bank account: within minutes via the real-time HBL or Meezan Bank app integrations. For a standard bank withdrawal Payoneer gives two figures: its withdrawals page says one to three business days, and its help centre says most withdrawals land the same day and some take up to 2 business days once you receive the withdrawal confirmation email, which gives a more exact arrival time. Neither is specific to Pakistan, so treat them as indicative. Payoneer balance to balance is near-instant. Western Union bank deposit: its US page for Pakistan gives no delivery time for a bank deposit and says the date the money will be available is shown on your receipt. Its Australian page says transfers to banks such as HBL, National Bank of Pakistan and Meezan Bank can happen in real time, and that a name or account mismatch can delay delivery, but that page is for sending from Australia, so treat real time from the US as possible rather than promised. SWIFT wire from a US bank to a Pakistani bank: 3 to 7 business days, sometimes longer if intermediate correspondent banks add delays. The Pakistan banking system adds no unusual delays compared to other developing-country corridors."
          }
         },
         {
@@ -1705,6 +1720,11 @@
     {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
      "rel": "noopener noreferrer"
     },
     {
@@ -1859,24 +1879,24 @@
     }
    ],
    "status": 200,
-   "wordCount": 3209,
-   "mainTextHash": "4fdc36666b66"
+   "wordCount": 3380,
+   "mainTextHash": "0b0e1a9e9ace"
   },
   "/receive/usd-to-bdt": {
    "title": "Receive USD in Bangladesh: fees compared 2026 | Paid Across",
-   "description": "Receive USD in Bangladesh as a freelancer: Payoneer runs about 2 to 5% all in, PayPal cannot receive, and we explain the Payoneer to bKash step. Live FX.",
+   "description": "Receive USD in Bangladesh as a freelancer: Payoneer runs about 2.2% to 5% all in, PayPal cannot receive, and we explain the Payoneer to bKash step. FX rates.",
    "canonical": "https://paidacross.com/receive/usd-to-bdt",
    "robots": null,
    "og": {
     "og:title": "Receive USD in Bangladesh: fees compared 2026",
-    "og:description": "Receive USD in Bangladesh as a freelancer: Payoneer runs about 2 to 5% all in, PayPal cannot receive, and we explain the Payoneer to bKash step. Live FX.",
+    "og:description": "Receive USD in Bangladesh as a freelancer: Payoneer runs about 2.2% to 5% all in, PayPal cannot receive, and we explain the Payoneer to bKash step. FX rates.",
     "og:url": "https://paidacross.com/receive/usd-to-bdt",
     "og:type": "article"
    },
    "twitter": {
     "twitter:card": "summary_large_image",
     "twitter:title": "Receive USD in Bangladesh: fees compared 2026",
-    "twitter:description": "Receive USD in Bangladesh as a freelancer: Payoneer runs about 2 to 5% all in, PayPal cannot receive, and we explain the Payoneer to bKash step. Live FX."
+    "twitter:description": "Receive USD in Bangladesh as a freelancer: Payoneer runs about 2.2% to 5% all in, PayPal cannot receive, and we explain the Payoneer to bKash step. FX rates."
    },
    "jsonld": [
     {
@@ -1907,7 +1927,7 @@
        "@id": "https://paidacross.com/receive/usd-to-bdt#article",
        "headline": "How to receive USD in Bangladesh: fees, FX spread, and what you actually net",
        "datePublished": "2026-06-04T00:00:00+00:00",
-       "dateModified": "2026-11-12T00:00:00+00:00",
+       "dateModified": "2026-11-24T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-bdt",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -1969,7 +1989,7 @@
          "name": "Does the 2.5% remittance incentive apply to freelancing?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No. The widely-known 2.5% government cash incentive is the Wage-Earner Remittance scheme for overseas Bangladeshis sending personal remittances home: it does not apply to freelance or IT earnings. Freelancers fall under a separate export cash incentive: Bangladesh Bank confirmed unchanged rates for FY2026-27 (covering earnings from 1 July 2026 to 30 June 2027) at 2.5% for individual freelancers and 6% for registered software/ITES firms. This incentive is only claimable via proper banking channels with a FIRC. Payoneer-to-bKash withdrawals do not qualify, and bKash's own Payoneer page states that the government's 2.5% incentive does not apply to that service. A Bangladesh Bank circular dated 22 July 2026 restates the rules letting mobile financial service and payment service providers bring in freelancers' earnings and lets banks accept platform statements as evidence of foreign income, but the circular says nothing about the cash incentive, so treat the bank route as the only one we can confirm qualifies. Importantly, these incentives are expected to be phased out around Bangladesh's LDC graduation to comply with WTO rules. That graduation had been due on 24 November 2026. The UN Committee for Development Policy concluded that an extension would be appropriate provided Bangladesh makes significant progress on domestic reforms, on 21 July 2026 the UN Economic and Social Council took note of that, and on 29 October 2026 the UN General Assembly adopted a resolution extending Bangladesh's preparatory period. The UN's LDC portal now gives the graduation date as 24 November 2029. Verify the current rate and eligibility before relying on it."
+          "text": "No. The widely-known 2.5% government cash incentive is the Wage-Earner Remittance scheme for overseas Bangladeshis sending personal remittances home: it does not apply to freelance or IT earnings. Freelancers fall under a separate export cash incentive: Bangladesh Bank confirmed unchanged rates for FY2026-27 (covering earnings from 1 July 2026 to 30 June 2027) at 2.5% for individual freelancers and 6% for registered software/ITES firms. This incentive is only claimable via proper banking channels with a FIRC. Payoneer-to-bKash withdrawals do not qualify, and bKash's own Payoneer page states that the government's 2.5% incentive does not apply to that service. A Bangladesh Bank circular dated 22 July 2026 restates the rules letting mobile financial service and payment service providers bring in freelancers' earnings and lets banks accept platform statements as evidence of foreign income, but the circular says nothing about the cash incentive, so treat the bank route as the only one we can confirm qualifies. Importantly, these incentives are expected to be phased out around Bangladesh's LDC graduation to comply with WTO rules. That graduation had been due on 24 November 2026. The UN Committee for Development Policy concluded that an extension would be appropriate provided Bangladesh makes significant progress on domestic reforms, on 21 July 2026 the UN Economic and Social Council took note of that and recommended that the General Assembly take the final decision, and on 29 October 2026 the UN General Assembly adopted a resolution extending Bangladesh's preparatory period. Press reports of the decision put the new graduation date at 24 November 2029. Verify the current rate and eligibility before relying on it."
          }
         },
         {
@@ -1993,7 +2013,7 @@
          "name": "Do I have to pay income tax on foreign freelance earnings?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "IT and ITES freelance and business income is income-tax exempt through 30 June 2027 under the Finance Act 2024 / Income Tax Act 2023, Schedule 6. This exemption has two conditions: (a) filing an income tax return even if no tax is owed, and (b) operating cashless: all business income, expenses, and investments must move through bank transfer. Important: this covers independent freelance and business income from IT/ITES work; it does NOT apply to a salaried remote employee of a foreign employer. Rules change with each annual Finance Act. The Finance Act 2026 took effect on 1 July 2026 and, on the reporting we can see, left the 30 June 2027 end date in place; confirm the position for your own filing year. Consult a Bangladeshi tax professional; this site covers transfer fees, not tax."
+          "text": "Probably not, if you work as an independent freelancer and meet the condition attached to the exemption. The Income Tax Act 2023 exempts income from the businesses listed in paragraph 21 of Part 1 of its Sixth Schedule. The Finance Act 2026, in force from 1 July 2026, rewrote the freelancing entry in that list to read \"freelancing and content creation\", so the exemption is no longer limited to IT and ITES work. The condition attached to that paragraph, as rewritten earlier in 2026, is that all of the income from the business arrives by bank transfer. It does not mention mobile wallets such as bKash, so if some of your income reaches you that way, ask a tax adviser whether that puts the exemption at risk. The Finance Act 2026 did not change the period the paragraph covers, which tax guides give as income earned from 1 July 2024 to 30 June 2027. We could not open the paragraph's own wording to confirm that end date, so verify current before relying on it, and check whether a later Finance Act extends it. Tax guides also say to file a return and show the exempt income in it, even when no tax is due. Important: this covers independent freelance and business income; it does NOT apply to a salaried remote employee of a foreign employer. Consult a Bangladeshi tax professional; this site covers transfer fees, not tax."
          }
         },
         {
@@ -2162,6 +2182,11 @@
      "rel": "noopener noreferrer"
     },
     {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
+     "rel": "noopener noreferrer"
+    },
+    {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
      "rel": "noopener noreferrer"
@@ -2315,24 +2340,24 @@
     }
    ],
    "status": 200,
-   "wordCount": 4674,
-   "mainTextHash": "c86006cd9996"
+   "wordCount": 4860,
+   "mainTextHash": "0b9fbd5fb543"
   },
   "/receive/usd-to-ngn": {
    "title": "Receive USD in Nigeria: cheapest apps, 2026 | Paid Across",
-   "description": "The cheapest way to receive USD in Nigeria: Cleva costs about 0.5% on $1,000, Grey about 2.4%, Payoneer about 3.6%, and PayPal via Paga about 8%.",
+   "description": "Cheapest way to receive USD in Nigeria: Cleva's published fees are about 0.5% on $1,000. Grey is about 2.4%, Payoneer 3.6%, PayPal via Paga 8% (our estimates).",
    "canonical": "https://paidacross.com/receive/usd-to-ngn",
    "robots": null,
    "og": {
     "og:title": "Receive USD in Nigeria: cheapest apps, 2026",
-    "og:description": "The cheapest way to receive USD in Nigeria: Cleva costs about 0.5% on $1,000, Grey about 2.4%, Payoneer about 3.6%, and PayPal via Paga about 8%.",
+    "og:description": "Cheapest way to receive USD in Nigeria: Cleva's published fees are about 0.5% on $1,000. Grey is about 2.4%, Payoneer 3.6%, PayPal via Paga 8% (our estimates).",
     "og:url": "https://paidacross.com/receive/usd-to-ngn",
     "og:type": "article"
    },
    "twitter": {
     "twitter:card": "summary_large_image",
     "twitter:title": "Receive USD in Nigeria: cheapest apps, 2026",
-    "twitter:description": "The cheapest way to receive USD in Nigeria: Cleva costs about 0.5% on $1,000, Grey about 2.4%, Payoneer about 3.6%, and PayPal via Paga about 8%."
+    "twitter:description": "Cheapest way to receive USD in Nigeria: Cleva's published fees are about 0.5% on $1,000. Grey is about 2.4%, Payoneer 3.6%, PayPal via Paga 8% (our estimates)."
    },
    "jsonld": [
     {
@@ -2363,7 +2388,7 @@
        "@id": "https://paidacross.com/receive/usd-to-ngn#article",
        "headline": "How to receive USD in Nigeria: fees, FX spread, and what you actually net",
        "datePublished": "2026-06-14T00:00:00+00:00",
-       "dateModified": "2026-11-11T00:00:00+00:00",
+       "dateModified": "2026-11-25T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-ngn",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -2417,7 +2442,7 @@
          "name": "What is the cheapest way to receive USD in Nigeria?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Cleva is the cheapest option we can fully price. Since 7 August 2026 it charges 0.8% on an ACH deposit, at least $2 and at most $5, then converts with no separate fee at a rate Cleva says carries no conversion markup, so roughly 0.5% on $1,000. Raenest charges $2 per ACH deposit under $500 and $4 at $500 or more, but it no longer publishes its USD to NGN conversion fee, so we cannot give its total cost. Check the fee on its conversion screen. LemFi charges no flat or percentage fee, but its UK terms say the exchange rate carries a mark-up on the wholesale rate, and it does not publish the size of any mark-up, which is why we no longer rank it in the table above at all. Compare the rate it quotes in the app against a mid-market reference before assuming it wins. Grey (0.8% deposit fee plus 1% conversion fee capped at $6, plus about 1% FX, roughly 2.4% all-in on $1,000) is more expensive but well-established and supports GBP and EUR too. Payoneer (1% plus a withdrawal conversion its fee schedule gives only as a 1.2% to 4% range, which we model at 2.6%) and PayPal via Paga (roughly 8% or more all-in) are significantly more expensive and should be reserved for situations where you have no other option."
+          "text": "Cleva is the cheapest option on published fees. Since 7 August 2026 it charges 0.8% on an ACH deposit, at least $2 and at most $5, and lists no separate conversion fee. A Cleva blog post says its rate carries no conversion markup, though its pricing page does not state the rate, so its fees come to roughly 0.5% on $1,000; check the naira amount in the app before converting. Raenest charges $2 per ACH deposit under $500 and $4 at $500 or more, but it no longer publishes its USD to NGN conversion fee, so we cannot give its total cost. Check the fee on its conversion screen. LemFi charges no flat or percentage fee, but its UK terms say the exchange rate carries a mark-up on the wholesale rate, and it does not publish the size of any mark-up, which is why we no longer rank it in the table above at all. Compare the rate it quotes in the app against a mid-market reference before assuming it wins. Grey (0.8% deposit fee plus 1% conversion fee capped at $6, plus about 1% FX, roughly 2.4% all-in on $1,000) is more expensive but well-established and supports GBP and EUR too. Payoneer (1% plus a withdrawal conversion its fee schedule gives only as a 1.2% to 4% range, which we model at 2.6%) and PayPal via Paga (roughly 8% or more all-in) are significantly more expensive and should be reserved for situations where you have no other option."
          }
         },
         {
@@ -2425,7 +2450,7 @@
          "name": "What ID do I need to open a virtual USD account in Nigeria?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A BVN (Bank Verification Number) is the gate for most of these apps, and it is the step people get stuck on. Cleva asks for your BVN at signup along with a government-issued ID (NIN, voter's card, international passport, or driver's licence) and a selfie. LemFi asks for your BVN and, for its Global USD account, specifically a Nigerian international passport plus a selfie, so the other ID types will not get you through there. Raenest asks Nigerian users for a BVN during verification, and when you open the USD account it also asks for proof that you earn in dollars: a signed contract, a bank or Raenest statement, or a platform certificate of earnings from Upwork or Fiverr. Grey accepts a driver's licence, national ID card, or international passport for KYC, and its help center says a BVN is required to create the naira account you withdraw into, so you need one either way, though sources differ on whether Grey demands it at the initial signup step. If you do not have a BVN yet, you do not need an existing bank account to get one: NIBSS describes enrolling at any branch of a bank where you have an account or intend to open one, but it is an in-person step because fingerprints and a photo are captured on the spot. Nigerians abroad can use the diaspora or non-resident BVN route instead. We could not open the Cleva, Grey, LemFi, Raenest, or NIBSS pages directly from our side, so confirm the current document list in the app before you start."
+          "text": "A BVN (Bank Verification Number) is the gate for most of these apps, and it is the step people get stuck on. Cleva asks for your BVN at signup along with a government-issued ID (NIN, voter's card, international passport, or driver's licence) and a selfie. LemFi is reported to ask for your BVN and, for its Global USD account, a Nigerian international passport plus a selfie. Its Nigeria terms, which we have read, say only that you must provide valid government-issued identification and pass a liveness check, so confirm in the app which ID LemFi will accept before you start. Raenest asks Nigerian users for a BVN during verification, and when you open the USD account it also asks for proof that you earn in dollars: a signed contract, a bank or Raenest statement, or a platform certificate of earnings from Upwork or Fiverr. Grey accepts a driver's licence, national ID card, or international passport for KYC, and its help center says a BVN is required to create the naira account you withdraw into, so you need one either way, though sources differ on whether Grey demands it at the initial signup step. If you do not have a BVN yet, you do not need an existing bank account to get one: NIBSS describes enrolling at any branch of a bank where you have an account or intend to open one, but it is an in-person step because fingerprints and a photo are captured on the spot. Nigerians abroad can use the diaspora or non-resident BVN route instead. We could not open the Cleva, Grey, Raenest, or NIBSS pages directly from our side, and LemFi's terms do not list its document requirements, so confirm the current document list in the app before you start."
          }
         },
         {
@@ -2441,7 +2466,7 @@
          "name": "What is the IMTO naira-only rule and does it affect me?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The CBN issued a circular on March 24, 2026 (effective May 1, 2026) requiring licensed International Money Transfer Operators (IMTOs) to pay all incoming remittances in naira only. Since 1 June 2026 the operative instrument is reported to be the fourth edition of the CBN Foreign Exchange Manual, which replaced the 2018 manual and folds the naira-only rule into the main framework. Two details are worth knowing: cash withdrawals against an inbound transfer are capped at the naira equivalent of $200, which changes nothing for a freelancer paid into an account, and the manual says ordinary domiciliary account holders have unfettered and unrestricted access to their funds, and that Form A is not mandatory for a remittance made from an ordinary domiciliary account. We have read the manual on cbn.gov.ng, and it is dated May 2026; the 1 June 2026 start date comes from press reports of its launch. This applies to Western Union, MoneyGram, and similar licensed IMTO operators. Whether it reaches a SWIFT wire into your own bank account is less clear. The circular is addressed to IMTOs, but the manual says all inbound foreign currency transfers are paid in naira or in any currency the CBN determines, so ask your bank whether a USD wire can land in your domiciliary account before relying on it. Raenest and Cleva have each announced a CBN IMTO licence, and LemFi is reported to operate under CBN approval, so the naira-only settlement rule technically covers them too, but in practice this changes nothing for freelancers because these platforms already convert and pay out in naira rather than USD cash. Your practical workflow is unaffected."
+          "text": "Licensed International Money Transfer Operators (IMTOs) have had to pay incoming remittances in naira only since the CBN's revised IMTO guidelines of January 2024, and a CBN circular of March 24, 2026 (effective May 1, 2026) added that every IMTO transaction must run through a naira settlement account at an authorised dealer bank in Nigeria. Since 1 June 2026 the operative instrument is reported to be the fourth edition of the CBN Foreign Exchange Manual, which replaced the 2018 manual and folds the naira-only rule into the main framework. Two details are worth knowing: cash withdrawals against an inbound transfer are capped at the naira equivalent of $200, which changes nothing for a freelancer paid into an account, and the manual says ordinary domiciliary account holders have unfettered and unrestricted access to their funds, and that Form A is not mandatory for a remittance made from an ordinary domiciliary account. We have read the manual on cbn.gov.ng, and it is dated May 2026; the 1 June 2026 start date comes from press reports of its launch. This applies to Western Union, MoneyGram, and similar licensed IMTO operators. Whether it reaches a SWIFT wire into your own bank account is less clear. The guidelines and the circular are addressed to IMTOs, but the manual says all inbound foreign currency transfers are paid in naira or in any currency the CBN determines, so ask your bank whether a USD wire can land in your domiciliary account before relying on it. Raenest and Cleva have each announced a CBN IMTO licence, Grey was reported in November 2026 to have received CBN approval to operate as an IMTO, and LemFi is reported to operate under CBN approval, so the naira-only settlement rule technically covers them too, but in practice this changes nothing for freelancers because these platforms already convert and pay out in naira rather than USD cash. Your practical workflow is unaffected."
          }
         },
         {
@@ -2449,7 +2474,7 @@
          "name": "How long does it take to receive USD in Nigeria?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Cleva: typically within 24 hours once the US ACH credit clears (the ACH from your client takes 1-2 business days on their side). Grey: typically 24 hours. LemFi: 1-2 business days. Raenest: typically 24 hours. Payoneer to local NGN bank: typically 1 to 3 business days on the Payoneer withdrawals page, and often the same day according to its help center once the withdrawal confirmation email arrives. Neither figure is specific to Nigeria. SWIFT bank wire: 2-5 business days. PayPal via Paga: Paga says withdrawals are usually processed instantly or within a few minutes, though PayPal may review a transaction, which can delay it."
+          "text": "Cleva: typically within 24 hours once the US ACH credit clears (the ACH from your client takes 1-2 business days on their side). Grey: typically 24 hours. LemFi: its Nigeria terms say US ACH payments are typically processed within 1 to 3 business days. Raenest: typically 24 hours. Payoneer to local NGN bank: typically 1 to 3 business days on the Payoneer withdrawals page, and often the same day according to its help center once the withdrawal confirmation email arrives. Neither figure is specific to Nigeria. SWIFT bank wire: 2-5 business days. PayPal via Paga: Paga says withdrawals are usually processed instantly or within a few minutes, though PayPal may review a transaction, which can delay it."
          }
         },
         {
@@ -2610,6 +2635,11 @@
     {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
      "rel": "noopener noreferrer"
     },
     {
@@ -2779,24 +2809,24 @@
     }
    ],
    "status": 200,
-   "wordCount": 4217,
-   "mainTextHash": "39f07fc05668"
+   "wordCount": 4470,
+   "mainTextHash": "b9de188ea584"
   },
   "/receive/usd-to-php": {
    "title": "How to receive USD in the Philippines, 2026 | Paid Across",
-   "description": "Getting paid in USD in the Philippines: Wise converts at the mid-market rate, GCash takes USD directly, and PayPal costs over 7%. Live FX comparison.",
+   "description": "Getting paid in USD in the Philippines: Wise converts at the mid-market rate, GCash takes USD directly, and PayPal costs over 7%. FX comparison.",
    "canonical": "https://paidacross.com/receive/usd-to-php",
    "robots": null,
    "og": {
     "og:title": "How to receive USD in the Philippines, 2026",
-    "og:description": "Getting paid in USD in the Philippines: Wise converts at the mid-market rate, GCash takes USD directly, and PayPal costs over 7%. Live FX comparison.",
+    "og:description": "Getting paid in USD in the Philippines: Wise converts at the mid-market rate, GCash takes USD directly, and PayPal costs over 7%. FX comparison.",
     "og:url": "https://paidacross.com/receive/usd-to-php",
     "og:type": "article"
    },
    "twitter": {
     "twitter:card": "summary_large_image",
     "twitter:title": "How to receive USD in the Philippines, 2026",
-    "twitter:description": "Getting paid in USD in the Philippines: Wise converts at the mid-market rate, GCash takes USD directly, and PayPal costs over 7%. Live FX comparison."
+    "twitter:description": "Getting paid in USD in the Philippines: Wise converts at the mid-market rate, GCash takes USD directly, and PayPal costs over 7%. FX comparison."
    },
    "jsonld": [
     {
@@ -2827,7 +2857,7 @@
        "@id": "https://paidacross.com/receive/usd-to-php#article",
        "headline": "How to receive USD in the Philippines: fees, FX spread, and what you actually net",
        "datePublished": "2026-07-05T00:00:00+00:00",
-       "dateModified": "2026-11-12T00:00:00+00:00",
+       "dateModified": "2026-11-27T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-php",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -2889,7 +2919,7 @@
          "name": "What is the cheapest way to receive USD in the Philippines?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Wise, for most people, most of the time. Free ACH receiving plus a conversion fee we model at about 0.65% (an estimate; Wise shows the exact fee first) at the true mid-market rate beats everything else we can verify on this corridor. The GCash Virtual US Account also receives ACH for free and might be comparable overall, but GCash does not publish its USD-to-PHP conversion spread, so we cannot rank it honestly; check the app's quoted rate against mid-market before converting. Payoneer runs roughly 3.6% all-in on our model (1% to receive plus a withdrawal conversion Payoneer publishes as 1.2% to 4%) and earns its keep mainly as the default platform payout. PayPal is the most expensive at roughly 7.3% on a $1,000 payment once the receiving fee and the 3% conversion fee stack. For a single large payment, a SWIFT wire into a bank USD account can be cheapest of all, since the flat fees stop mattering and you control when to convert."
+          "text": "Wise, for most people, most of the time. Free ACH receiving plus a conversion fee we model at about 0.65% (an estimate; Wise shows the exact fee first) at the true mid-market rate beats everything else we can verify on this corridor. The GCash Virtual US Account also receives ACH for free and might be comparable overall, but GCash does not publish its USD-to-PHP conversion spread, so we cannot rank it honestly; check the app's quoted rate against mid-market before converting. Payoneer runs roughly 3.6% all-in on our model (1% to receive under Payoneer's fee schedule, though its Philippines guide says an ACH payment from a US client is free, plus a withdrawal conversion the schedule publishes as 1.2% to 4%) and earns its keep mainly as the default platform payout. PayPal is the most expensive at roughly 7.3% on a $1,000 payment once the receiving fee and the 3% conversion fee stack. For a single large payment, a SWIFT wire into a bank USD account can be cheapest of all, since the flat fees stop mattering and you control when to convert."
          }
         },
         {
@@ -2905,7 +2935,7 @@
          "name": "How do I withdraw PayPal money to GCash, and what does it cost?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "PayPal and GCash have a direct link: connect your GCash account in PayPal, withdraw, and the money typically lands within 1-2 business days. Most of the cost sits earlier in the chain, where PayPal charges about 4.4% plus a fixed fee to receive a cross-border commercial payment and then charges a 3% currency conversion fee when converting USD to pesos, so roughly 7.3% of a $1,000 payment is gone before GCash is involved. GCash then charges its own cash-in fee, and it prices cash-ins differently depending on where the money comes from: a PayPal balance, a Payoneer balance, a linked bank account, and an over-the-counter partner are not on the same schedule. The free-up-to-PHP-8,000-a-month figure you will see repeated is attributed to the over-the-counter partner schedule in some places, to Payoneer specifically in others, and elsewhere is described as a flat 1% or as free outright. Those cannot all be right, we could not open GCash's help pages to settle it, and you should not assume it applies to a PayPal cash-in. For PayPal the commonly reported figure is about 1%, and the amounts users post for ordinary cash-ins match it. We could not open GCash's help pages to confirm it, and we could not pin down how the fee behaves on larger cash-ins, so plan on roughly 8% all-in for this route, treat the 1% as a guide rather than a promise, and check the fee the app quotes you at the withdrawal screen."
+          "text": "PayPal and GCash have a direct link, and you run it from the GCash app: link your PayPal account under Profile, then My Linked Accounts, and withdraw by tapping Cash In and choosing PayPal. PayPal says the minimum is 500 PHP and the money typically arrives within 2 hours to 3 calendar days. Most of the cost sits earlier in the chain, where PayPal charges about 4.4% plus a fixed fee to receive a cross-border commercial payment and then charges a 3% currency conversion fee when converting USD to pesos, so roughly 7.3% of a $1,000 payment is gone before GCash is involved. GCash then charges its own cash-in fee, and it prices cash-ins differently depending on where the money comes from: a PayPal balance, a Payoneer balance, a linked bank account, and an over-the-counter partner are not on the same schedule. The free-up-to-PHP-8,000-a-month figure you will see repeated is attributed to the over-the-counter partner schedule in some places, to Payoneer specifically in others, and elsewhere is described as a flat 1% or as free outright. Those cannot all be right, we could not open GCash's help pages to settle it, and you should not assume it applies to a PayPal cash-in. For PayPal the commonly reported figure is about 1%, and the amounts users post for ordinary cash-ins match it. We could not open GCash's help pages to confirm it, and we could not pin down how the fee behaves on larger cash-ins, so plan on roughly 8% all-in for this route, treat the 1% as a guide rather than a promise, and check the fee the app quotes you at the withdrawal screen."
          }
         },
         {
@@ -2913,7 +2943,7 @@
          "name": "Do I have to convert my dollars to pesos, or can I keep a USD account?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "You can keep dollars. The BSP imposes no mandatory conversion on inward remittances: banks offer USD savings accounts (FCDU accounts) at BDO, BPI, Metrobank, RCBC and others, and both Wise and GCash let you hold a USD balance and convert when you choose. Banks will ask the purpose of inbound commercial transfers (a one-line answer like \"payment for design services per contract\" is normal). Under the Anti-Money Laundering Act, a covered transaction is one above PHP 500,000 in a single banking day, and banks report those to the Anti-Money Laundering Council; the rule covers fund transfers, not just cash, and it is routine reporting rather than a restriction. The US$10,000 figure you may have seen elsewhere is a different rule: it is the threshold above which you must file a written declaration for foreign currency you physically carry into or out of the Philippines, not a wire transfer limit. Holding USD is genuinely useful if you have dollar expenses or simply do not like the current rate."
+          "text": "You can keep dollars. The BSP imposes no mandatory conversion on inward remittances: banks offer USD savings accounts (FCDU accounts) at BDO, BPI, Metrobank, RCBC and others, and both Wise and GCash let you hold a USD balance and convert when you choose. Banks will ask the purpose of inbound commercial transfers (a one-line answer like \"payment for design services per contract\" is normal). Under the Anti-Money Laundering Act, a covered transaction is a transaction in cash or other equivalent monetary instrument above PHP 500,000 within one banking day, and banks report those to the Anti-Money Laundering Council. That is the wording of the Act as amended in 2003, repeated in the BSP's 2011 anti-money laundering rules, whose list of monetary instruments does not name wire transfers. We could not open the current AMLC rules to confirm whether an inward wire counts, but either way it is routine reporting rather than a restriction. The US$10,000 figure you may have seen elsewhere is a different rule: it is the threshold above which you must file a written declaration for foreign currency you physically carry into or out of the Philippines, not a wire transfer limit. Holding USD is genuinely useful if you have dollar expenses or simply do not like the current rate."
          }
         },
         {
@@ -2945,7 +2975,7 @@
          "name": "Which IDs does Payoneer accept in the Philippines? Can I use my national ID or ePhilID?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Payoneer's three most recommended IDs in the Philippines are the PhilSys national ID, a passport with an MRZ code and a driver's license. For the national ID and the license it accepts only the physical PVC card, not the digital version. Send both sides of the license, and both sides of the national ID if it has information on the back. Its Philippines guide says only physical PVC cards are accepted for identity verification and does not mention the ePhilID by name, so a printed ePhilID or a screenshot may be rejected, and another ID from the list is the safer choice. It also accepts UMID, Postal ID, Voter's ID, OFW/OWWA ID, Seaman's Book or MARINA ID and an Alien Certificate of Registration, but not barangay residence cards, police clearances, student IDs or disability cards. For proof of address it takes a government ID of a different type from the one you verified with, a bank statement or utility bill issued in the last six months, a signed rental agreement or a barangay certificate, showing your full name and the exact address you entered at registration."
+          "text": "Payoneer's three most recommended IDs in the Philippines are the PhilSys national ID, a passport with an MRZ code and a driver's license. It accepts the license only as a physical PVC card, not the digital version. Send both sides of the license, and for the other accepted IDs listed below, both sides if there is information on both. Its Philippines guide says only physical PVC cards are accepted for identity verification and does not mention the ePhilID by name, so a printed ePhilID or a screenshot may be rejected, and another ID from the list is the safer choice. It also accepts UMID, Postal ID, Voter's ID, OFW/OWWA ID, Seaman's Book or MARINA ID and an Alien Certificate of Registration, but not barangay residence cards, police clearances, student IDs or disability cards. For proof of address it takes a government ID of a different type from the one you verified with, a bank statement or utility bill issued in the last six months, a signed rental agreement or a barangay certificate, showing your full name and the exact address you entered at registration."
          }
         },
         {
@@ -3087,6 +3117,11 @@
     {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
      "rel": "noopener noreferrer"
     },
     {
@@ -3274,8 +3309,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 5081,
-   "mainTextHash": "a47511a2a578"
+   "wordCount": 5360,
+   "mainTextHash": "484f0e193cae"
   },
   "/receive/usd-to-gel": {
    "title": "Receive USD in Georgia: hold dollars or lari? | Paid Across",
@@ -3322,7 +3357,7 @@
        "@id": "https://paidacross.com/receive/usd-to-gel#article",
        "headline": "How to receive USD in Georgia: holding dollars, converting to lari, and the 1% question",
        "datePublished": "2026-08-28T00:00:00+00:00",
-       "dateModified": "2026-11-13T00:00:00+00:00",
+       "dateModified": "2026-11-27T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-gel",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -3384,7 +3419,7 @@
          "name": "Is the money safe if I just leave dollars sitting in a Georgian bank?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Deposits in Georgian banks are covered by a deposit insurance scheme, and the reported ceiling was raised to 50,000 lari per depositor per bank from April 2026, up from 30,000. Two details matter if you are using a Georgian account as a dollar savings pot. The limit is per bank, so a balance above it is only as safe as the bank itself. And a foreign currency deposit is reported to be compensated in lari at the National Bank rate on the day of the insured event, not in dollars, so the cover is a lari amount even though your balance is in dollars. We could not open the deposit insurance agency to confirm either figure, so verify the current limit before you decide how much to leave in one place."
+          "text": "Deposits in Georgian banks are covered by the Deposit Insurance Agency, which insures up to 50,000 lari per depositor per bank, a ceiling reported to have been raised from 30,000 in April 2026. An order the Agency signed on 25 September 2026 raises it again, to 100,000 lari, from 1 January 2027. Two details matter if you are using a Georgian account as a dollar savings pot. The limit is per bank, so a balance above it is only as safe as the bank itself. And a foreign currency deposit is compensated in lari, at the National Bank rate on the day of the insured event, not in dollars, so the cover is a lari amount even though your balance is in dollars. Check the Agency's site for the current limit before you decide how much to leave in one place."
          }
         },
         {
@@ -3392,7 +3427,7 @@
          "name": "How is my USD income converted for the 1% tax?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "At the National Bank of Georgia official rate for the date each payment is received, calculated per payment rather than as one lump at year end. This is an accounting conversion and not a real one, which is the part that confuses people: you can declare and pay tax on a lari figure while the dollars are still sitting in your account untouched. If clients pay you several times in a month, each receipt is converted at that day's rate, so the arithmetic needs to match rather than use a monthly average. Declarations are filed monthly through rs.ge, and both the filing and the payment are due by the fifteenth of the following month. The usual advice we saw is that money landing in Wise, Payoneer or PayPal counts as received when it arrives there rather than when you move it to a Georgian bank, which would matter for the date you use, but we could not confirm that from the Revenue Service itself. The monthly filing and the fifteenth deadline are in Article 93 of the Tax Code, and the National Bank rate rule is in Article 73, in the English consolidated text we read, which dates from May 2023. We have not read the current version or any Revenue Service guidance on either, so confirm the current filing rules with an accountant rather than treating this as authoritative."
+          "text": "At the National Bank of Georgia official rate for the date each payment is received, calculated per payment rather than as one lump at year end. This is an accounting conversion and not a real one, which is the part that confuses people: you can declare and pay tax on a lari figure while the dollars are still sitting in your account untouched. If clients pay you several times in a month, each receipt is converted at that day's rate, so the arithmetic needs to match rather than use a monthly average. Declarations are filed monthly through rs.ge, and both the filing and the payment are due by the fifteenth of the following month. The usual advice we saw is that money landing in Wise, Payoneer or PayPal counts as received when it arrives there rather than when you move it to a Georgian bank, which would matter for the date you use, but we could not confirm that from the Revenue Service itself. The monthly filing and the fifteenth deadline are in Article 93 of the Tax Code, and the National Bank rate rule is in Article 73, which converts a foreign currency transaction at the National Bank's official rate for the transaction day. We read both in the English consolidated text on Matsne, Georgia's official legal database, as it stood in November 2026. We have not read any Revenue Service guidance on either, so confirm the current filing rules with an accountant rather than treating this as authoritative."
          }
         },
         {
@@ -3400,7 +3435,7 @@
          "name": "How much can I earn before I lose the 1% small business status?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The ceiling is 500,000 lari of gross income in a calendar year, set in the Tax Code. Cross it and the rate on your income goes to 3% from the month you crossed, for the remainder of that tax year. Cross it in each of two calendar years and Article 89 revokes Small Business Status from the start of the following year, which leaves you on the standard 20% personal income tax. Two things people miss. Registering as an Individual Entrepreneur does not by itself give you the 1% rate: Small Business Status is a separate application to the Revenue Service, and if you skip it you are simply an IE paying 20%. And the timing of that application matters. The rules changed in 2026, through a Ministry of Finance order on special tax regimes reported as published in February and effective in March, which reworked when status starts and how income earned before it starts is taxed, and which is reported to set a fifteen day window that is narrower than it sounds. It is reported to apply specifically to someone who already holds Micro Business status and then crosses 30,000 lari of combined turnover or starts using employee labour, not as a general deadline for anyone applying. Apply within fifteen days of crossing that threshold and the switch is reported to backdate to the crossing date. Miss it and Small Business Status is reported to apply only from the day you actually apply, with earlier income that year taxed at 20%. For everyone else the order looks favourable rather than restrictive, since status is now reported to start on the date you apply instead of the first of the following month. We read the ceiling, the 3% rule and the revocation rule in the Tax Code itself, in Articles 90 and 89 of an English consolidated text dating from May 2023, but have not read the current version, any Revenue Service guidance or the 2026 order, so verify the deadline and the current rules with a Georgian accountant before planning around them."
+          "text": "The ceiling is 500,000 lari of gross income in a calendar year, set in the Tax Code. Cross it and the rate on your income goes to 3% from the month you crossed, for the remainder of that tax year. Cross it in each of two calendar years and Article 89 revokes Small Business Status from the start of the following year, which leaves you on the standard 20% personal income tax. Two things people miss. Registering as an Individual Entrepreneur does not by itself give you the 1% rate: Small Business Status is a separate application to the Revenue Service, and if you skip it you are simply an IE paying 20%. And the timing of that application matters. The rules changed in 2026, through a Ministry of Finance order on special tax regimes reported as published in February and effective in March, which reworked when status starts and how income earned before it starts is taxed, and which is reported to set a fifteen day window that is narrower than it sounds. It is reported to apply specifically to someone who already holds Micro Business status and then crosses 30,000 lari of combined turnover or starts using employee labour, not as a general deadline for anyone applying. Apply within fifteen days of crossing that threshold and the switch is reported to backdate to the crossing date. Miss it and Small Business Status is reported to apply only from the day you actually apply, with earlier income that year taxed at 20%. For everyone else the order looks favourable rather than restrictive, since status is now reported to start on the date you apply instead of the first of the following month. We read the ceiling, the 3% rule and the revocation rule in the Tax Code itself, in Articles 88, 89 and 90 of the English consolidated text on Matsne as it stood in November 2026, but have not read any Revenue Service guidance or the 2026 order, so verify the deadline and the current rules with a Georgian accountant before planning around them."
          }
         },
         {
@@ -3440,7 +3475,7 @@
          "name": "How much cash can I bring into Georgia without declaring it?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The reported threshold is 30,000 lari or the equivalent in another currency, above which you must declare the money to customs when crossing the border, with penalties for failing to. This one is worth mentioning only because people find the figure and assume it is a limit on bank transfers. It is not. It applies to physical cash and other bearer instruments you carry across the border in person, and it has nothing whatsoever to do with a client wiring dollars into your account. There is no transfer ceiling of that kind in Georgia. We could not open the customs code itself, so treat the exact figure as one to verify if you are actually planning to travel with cash."
+          "text": "The Revenue Service says you must declare cash in lari or foreign currency, cheques and securities to customs when their total is more than 30,000 lari, or the equivalent in another currency, whether you are bringing them into Georgia or taking them out. Failing to declare is reported to lead to penalties, including confiscation of the cash. This one is worth mentioning only because people find the figure and assume it is a limit on bank transfers. It is not. It applies to cash and similar instruments you carry across the border in person, and it has nothing to do with a client wiring dollars into your account. We read the rule in an undated Revenue Service customs brochure for travellers rather than in the Customs Code itself, so check the current rule if you are actually planning to travel with cash."
          }
         }
        ]
@@ -3561,6 +3596,11 @@
     {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
      "rel": "noopener noreferrer"
     },
     {
@@ -3741,24 +3781,24 @@
     }
    ],
    "status": 200,
-   "wordCount": 4774,
-   "mainTextHash": "a28ac1ac23e5"
+   "wordCount": 5047,
+   "mainTextHash": "1f8db4463cad"
   },
   "/receive/usd-to-eur-portugal": {
    "title": "Receive USD in Portugal: cheapest way, 2026 | Paid Across",
-   "description": "The cheapest way to receive USD in Portugal. Wise and Revolut both work here, so the cost that matters is converting dollars to euros. Live FX comparison.",
+   "description": "The cheapest way to receive USD in Portugal. Wise and Revolut both work here, so the cost that matters is converting dollars to euros. FX comparison.",
    "canonical": "https://paidacross.com/receive/usd-to-eur-portugal",
    "robots": null,
    "og": {
     "og:title": "Receive USD in Portugal: cheapest way, 2026",
-    "og:description": "The cheapest way to receive USD in Portugal. Wise and Revolut both work here, so the cost that matters is converting dollars to euros. Live FX comparison.",
+    "og:description": "The cheapest way to receive USD in Portugal. Wise and Revolut both work here, so the cost that matters is converting dollars to euros. FX comparison.",
     "og:url": "https://paidacross.com/receive/usd-to-eur-portugal",
     "og:type": "article"
    },
    "twitter": {
     "twitter:card": "summary_large_image",
     "twitter:title": "Receive USD in Portugal: cheapest way, 2026",
-    "twitter:description": "The cheapest way to receive USD in Portugal. Wise and Revolut both work here, so the cost that matters is converting dollars to euros. Live FX comparison."
+    "twitter:description": "The cheapest way to receive USD in Portugal. Wise and Revolut both work here, so the cost that matters is converting dollars to euros. FX comparison."
    },
    "jsonld": [
     {
@@ -3789,7 +3829,7 @@
        "@id": "https://paidacross.com/receive/usd-to-eur-portugal#article",
        "headline": "How to receive USD in Portugal: conversion costs, invoicing, and what you actually keep",
        "datePublished": "2026-08-28T00:00:00+00:00",
-       "dateModified": "2026-11-14T00:00:00+00:00",
+       "dateModified": "2026-11-28T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-eur-portugal",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -3843,7 +3883,7 @@
          "name": "Wise or Revolut for receiving dollars in Portugal, which is actually cheaper?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "It depends on how much you convert and when, which is why nobody gives you a straight answer. Wise shows its fee before you confirm and converts at the real mid-market rate, and the fee moves with the size of the transfer and the route rather than with the day of the week: its US send page for Portugal shows 3.42 dollars on 1,000 dollars from a Wise balance and says you pay less on transfers over 25,000 dollars. We could not find in any Revolut source we could open what a Portugal-resident account pays to receive dollars, and Revolut prices the currency exchange separately: Standard users are reported to get a monthly allowance of exchange at the interbank rate, with a percentage charge above it and a further charge on weekend conversions. One modest invoice a month converted midweek, inside the allowance, may well come out cheaper on Revolut than on Wise, though we could not price it from Revolut's own pages. A freelancer converting several thousand euros a month blows through the allowance and pays the over-allowance rate on most of it, at which point Wise is usually cheaper and considerably more predictable. One caveat about our own table: it shows Revolut separately and does not rank it, because Revolut's receiving cost for a Portugal-resident account is not in any source we could open and the table cannot represent the allowance running out. That is a limitation of our sources, not a claim about Revolut. We could not open either provider's Portuguese pricing pages for this page, and Revolut's published numbers differ between its US and European entities, so check both in-app for a conversion of your actual size before committing. If you want one answer and no arithmetic, Wise is the safer default."
+          "text": "It depends on how much you convert and when, which is why nobody gives you a straight answer. Wise shows its fee before you confirm and converts at the real mid-market rate, and the fee moves with the size of the transfer and the route rather than with the day of the week: its US send page for Portugal shows 3.42 dollars on 1,000 dollars from a Wise balance and says you pay less on transfers over 25,000 dollars. We could not find in any Revolut source we could open what a Portugal-resident account pays to receive dollars, and Revolut prices the currency exchange separately: Standard users are reported to get a monthly allowance of exchange at the interbank rate, with a percentage charge above it and a further charge on weekend conversions. One modest invoice a month converted midweek, inside the allowance, may well come out cheaper on Revolut than on Wise, though we could not price it from Revolut's own pages. A freelancer converting several thousand euros a month blows through the allowance and pays the over-allowance rate on most of it, at which point Wise is usually cheaper and considerably more predictable. One caveat about our own table: it shows Revolut separately and does not rank it, because Revolut's receiving cost for a Portugal-resident account is not in any source we could open and the table cannot represent the allowance running out. That is a limitation of our sources, not a claim about Revolut. We have read Wise's Portuguese receive pricing but not a Portuguese page for its conversion fee, and we could not open Revolut's Portuguese pricing pages at all. Revolut's published numbers also differ between its US and European entities, so check both in-app for a conversion of your actual size before committing. If you want one answer and no arithmetic, Wise is the safer default."
          }
         },
         {
@@ -3851,7 +3891,7 @@
          "name": "Can I get US account details as a Portugal resident, so my client can pay by ACH?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "With Wise, yes. A full Wise account opened with a Portuguese ID gives you US account details, a routing number and an account number, and a US client pays them like any domestic account. Receiving that ACH is reported to be free, and the money lands in your USD balance as dollars. With Revolut we could not confirm it. Revolut does issue USD details to accounts in some markets, but whether a Portugal-resident account gets ACH-capable details or only a SWIFT route is something we could not establish from a source we could open, and it matters: a SWIFT route means your client pays a wire fee and the money takes days rather than hours. Look under your USD balance in the app and confirm what kind of details you have before you send them to anyone."
+          "text": "With Wise, yes. A full Wise account opened with a Portuguese ID gives you US account details, a routing number and an account number, and a US client pays them like any domestic account. Wise's receive pricing for Portugal residents lists that kind of payment as free, and the money lands in your USD balance as dollars. With Revolut we could not confirm it. Revolut does issue USD details to accounts in some markets, but whether a Portugal-resident account gets ACH-capable details or only a SWIFT route is something we could not establish from a source we could open, and it matters: a SWIFT route means your client pays a wire fee and the money takes days rather than hours. Look under your USD balance in the app and confirm what kind of details you have before you send them to anyone."
          }
         },
         {
@@ -3859,7 +3899,7 @@
          "name": "Do I charge IVA to a US client, and what do I put on the invoice?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "You do not charge Portuguese IVA to a US client, but the reason is not the one most people give. Reverse charge, autoliquidacao, is the EU business-to-business mechanism and it does not apply to a US client at all. Services supplied to a business established outside the EU are simply not located in Portugal under the general business-to-business rule in paragraph 6 of Article 6 of the CIVA, so they fall outside the scope of Portuguese VAT, and the invoice carries a non-taxation mention citing that article rather than a reverse charge note. The supply is still reported on your periodic IVA return even though no tax is charged on it. Services to a non-business person outside the EU sit under a different paragraph of the same article. Portuguese practice also requires you to hold evidence that a non-EU client is genuinely a business rather than taking their word for it. Separately from all of this there is the small-business exemption in Article 53 of the CIVA, reported to sit at 15,000 euros of prior-year turnover, which decides whether you are inside the IVA system at all. Two things about it we could not settle. The first is how foreign-client income counts towards that threshold. The second matters more and most guides skip it: the article was rewritten by Decreto-Lei 35/2025, reported in force from July 2025, and the exemption is reported to be unavailable to taxpayers carrying out export operations or activities connected with them. Whether services billed to a US client fall inside that wording is unclear to us, given the same services are treated as not located in Portugal under Article 6 rather than as an export. Do not assume the 15,000 euro figure is the only test of whether the regime is open to you. The exact wording and your own IVA position matter to the tax authority and vary by which paragraph applies to you, so get both from a Portuguese accountant rather than from a template you found online. This site covers transfer costs, not tax advice."
+          "text": "You do not charge Portuguese IVA to a US business client. Services supplied to a business established outside the EU are not located in Portugal under the general business-to-business rule in paragraph 6(a) of Article 6 of the CIVA, so no Portuguese IVA is due on them. The invoice mention is the surprising part. The tax authority's own table of exemption codes gives this case (code M40, Article 6(6)(a) of the CIVA a contrario) the mention \"IVA - autoliquidacao\", the same words used for an EU reverse charge, and a binding ruling dated 14 May 2026, on a freelancer billing a US company, says the same. The supply is still reported on your periodic IVA return even though no tax is charged on it. Services to a non-business person outside the EU sit under a different paragraph of the same article. The tax authority also expects you to hold evidence that a non-EU client is genuinely a business, such as its tax identification number or a certificate from its own tax authority, rather than taking its word for it. Separately from all of this there is the small-business exemption in Article 53 of the CIVA, which decides whether you are inside the IVA system at all. It applies if your turnover in Portugal in the previous calendar year was not above 15,000 euros, and the tax authority has said how work for a US business counts: in the same May 2026 ruling, it said those services, being not located in Portugal under Article 6, are left out of that turnover. Treat that as the tax authority's stated position rather than a guarantee for your own facts. The part most guides skip is a second condition. The article was rewritten by Decreto-Lei 35/2025, in force from 1 July 2025, and it excludes taxpayers carrying out export operations or activities connected with them. Whether services billed to a US client fall inside that wording is unclear to us, and the May 2026 ruling lists the condition without applying it. Do not assume the 15,000 euro figure is the only test of whether the regime is open to you. The exact wording and your own IVA position matter to the tax authority and vary by which paragraph applies to you, so get both from a Portuguese accountant rather than from a template you found online. This site covers transfer costs, not tax advice."
          }
         },
         {
@@ -3883,7 +3923,7 @@
          "name": "What do I pay to Seguranca Social on this income?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "This is the cost that surprises people more than IRS, and it is the one thing this page would otherwise leave out. Contributions for the self-employed are reported to be charged at 21.4% on a relevant income base of 70% of your service invoices, declared quarterly, with a minimum monthly contribution and a ceiling tied to the IAS. There is also a reported exemption from contributions for the first twelve months after you open activity for the first time, which you can waive if you would rather start building social protection sooner. Foreign clients change nothing here: income from a US client counts exactly like income from a Portuguese one. We could not open Seguranca Social pages directly, so confirm the current rate, the base and your own exemption status before you budget around them."
+          "text": "This is the cost that surprises people more than IRS, and it is the one thing this page would otherwise leave out. Contributions for the self-employed are charged at 21.4% on a relevant income base of 70% of your service invoices, declared quarterly, with a minimum monthly contribution and a ceiling tied to the IAS. There is also nothing to pay at the start. When you open activity for the first time, your registration with Seguranca Social only takes effect on the first day of the twelfth month after the month you start, so roughly your first year carries no contributions: in Seguranca Social's own example, someone who starts on 1 March 2025 is brought in on 1 March 2026. You can ask in a quarterly declaration to be brought in earlier if you would rather start building social protection sooner. Foreign clients change nothing here: income from a US client counts exactly like income from a Portuguese one. These figures come from Seguranca Social's own practical guide for the self-employed and its January 2026 FAQ, which also put the minimum contribution at 20 euros a month and cap the monthly base at twelve times the IAS, 6,445.56 euros in 2026. The IAS changes every year, so confirm the current amounts and your own start date before you budget around them."
          }
         },
         {
@@ -3891,7 +3931,7 @@
          "name": "Do I qualify for IFICI, the NHR replacement, as a freelancer with US clients?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Probably not, and this is the single most misreported item we found on this corridor. The original NHR is closed to new entrants and IFICI replaced it, offering a flat rate on Portuguese-source employment and self-employment income from qualifying activities for ten years, plus exemption on most foreign-source income other than pensions. Eligibility requires that you were not Portuguese tax resident in the previous five years, that you are not and have never been under NHR, and have not opted into the returning-resident regime in Article 12-A of the CIRS, and that you register for the regime with the body the law assigns to your activity, which is the tax authority for highly qualified professions and a different agency for most other categories. The deadline is set in an implementing portaria we have not read and is reported to fall in January of the year after you become resident, and a late registration only counts from the year it is made. The part almost every guide omits is that the qualifying activity generally has to be carried out within an eligible entity, and the eligible list in Article 58-A of the Estatuto dos Beneficios Fiscais is specific: higher education teaching and scientific research at bodies dedicated to producing and spreading knowledge, qualified posts and board roles under contractual investment benefits, highly qualified professions (defined by portaria) at companies that have recently used the investment support tax regime or at industrial and service companies in listed sector codes that export at least 50% of their turnover, other qualified posts at entities whose activity AICEP or IAPMEI recognises as relevant to the national economy, research and development staff whose costs qualify for the business research and development tax incentive, posts at companies certified as startups, and posts or other activities of residents of the Azores and Madeira, on terms set by regional decree that we have not read. Plain freelancing for foreign clients on recibos verdes generally does not qualify on its own, even when your profession appears on the qualifying list, because there is no eligible Portuguese entity in the picture. Whether invoicing such an entity on recibos verdes would qualify is exactly the question a reader asks next, and we do not have an answer we can stand behind. There are reports that the tax authority issued guidance in early 2025 taking the position that the qualifying post presupposes an actual employment contract, which would close that route, but we could not open it and are not going to tell you either way on the strength of a search result. We read Article 58-A itself, which sets the rate at 20% for ten consecutive years, requires that you were not resident in any of the previous five years, and excludes anyone who has ever been under NHR, but not the implementing portaria or the tax authority's guidance, so treat this as a strong signal to get advice rather than a ruling, and do not build a relocation plan on a blog post that says your job title is on a list."
+          "text": "Probably not, and this is the single most misreported item we found on this corridor. The original NHR is closed to new entrants and IFICI replaced it, offering a flat rate on Portuguese-source employment and self-employment income from qualifying activities for ten years, plus exemption on most foreign-source income other than pensions. Eligibility requires that you were not Portuguese tax resident in the previous five years, that you are not and have never been under NHR, and have not opted into the returning-resident regime in Article 12-A of the CIRS, and that you register by 15 January of the year after the year you become resident. Every registration is filed on the Portal das Financas, and the body assigned to your activity then checks the activity requirement: the tax authority for highly qualified professions, and a different agency (FCT, AICEP, IAPMEI, ANI or Startup Portugal) for most other categories. A late registration only counts from the year it is made, for whatever remains of the ten years. The part almost every guide omits is that the qualifying activity generally has to be carried out within an eligible entity, and the eligible list in Article 58-A of the Estatuto dos Beneficios Fiscais is specific: higher education teaching and scientific research at bodies dedicated to producing and spreading knowledge, posts directly involved in research or innovation and board roles at entities recognised as technology and innovation centres, qualified posts and board roles under contractual investment benefits, highly qualified professions (defined by portaria) at companies that have recently used the investment support tax regime or at industrial and service companies in listed sector codes that export at least 50% of their turnover, other qualified posts at entities whose activity AICEP or IAPMEI recognises as relevant to the national economy, research and development staff whose costs qualify for the business research and development tax incentive, posts at companies certified as startups, and posts or other activities of residents of the Azores and Madeira, on terms set by regional decree that we have not read. Plain freelancing for foreign clients on recibos verdes generally does not qualify on its own, even when your profession appears on the qualifying list, because there is no eligible Portuguese entity in the picture. Whether invoicing such an entity on recibos verdes would qualify is the question a reader asks next, and the tax authority has largely answered it. Its IFICI guidance of 26 February 2025 (Oficio-circulado 20276/2025) says the term \"posto de trabalho\", a job post, used in paragraphs a), b), d), f) and g) of Article 58-A, necessarily implies an employment contract, and it answers no to someone on a services contract with an entity AICEP recognises. Two routes sit outside that answer. Teaching and research at a higher education institution, the first part of paragraph a), is not worded as a post, and the same guidance says a university teacher on a services contract does qualify. The highly qualified professions route in paragraph c) is not worded as a post either, and the guidance does not say whether a services contract works there, though the company where you carry out the activity still has to meet that paragraph's conditions and confirm your activity to the tax authority. We found no later guidance that changes this, but check before you rely on it. Article 58-A sets the rate at 20% for ten consecutive years, requires that you were not resident in any of the previous five years, and excludes anyone who has ever been under NHR. Treat this as a strong signal to get advice rather than a ruling, and do not build a relocation plan on a blog post that says your job title is on a list."
          }
         },
         {
@@ -4033,6 +4073,11 @@
     {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
      "rel": "noopener noreferrer"
     },
     {
@@ -4195,24 +4240,24 @@
     }
    ],
    "status": 200,
-   "wordCount": 4395,
-   "mainTextHash": "00f7914a67b3"
+   "wordCount": 4740,
+   "mainTextHash": "47a9edd06778"
   },
   "/receive/usd-to-thb": {
    "title": "Receive USD in Thailand after the Wise change | Paid Across",
-   "description": "Receiving USD in Thailand as Wise starts converting client payments to baht for Thai personal accounts, and why Thai banks still let you hold dollars. Live FX.",
+   "description": "Receiving USD in Thailand as Wise starts converting client payments to baht for Thai personal accounts, and why Thai banks still let you hold dollars. FX rates.",
    "canonical": "https://paidacross.com/receive/usd-to-thb",
    "robots": null,
    "og": {
     "og:title": "Receive USD in Thailand after the Wise change",
-    "og:description": "Receiving USD in Thailand as Wise starts converting client payments to baht for Thai personal accounts, and why Thai banks still let you hold dollars. Live FX.",
+    "og:description": "Receiving USD in Thailand as Wise starts converting client payments to baht for Thai personal accounts, and why Thai banks still let you hold dollars. FX rates.",
     "og:url": "https://paidacross.com/receive/usd-to-thb",
     "og:type": "article"
    },
    "twitter": {
     "twitter:card": "summary_large_image",
     "twitter:title": "Receive USD in Thailand after the Wise change",
-    "twitter:description": "Receiving USD in Thailand as Wise starts converting client payments to baht for Thai personal accounts, and why Thai banks still let you hold dollars. Live FX."
+    "twitter:description": "Receiving USD in Thailand as Wise starts converting client payments to baht for Thai personal accounts, and why Thai banks still let you hold dollars. FX rates."
    },
    "jsonld": [
     {
@@ -4243,7 +4288,7 @@
        "@id": "https://paidacross.com/receive/usd-to-thb#article",
        "headline": "How to receive USD in Thailand: what the Wise change means and what still works",
        "datePublished": "2026-08-28T00:00:00+00:00",
-       "dateModified": "2026-11-15T00:00:00+00:00",
+       "dateModified": "2026-11-29T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-thb",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -4305,7 +4350,7 @@
          "name": "Can foreigners use PayPal in Thailand?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes for a Thai national with a national ID, and probably not for a foreign resident, and the reason is verification rather than the account type. We had this wrong until today and said personal accounts could not receive at all. They can: PayPal's own Thailand FAQ says you can send and receive payments for goods and services globally as well as in Thailand, and PayPal (Thailand) Limited's user agreement offers both personal and business accounts to customers in Thailand. What the 2022 relaunch removed was friends and family transfers and the Payouts product. The barrier is that verification runs through Thailand's national digital ID system, and PayPal states that identification without a 13-digit Thai national ID number, including a non-Thai passport, a work permit, the pink identification card or a Thai Permanent Resident Permit, cannot be accepted. So if you are a foreign resident of Thailand, a personal account is unlikely to be approved. A business account under a Thai registered company is the route people use, and its stated eligibility is being organised in, operating in, or resident in Thailand. That wording on identification dates from the 2022 migration and we found nothing more recent, so confirm it before you build a plan on it."
+          "text": "Yes for a Thai national with a national ID, and probably not for a foreign resident, and the reason is verification rather than the account type. An earlier version of this page had this wrong and said personal accounts could not receive at all. They can: PayPal's own Thailand FAQ says you can send and receive payments for goods and services globally as well as in Thailand, and PayPal (Thailand) Limited's user agreement offers both personal and business accounts to customers in Thailand. What the 2022 relaunch removed was friends and family transfers and the Payouts product. The barrier is that verification runs through Thailand's national digital ID system, and PayPal states that identification without a 13-digit Thai national ID number, including a non-Thai passport, a work permit, the pink identification card or a Thai Permanent Resident Permit, cannot be accepted. So if you are a foreign resident of Thailand, a personal account is unlikely to be approved. A business account under a Thai registered company is the route people use, and its stated eligibility is being organised in, operating in, or resident in Thailand. That wording on identification dates from the 2022 migration and we found nothing more recent, so confirm it before you build a plan on it."
          }
         },
         {
@@ -4345,7 +4390,7 @@
          "name": "What is a FET form and do I need one?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "It is Thailand's closest equivalent to the inward remittance certificate that some other countries issue, and it is the document to ask for at the time rather than chase later. A Foreign Exchange Transaction form is issued by the receiving Thai bank and records the inbound money, the exchange rate used and the stated purpose. Be careful with older guides on when you get one. Many still say the bank prepares it only at 50,000 dollars or more in a single transaction, but that describes the old standard form. A 2018 law firm briefing on the Bank of Thailand's exchange control reform says transactions over 50,000 dollars no longer require FX forms to be submitted, Wise's own help centre says FET forms were discontinued as of 2017, and Wise's Thailand guide says banks can now issue the document for any amount, with no standard template, and that the old form is still accepted. Those do not fully agree, and the Bank of Thailand's own exchange control page does not use the words Foreign Exchange Transaction form or FET anywhere, so ask your own bank what document it issues and at what amount. What the Bank of Thailand does publish is a different and higher rule: for transactions in an amount equivalent to 200,000 dollars or above, the authorized banks need to request the customers to submit supporting documents, except where the authorized banks have performed the know your business process on the customers. If your bank will not issue an FET document for your transfer, ask for a credit advice or a bank letter confirming the foreign funds instead. You want one because it is the proof of inbound foreign funds that comes up when buying a condominium, and it is useful evidence if the Revenue Department or immigration ever asks where money came from. If you plan to hold the money in an FCD account first, ask your bank what document it will issue when you later convert it before you rely on the FCD for a condominium purchase. Separately, banks are reported to require a purpose to be stated on inbound remittances regardless of size. Make sure your client's payment carries something like payment for services rather than gift or family support, because the purpose code follows the money and a wrong one is awkward to unpick later."
+          "text": "It is Thailand's closest equivalent to the inward remittance certificate that some other countries issue, and it is the document to ask for at the time rather than chase later. A Foreign Exchange Transaction form is issued by the receiving Thai bank and records the inbound money, the exchange rate used and the stated purpose. Be careful with older guides on when you get one. Many still say the bank prepares it only at 50,000 dollars or more in a single transaction, but that describes the old standard form. A 2018 law firm briefing on the Bank of Thailand's exchange control reform says transactions over 50,000 dollars no longer require FX forms to be submitted, Wise's own help centre says FET forms were discontinued as of 2017, and Wise's Thailand guide says banks can now issue the document for any amount, with no standard template, and that the old form is still accepted. Those do not fully agree, and the Bank of Thailand's own exchange control page does not use the words Foreign Exchange Transaction form or FET anywhere, so ask your own bank what document it issues and at what amount. What the Bank of Thailand does publish is a different and higher rule: for transactions in an amount equivalent to 200,000 dollars or above, the authorized banks need to request the customers to submit supporting documents, except where the authorized banks have performed the know your business process on the customers. If your bank will not issue an FET document for your transfer, ask for a credit advice or a bank letter confirming the foreign funds instead. You want one because it is the proof of inbound foreign funds that comes up when buying a condominium, and it is useful evidence if the Revenue Department or immigration ever asks where money came from. If you plan to hold the money in an FCD account first, ask your bank what document it will issue when you later convert it before you rely on the FCD for a condominium purchase. If you are paid through Wise and it converts a client payment to baht for you, its guide to THB transfers (read on 29 November 2026) describes a way to keep the paper trail. When you move the baht to your Thai bank, pay by bank transfer rather than PromptPay, answer yes when Wise asks whether you need an FET form from the bank, and link the original foreign currency deposit. Wise says only deposits it auto-converted after 23 October 2026 can be linked, and that it is not authorised by the Bank of Thailand to issue a Confirmation Letter of International Fund Transfer itself, so that letter has to come from your receiving bank. Wise does not say whether every Thai bank will act on the link, so ask yours before the money moves. Separately, banks are reported to require a purpose to be stated on inbound remittances regardless of size. Make sure your client's payment carries something like payment for services rather than gift or family support, because the purpose code follows the money and a wrong one is awkward to unpick later."
          }
         }
        ]
@@ -4470,6 +4515,11 @@
     {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
      "rel": "noopener noreferrer"
     },
     {
@@ -4631,8 +4681,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 5794,
-   "mainTextHash": "838724b9c008"
+   "wordCount": 6125,
+   "mainTextHash": "62805c77e7fd"
   },
   "/receive/usd-to-idr": {
    "title": "Best way to receive USD in Indonesia, 2026 | Paid Across",
@@ -4679,7 +4729,7 @@
        "@id": "https://paidacross.com/receive/usd-to-idr#article",
        "headline": "How to receive USD in Indonesia: why the usual advice is wrong, and what actually works",
        "datePublished": "2026-08-28T00:00:00+00:00",
-       "dateModified": "2026-11-16T00:00:00+00:00",
+       "dateModified": "2026-11-30T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-idr",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -4757,7 +4807,7 @@
          "name": "Can freelancers still use the 0.5% final tax (PPh final UMKM) in 2026?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "This changed in 2026 and probably not in your favour. Government Regulation 20 of 2026, signed on 22 April 2026, did two generous things and one restrictive one. It removed the seven year time limit that used to cap how long an individual could use the 0.5% final tax on turnover, so for individuals the scheme now runs indefinitely. It kept the Rp4.8 billion turnover ceiling and kept the rule that the first Rp500 million of an individual's annual turnover is not taxed. But it also excluded income from services connected to independent professional work, pekerjaan bebas, from the scheme. Published summaries of the excluded list are not identical to one another, and the versions we found name lawyers, accountants, architects, doctors, consultants, notaries, land deed officials, appraisers and actuaries, plus artists and performers, athletes, teachers and trainers, authors, researchers and translators, online content creators such as influencers, bloggers and vloggers, intermediaries and insurance agents. There is transitional relief: individuals already in the scheme who are caught by the new exclusion are reported to be able to stay on it until the end of the 2026 tax year, with the ordinary regime applying from 2027. Whether a software developer or a designer sits inside pekerjaan bebas is not settled by anything we could read, and we are not going to tell you that you qualify. The exposure is in two catch-all phrases, konsultan and tenaga ahli sejenis lainnya, which are broad enough to reach a freelancer selling expert services in their own name, and other parts of Indonesia's income tax rules have long treated computer and application systems services as independent professional work. Plan on the assumption that you may be excluded rather than on the assumption that you are safe. One more change worth knowing: the regulation tests the Rp4.8 billion ceiling on combined turnover across a married couple and any single owner companies either of them has set up, so a spouse's business can push you over. We could not open the tax authority pages or the regulation text, so take this to a konsultan pajak before you file."
+          "text": "This changed in 2026 and probably not in your favour. Government Regulation 20 of 2026, signed on 22 April 2026, did two generous things and one restrictive one. It removed the seven year time limit that used to cap how long an individual could use the 0.5% final tax on turnover, so for individuals the scheme now runs indefinitely. It kept the Rp4.8 billion turnover ceiling and kept the rule that the first Rp500 million of an individual's annual turnover is not taxed. But it also widened the list of independent professional work, pekerjaan bebas, whose income an individual cannot put through the scheme. The exclusion itself is older than 2026: the regulation rewrote the list but left the clause that excludes that income unchanged. The regulation spells the list out itself, in Article 56(4): lawyers, accountants, architects, doctors, consultants, notaries, land deed officials, appraisers, actuaries and other similar experts (tenaga ahli sejenis lainnya); musicians, presenters, singers, comedians, actors, directors, film crew, models, dancers, sculptors, painters, people who create content shared online such as influencers, bloggers and vloggers, and other artists; athletes; advisers, teachers, trainers, lecturers, counsellors, moderators and similar professions; authors, researchers, translators and similar professions; advertising agents; project supervisors or managers; intermediaries or people who find customers; sales canvassers; insurance agents; and distributors for multi level marketing or direct selling companies. Published comparisons with the 2022 version say the additions are mainly the online content creators, a few more kinds of artist, and catch-all endings such as tenaga ahli sejenis lainnya and profesi sejenis lainnya. There is transitional relief, but read it narrowly. The regulation lets single owner companies set up by people in those professions, and taxpayers whose combined turnover is over the ceiling, stay on the 0.5% scheme until the end of the 2026 tax year. We found no matching clause for an individual's own income from work on that list, and the regulation took effect on the day it was promulgated, 22 April 2026. That is our reading of the text rather than tax authority guidance, so ask a konsultan pajak how your 2026 income is treated rather than assuming you can stay on the scheme until 2027. Whether a software developer or a designer sits inside pekerjaan bebas is not settled by anything we could read, and we are not going to tell you that you qualify. The exposure is in two catch-all phrases, konsultan and tenaga ahli sejenis lainnya, which are broad enough to reach a freelancer selling expert services in their own name, and other parts of Indonesia's income tax rules have long treated computer and application systems services as independent professional work. Plan on the assumption that you may be excluded rather than on the assumption that you are safe. One more change worth knowing: the regulation tests the Rp4.8 billion ceiling on combined turnover across a married couple and any single owner companies either of them has set up, so a spouse's business can push you over. We read the regulation itself, from the Ministry of Finance legal database, but not the tax authority guidance on it, so take this to a konsultan pajak before you file."
          }
         },
         {
@@ -4773,7 +4823,7 @@
          "name": "Can I receive money from abroad directly into GoPay, OVO or DANA?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Indirectly, through whatever service your sender uses, and Wise is the one we could confirm. Wise pays out to DANA, GoPay, OVO, ShopeePay and LinkAja using an Indonesian mobile number starting +62, so a client sending you money through their own Wise account can deliver rupiah straight to a wallet. Western Union's Indonesia send page has a mobile wallet heading but names no wallet, so we could not confirm that route. Payoneer and PayPal, as far as we could establish, do not pay out to Indonesian e-wallets at all, so with those you are withdrawing to a bank account regardless. Be aware of the ceilings before you plan around this. Wise's own send page caps wallet payouts at 2 million rupiah per transfer to an unregistered recipient and 10 million to a registered one, with a monthly limit of 20 million rupiah either way, against up to 1.99 billion rupiah per transfer to a bank account. On top of that each wallet has its own monthly limits set by your verification tier, which are low enough that a single decent invoice can exceed them. Wallets are a convenience for small amounts, not a way to bank freelance income."
+          "text": "Indirectly, through whatever service your sender uses, and Wise is the one we could confirm. Wise pays out to DANA, GoPay, OVO and ShopeePay using an Indonesian mobile number starting +62, so a client sending you money through their own Wise account can deliver rupiah straight to a wallet. Wise's US send page also names LinkAja, but its IDR help article says payouts to LinkAja are temporarily paused because of technical issues. Western Union's Indonesia send page has a mobile wallet heading but names no wallet, so we could not confirm that route. Payoneer and PayPal, as far as we could establish, do not pay out to Indonesian e-wallets at all, so with those you are withdrawing to a bank account regardless. Be aware of the ceilings before you plan around this. Wise's own send page caps wallet payouts at 2 million rupiah per transfer to an unregistered recipient and 10 million to a registered one, with a monthly limit of 20 million rupiah either way, against up to 1.99 billion rupiah per transfer to a bank account. Its IDR help article gives different figures, 20 million rupiah per wallet transfer and 10 billion per bank transfer, so check the limit Wise shows when your client sets up the transfer. On top of that each wallet has its own monthly limits set by your verification tier, which are low enough that a single decent invoice can exceed them. Wallets are a convenience for small amounts, not a way to bank freelance income."
          }
         },
         {
@@ -4906,6 +4956,11 @@
     {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
      "rel": "noopener noreferrer"
     },
     {
@@ -5062,8 +5117,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 4140,
-   "mainTextHash": "773421b90b2d"
+   "wordCount": 4524,
+   "mainTextHash": "26cb2c8752ab"
   },
   "/receive/usd-to-mxn": {
    "title": "Receive USD in Mexico: real costs (2026) | Paid Across",
@@ -5110,7 +5165,7 @@
        "@id": "https://paidacross.com/receive/usd-to-mxn#article",
        "headline": "How to receive USD in Mexico: what works, what the guides get wrong, and the IVA trap",
        "datePublished": "2026-09-24T00:00:00+00:00",
-       "dateModified": "2026-11-10T00:00:00+00:00",
+       "dateModified": "2026-11-24T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-mxn",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -5212,7 +5267,7 @@
          "name": "What is the cheapest way to receive USD in Mexico?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Honestly, we cannot rank this one as cleanly as we would like, and it is better to say so than to pretend. The three options most likely to suit a freelancer are not in the comparison above. GrabrFi publishes a $2 withdrawal fee to Mexico but no exchange rate margin, and Revolut Mexico publishes neither where we could read it. On a $5,000 invoice a spread you cannot see will dwarf a fee you can, and that is why we will not put a number on them. Higlobe is the exception on paper: its pricing page lists Mexico at no transfer fee and a zero margin, but we could not confirm that the zero is a standing price rather than an offer, so get a real quote before you rely on it. Of what we can price, Western Union tops the table at the $1,000 amount, roughly 2% all in, but the spread behind that number is third party rather than published and it is a family remittance rail rather than an invoicing one, so read the Western Union section above before you choose it. Payoneer is the most predictable at roughly 3.6% all in, which is the price of not having to think about it. A wire is the option we would least want on cost after PayPal, and below about $790 on our figures it costs more than PayPal too: the flat sending fee stops mattering as the invoice grows, but the spread your Mexican bank takes does not, and on our figures that spread alone is almost as much as the entire all in cost of Payoneer. The case for a wire is documentary rather than financial, and that case is in the IVA question above. Our practical suggestion: open accounts at two of the unpriced three, get a real quote for your actual invoice size on the same afternoon, compare the pesos that land rather than the fees quoted, and factor in what your accountant says about the IVA question above."
+          "text": "Honestly, we cannot rank this one as cleanly as we would like, and it is better to say so than to pretend. The three options most likely to suit a freelancer are not in the ranking above. GrabrFi publishes a $2 withdrawal fee to Mexico but no exchange rate margin, and Revolut Mexico publishes neither where we could read it. On a $5,000 invoice a spread you cannot see will dwarf a fee you can, and that is why we will not put a number on them. Higlobe is the exception on paper and now appears in the table: its pricing page lists Mexico at no transfer fee and a zero margin, but its terms say a spread is charged, so we show its price without ranking it. Get a real quote before you rely on it. Of what we can rank, Western Union comes first at the $1,000 amount, roughly 2% all in, but the spread behind that number is third party rather than published and it is a family remittance rail rather than an invoicing one, so read the Western Union section above before you choose it. Payoneer is the most predictable at roughly 3.6% all in, which is the price of not having to think about it. A wire is the option we would least want on cost after PayPal, and below about $780 on our figures it costs more than PayPal too: the flat sending fee stops mattering as the invoice grows, but the spread your Mexican bank takes does not, and on our figures that spread alone is almost as much as the entire all in cost of Payoneer. The case for a wire is documentary rather than financial, and that case is in the IVA question above. Our practical suggestion: open accounts at two of GrabrFi, Revolut Mexico and Higlobe, get a real quote for your actual invoice size on the same afternoon, compare the pesos that land rather than the fees quoted, and factor in what your accountant says about the IVA question above."
          }
         }
        ]
@@ -5224,7 +5279,7 @@
     "H1 How to receive USD in Mexico: what works, what the guides get wrong, and the IVA trap",
     "H2 Calculate your own transfer",
     "H2 Provider comparison: receiving $1,000 USD in Mexico",
-    "H2 Higlobe: US account details, and not in our comparison",
+    "H2 Higlobe: US account details, priced but not ranked",
     "H2 How much does Payoneer charge to receive USD in Mexico?",
     "H2 GrabrFi: US account details, and a spread it does not publish",
     "H2 Revolut Mexico is a real bank now, but it is not an ACH route",
@@ -5291,7 +5346,7 @@
     },
     {
      "href": "#provider-higlobe",
-     "text": "Higlobe: US account details, and not in our comparison",
+     "text": "Higlobe: US account details, priced but not ranked",
      "rel": null
     },
     {
@@ -5342,6 +5397,11 @@
     {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
      "rel": "noopener noreferrer"
     },
     {
@@ -5421,7 +5481,7 @@
     },
     {
      "href": "#provider-higlobe",
-     "text": "Higlobe: US account details, and not in our comparison",
+     "text": "Higlobe: US account details, priced but not ranked",
      "rel": null
     },
     {
@@ -5516,28 +5576,28 @@
    "tables": [
     {
      "caption": "Provider comparison: receiving $1,000 USD in Mexico, ranked by net received",
-     "rows": 5
+     "rows": 7
     }
    ],
    "status": 200,
-   "wordCount": 4544,
-   "mainTextHash": "d86beca08141"
+   "wordCount": 5275,
+   "mainTextHash": "a3c6cdaa5479"
   },
   "/receive/usd-to-brl": {
    "title": "Receive USD in Brazil: real costs (2026) | Paid Across",
-   "description": "Compare the real cost of receiving USD in Brazil. The 3.5% IOF everyone quotes is outbound: export receipts are zero rated. Live rates and a worked example.",
+   "description": "Compare the real cost of receiving USD in Brazil. The 3.5% IOF everyone quotes is outbound: export receipts are zero rated. Rates and a worked example.",
    "canonical": "https://paidacross.com/receive/usd-to-brl",
    "robots": null,
    "og": {
     "og:title": "Receive USD in Brazil: real costs (2026)",
-    "og:description": "Compare the real cost of receiving USD in Brazil. The 3.5% IOF everyone quotes is outbound: export receipts are zero rated. Live rates and a worked example.",
+    "og:description": "Compare the real cost of receiving USD in Brazil. The 3.5% IOF everyone quotes is outbound: export receipts are zero rated. Rates and a worked example.",
     "og:url": "https://paidacross.com/receive/usd-to-brl",
     "og:type": "article"
    },
    "twitter": {
     "twitter:card": "summary_large_image",
     "twitter:title": "Receive USD in Brazil: real costs (2026)",
-    "twitter:description": "Compare the real cost of receiving USD in Brazil. The 3.5% IOF everyone quotes is outbound: export receipts are zero rated. Live rates and a worked example."
+    "twitter:description": "Compare the real cost of receiving USD in Brazil. The 3.5% IOF everyone quotes is outbound: export receipts are zero rated. Rates and a worked example."
    },
    "jsonld": [
     {
@@ -5568,7 +5628,7 @@
        "@id": "https://paidacross.com/receive/usd-to-brl#article",
        "headline": "How to receive USD in Brazil: the IOF myth, the Wise contradiction, and what it actually costs",
        "datePublished": "2026-09-24T00:00:00+00:00",
-       "dateModified": "2026-11-11T00:00:00+00:00",
+       "dateModified": "2026-11-25T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-brl",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -5622,7 +5682,7 @@
          "name": "Do I pay IOF when a foreign client pays me?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Probably not, and the 3.5% you have read about is the wrong number. Decreto 6.306 of 2007, article 15-B, first item, sets the rate at zero for foreign exchange operations relating to the entry into Brazil of revenue from the export of goods and services. Paragraph 4 of the same article adds a limit for services: the zero rate covers exports of services classified in sections I to V of the NBS, the Brazilian services nomenclature. We could not open a reliable list of what each section covers, so which section your work sits in is a question for your accountant. As far as we can trace it, the rate itself has been in place since Decreto 6.391 of 2008, which set it out as article 15, paragraph 1, fifth item, in the same words. Decreto 7.412 of 2010 moved it to article 15-A, second item, and Decreto 8.325 of 2014 moved it to article 15-B. The 2025 decrees did reach money coming in, not only credit and outbound operations: Decreto 12.466 of May 2025 added a 0.38% catch-all for inbound entries that no other item covers, and Decreto 12.499 of June 2025 rewrote the article, including that item. It did not touch the export zero rate. Which wording is in force now is contested, because Congress suspended the 2025 text, a Supreme Court decision in July 2025 restored most of it, and Planalto still publishes several competing versions of the article. The answer here is the same either way: zero on an export of services receipt, 0.38% on a generic entry. Now the honest complication. When we pulled a live quote from Wise for dollars into reais on 24 September 2026, it added a line labelled IOF at 0.377%. That is the residual inbound rate for an operation that is not booked as export revenue, and providers book it differently: Higlobe says its 0.2% is the total cost with no IOF, and the Husky pricing page says the rate is zero on receipts booked as Brazilian service exports. So the question that decides your bill is how the institution classifies the operation it closes for you, and that does depend on who you pick. Ask them directly, and ask before you sign up rather than after."
+          "text": "Probably not, and the 3.5% you have read about is the wrong number. Decreto 6.306 of 2007, article 15-B, first item, sets the rate at zero for foreign exchange operations relating to the entry into Brazil of revenue from the export of goods and services. Paragraph 4 of the same article adds a point on services: receipts from exports of services classified in sections I to V of the NBS, the Brazilian services nomenclature, fall within that zero rate, unless the decree makes special provision. Version 2.0 of the NBS, which is still the one the trade ministry points to, has only those five sections, chapters 1 to 26, and section IV alone includes research and development, legal and accounting, professional and technical, and information technology services. The NBS treats its section titles as indicative only, so the exact code your work carries is still a question for your accountant. As far as we can trace it, the rate itself has been in place since Decreto 6.391 of 2008, which set it out as article 15, paragraph 1, fifth item, in the same words. Decreto 7.412 of 2010 moved it to article 15-A, second item, and Decreto 8.325 of 2014 moved it to article 15-B. The 2025 decrees did reach money coming in, not only credit and outbound operations: Decreto 12.466 of May 2025 added a 0.38% catch-all for inbound entries that no other item covers, and Decreto 12.499 of June 2025 rewrote the article, including that item. It did not touch the export zero rate. Which wording is in force now is contested, because Congress suspended the 2025 text, a Supreme Court decision in July 2025 restored most of it, and Planalto still publishes several competing versions of the article. The answer here is the same either way: zero on an export of services receipt, 0.38% on a generic entry. Now the honest complication. When we pulled a live quote from Wise for dollars into reais on 24 September 2026, it added a line labelled IOF at 0.377%. That is the residual inbound rate for an operation that is not booked as export revenue, and providers book it differently: Higlobe says its 0.2% is the total cost with no IOF, and the Husky pricing page says the rate is zero on receipts booked as Brazilian service exports. So the question that decides your bill is how the institution classifies the operation it closes for you, and that does depend on who you pick. Ask them directly, and ask before you sign up rather than after."
          }
         },
         {
@@ -5638,7 +5698,7 @@
          "name": "Which account details do I give my client?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The dollar ones, and this trips people up. Your Wise Brazilian real account details cannot receive anything from outside Brazil. Wise states plainly that you cannot receive other currencies or international transfers to them. They are for domestic Brazilian payments. If you hand those to a US client the payment will not arrive. Give them your dollar details, which include a routing number that works for both ACH and wires. Higlobe works the same way, a US account number and routing number in your name. Husky is the exception on this page: it gives you an IBAN and a SWIFT code instead, so your client sends an international wire rather than a domestic payment."
+          "text": "The dollar ones, and this trips people up. Your Wise Brazilian real account details cannot receive anything from outside Brazil. Wise states plainly that you cannot receive other currencies or international transfers to them. They are for domestic Brazilian payments. If you hand those to a US client the payment will not arrive. Give them your dollar details, which include a routing number that works for both ACH and wires. Higlobe works the same way, a US account number and routing number in your name. Husky is the exception on this page: Nomad, the group it belongs to, says it gives you an IBAN and a SWIFT code, so expect your client to send an international wire rather than a domestic payment unless the app shows you US account details."
          }
         },
         {
@@ -5662,7 +5722,7 @@
          "name": "Can I do this as a MEI?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "You can invoice a foreign client as a MEI, and Wise will open a business account for one. The ceiling is the real constraint: R$81,000 a year, prorated by month if you registered part way through the year, and dollar invoices count towards it converted at the central bank rate. Two steady American clients will take you past that, and then you are looking at an ME under Simples Nacional instead. That ceiling is going up. Lei Complementar 238 of 2026, published on 21 October 2026, raises it to R$110,000 in 2027 and R$140,000 in 2028, so R$81,000 still applies to revenue earned in 2026. Press reports say the increase depends on the budget laws for those years allowing for the lost revenue, and we could not open the text of the law itself, so confirm the ceiling for your year with your accountant. Which Simples Nacional annex applies to exported technology and professional services is something we could not verify, and it changes what you pay, so that one is genuinely for an accountant."
+          "text": "You can invoice a foreign client as a MEI, and Wise will open a business account for one. The ceiling is the real constraint: R$81,000 a year, prorated by month if you registered part way through the year. Two steady American clients will take you past that, and then you are looking at an ME under Simples Nacional instead. Dollar invoices count towards the ceiling once converted to reais, and we could not find a primary source on which exchange rate and which date to use for a service invoice, so that is a question for your accountant. That ceiling is going up. Lei Complementar 238 of 21 October 2026 raises it to R$110,000 for 2027 and R$140,000 from 2028, so R$81,000 still applies to revenue earned in 2026. Article 3 of the law makes the increase conditional on the annual budget laws for 2027 to 2029 allowing for the lost revenue, so confirm the ceiling for your year with your accountant. Which Simples Nacional annex applies to exported technology and professional services is something we could not verify, and it changes what you pay, so that one is genuinely for an accountant."
          }
         },
         {
@@ -5824,6 +5884,11 @@
     {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
      "rel": "noopener noreferrer"
     },
     {
@@ -5998,8 +6063,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 4649,
-   "mainTextHash": "060348b65eea"
+   "wordCount": 5169,
+   "mainTextHash": "8ca1c92d8f7e"
   },
   "/receive/usd-to-uzs": {
    "title": "Receive USD in Uzbekistan: real costs (2026) | Paid Across",
@@ -6046,7 +6111,7 @@
        "@id": "https://paidacross.com/receive/usd-to-uzs#article",
        "headline": "How to receive USD in Uzbekistan: why IT Park is the wrong answer for freelancers",
        "datePublished": "2026-09-25T00:00:00+00:00",
-       "dateModified": "2026-11-12T00:00:00+00:00",
+       "dateModified": "2026-11-27T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-uzs",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -6116,7 +6181,7 @@
          "name": "Can my US client just wire dollars to my Uzbek bank account?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, and for most freelancers this is the setup to aim for. Article 12 of the currency law gives residents the right to open foreign currency accounts at Uzbek banks. Your client sends an ordinary international wire, the dollars land in a dollar account in your name, and Uzpromstroybank at least publishes free account opening, with no fee anywhere in its tariff for foreign currency arriving by transfer. What you cannot find out in advance is what the correspondent banks deduct on the way, because none of them publish it. On a $500 invoice that uncertainty is a real cost. On a $5,000 one it stops mattering much."
+          "text": "Yes, and for most freelancers this is the setup to aim for. Article 12 of the currency law gives residents the right to open foreign currency accounts at Uzbek banks. Your client sends an ordinary international wire, the dollars land in a dollar account in your name, and Uzpromstroybank at least publishes free account opening, and its tariff lists putting non-cash funds into an individual's accounts as free, which we read as covering an inbound wire. What you cannot find out in advance is what the correspondent banks deduct on the way, because none of them publish it. On a $500 invoice that uncertainty is a real cost. On a $5,000 one it stops mattering much."
          }
         },
         {
@@ -6132,7 +6197,7 @@
          "name": "Can a client just pay me through Western Union or Remitly? It looks much cheaper.",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "It reaches Uzbekistan, it can even pay you in dollars, and you should still not use it. What it is not, once you check, is cheaper. Western Union advertises dollars to dollars into Uzbek bank accounts. Remitly charges $0.99 to send dollars for som, and between $5.99 and $24.99 depending on size to send dollars as dollars. But Wise is itself a SWIFT wire on this corridor, and it publishes an Uzbekistan fee of $13.79 a transfer, plus roughly 0.07% to 0.17% if your client pays from a US bank account, depending which pay-in Wise offers them, a figure from Wise's pricing system that its public Uzbekistan page does not show. That is roughly $14 to $15 on a $500 invoice and about $15 to $17 on a $2,000 one, and our table prices the dearer end. So it depends on your invoice size, and we would rather split the answer than round it in our own favour. At $2,000 Wise beats Remitly, about $15 to $17 against $24.99. At $500 Remitly wins, $8.99 against about $14 to $15, because Wise charges per transfer and Remitly charges by band. What does not change is the part that actually decides it: Remitly bars the transaction and Wise does not. The $35 in our table is a generic correspondent wire from your client's own bank, not the price of a wire as such, and quoting the apps against it flattered them. Xoom, PayPal's, sends there too. The problem is that all of them are consumer services and they say so in writing. Western Union: we only accept payments and send money to Accounts used for personal, not business, purposes. Remitly, clause 3.3 of its current User Agreement: only made available to consumers, meaning for use by individuals for personal, family, or household purposes, and using it for business purposes puts you in breach. Paysend, at 5.1(a): your account may be used only for personal, family, or household purposes and cannot be used for business related activities unless specifically authorized by us, with business to business settlement transactions given as an example of a business purpose. Note the wording, because it matters: that is a conditional bar rather than a flat prohibition. Somebody paying your invoice is a business purpose, and the risk sits on your side of the transfer, because what these services reserve is the right to claw the money back and shut the account. Losing access to a $3,000 payment costs more than any fee you might have saved, and on these numbers you were not saving one. The honest caveat is that Remitly and Paysend both sell business products built for precisely this, and Remitly Business says it exists for US businesses paying freelancers and contractors overseas. Neither publishes the list of countries its business product covers, so we cannot tell you Uzbekistan is on it. Ask your client to check, and use a wire or Payoneer until they have."
+          "text": "It reaches Uzbekistan, it can even pay you in dollars, and you should still not use it. What it is not, once you check, is cheaper. Western Union advertises dollars to dollars into Uzbek bank accounts. Remitly charges $0.99 to send dollars for som, and between $5.99 and $24.99 depending on size to send dollars as dollars. But Wise is itself a SWIFT wire on this corridor, and it publishes an Uzbekistan fee of $13.79 a transfer, plus 0.17% if your client pays by ACH direct debit from a US bank account, the payment method fee in Wise's own US fee disclosure, which its public Uzbekistan page does not break out. That is about $15 on a $500 invoice and about $17 on a $2,000 one, which is what our table prices. So it depends on your invoice size, and we would rather split the answer than round it in our own favour. At $2,000 Wise beats Remitly, about $17 against $24.99. At $500 Remitly wins, $8.99 against about $15, because Wise charges per transfer and Remitly charges by band. What does not change is the part that actually decides it: Remitly bars the transaction and Wise does not. The $35 in our table is a generic correspondent wire from your client's own bank, not the price of a wire as such, and quoting the apps against it flattered them. Xoom, PayPal's, sends there too. The problem is that all of them are consumer services and they say so in writing. Western Union: we only accept payments and send money to Accounts used for personal, not business, purposes. Remitly, clause 3.3 of its current User Agreement: only made available to consumers, meaning for use by individuals for personal, family, or household purposes, and using it for business purposes puts you in breach. Paysend, at 5.1(a): your account may be used only for personal, family, or household purposes and cannot be used for business related activities unless specifically authorized by us, with business to business settlement transactions given as an example of a business purpose. Note the wording, because it matters: that is a conditional bar rather than a flat prohibition. Somebody paying your invoice is a business purpose, and the risk sits on your side of the transfer, because what these services reserve is the right to claw the money back and shut the account. Losing access to a $3,000 payment costs more than any fee you might have saved, and on these numbers you were not saving one. The honest caveat is that Remitly and Paysend both sell business products built for precisely this, and Remitly Business says it exists for US businesses paying freelancers and contractors overseas. Neither publishes the list of countries its business product covers, so we cannot tell you Uzbekistan is on it. Ask your client to check, and use a wire or Payoneer until they have."
          }
         },
         {
@@ -6156,7 +6221,7 @@
          "name": "Self-employed or individual entrepreneur, which should a freelancer register as?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Self-employed, for almost anyone reading this. It is free to register through the tax app, your income from registered activity is excluded from aggregate personal income, you can pay a voluntary social tax of at least one base reference value a year to count the time toward your work record, which is the tax authority's reading, though one news report on a February 2026 amendment says a month, so confirm it with the tax office, and you are outside the foreign trade registration system entirely. The limits are real but narrow: you cannot hire anyone, and you cannot be self-employed and a registered individual entrepreneur at the same time. The list of activities you can register for also shrank on 1 January 2026, from 112 to 72 according to the Tax Committee, and we could not read the new list, so check that your service is still on it before you register. Whether you can be self-employed while also holding a salaried job is genuinely unsettled in what we could read. The resolution that governs self-employment, Cabinet of Ministers resolution 806 of 2020, is reported as ruling it out, and several current practitioner guides say the opposite, that it is fine as long as the activities differ. On lex.uz only the metadata for 806 renders, not the operative text, so we cannot settle it from the source. If you have a job and want to register, ask the tax office rather than taking either answer from a guide, ours included. An individual entrepreneur is a business entity, which means contract registration and more filing. Note that the government page describing entrepreneur registration still quotes an old reference value and still describes the fixed income tax regime that was abolished for 2026, so read it for structure and not for numbers."
+          "text": "Self-employed, for almost anyone reading this. It is free to register through the tax app, your income from registered activity is excluded from aggregate personal income, you can pay a voluntary social tax of at least one base reference value a year to count the time toward your work record, which is the tax authority's reading, though one news report on a February 2026 amendment says a month, so confirm it with the tax office. A draft presidential decree that the Ministry of Economy and Finance put out for public discussion in September 2026 would make a payment of one base reference value a year compulsory from 1 January 2027, payable in parts over the year, and we have not found it adopted. You are also outside the foreign trade registration system entirely. The limits are real but narrow: you cannot hire anyone, and you cannot be self-employed and a registered individual entrepreneur at the same time. The list of activities you can register for also shrank on 1 January 2026, from 112 to 72 according to the Tax Committee, and the government portal now publishes the 72-item list, so check that your service is still on it before you register. Holding a salaried job alongside is narrower than many guides say. The regulation approved by Cabinet of Ministers resolution 806 of 2020 says, in its Uzbek text on lex.uz (chapter 1, clause 5), that a self-employed person may not use hired workers and may not work as a hired employee of a business entity, and the latest edition we read, dated 30 September 2026, leaves that clause unchanged. The Russian page on lex.uz still shows only the act's details and says the text is in Uzbek. Several practitioner guides say a job is fine as long as the activities differ. Our reading is that the clause as written does not support that where your employer is a business, and it does not mention other employers, such as a state body, either way. If you have a job and want to register, ask the tax office rather than taking either answer from a guide, ours included. An individual entrepreneur is a business entity, which means contract registration and more filing. Note that the government page describing entrepreneur registration still quotes an old reference value and still describes the fixed income tax regime that was abolished for 2026, so read it for structure and not for numbers."
          }
         },
         {
@@ -6164,7 +6229,7 @@
          "name": "How much tax do I pay on money from foreign clients in 2026?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "About 1% of turnover, plus an optional social tax of at least one base reference value a year, which you should confirm with the tax office. Presidential resolution PP-247 of August 2025 sets turnover tax for individual entrepreneurs and self-employed persons with annual turnover up to 1 billion sum at 1%, effective 1 January 2026. The same act removed the exemption that had kept self-employed people under 100 million sum out of turnover tax altogether, and abolished the fixed income tax regime for entrepreneurs. The resolution does mention 31 December 2030, but in clause 2, as the deadline for introducing a special regime for online state and financial services through the digital platforms of payment companies. The clause that sets the 1% rate gives it no end date, so treat it as the current rate rather than a guaranteed one. Above the ceiling you move to standard treatment from the day you cross, and check the ceiling itself before planning around it: the threshold for being pushed onto the general tax regime was raised with effect from 1 June 2026 by a later decree, PF-100. We have now read that decree, and it sets the new threshold without mentioning PP-247 or the 1% rate, so it does not tell us whether the 1 billion sum ceiling for the 1% moved with it. We read the resolution text itself, and the memo the Tax Committee published for the self-employed on 28 December 2025 gives the same 1%, for turnover up to 1 billion sum, and cites the resolution. One caveat in the text: clause 5(г) keeps the existing Tax Code procedure for calculating and reporting tax on turnover outside the payment platforms the resolution sets up, and a bank wire from a client is unlikely to count as platform turnover. We read that clause as being about how the tax is worked out and filed rather than about the rate, and the Tax Committee memo attaches no platform condition to the 1%, but confirm with the tax office how your receipts are reported before you plan around it."
+          "text": "About 1% of turnover, plus an optional social tax of at least one base reference value a year, which you should confirm with the tax office. A draft decree put out for discussion in September 2026 would make that payment compulsory from 1 January 2027, and we have not found it adopted. Presidential resolution PP-247 of August 2025 sets turnover tax for individual entrepreneurs and self-employed persons with annual turnover up to 1 billion sum at 1%, effective 1 January 2026. The same act removed the exemption that had kept self-employed people under 100 million sum out of turnover tax altogether, and abolished the fixed income tax regime for entrepreneurs. The resolution does mention 31 December 2030, but in clause 2, as the deadline for introducing a special regime for online state and financial services through the digital platforms of payment companies. The clause that sets the 1% rate gives it no end date, so treat it as the current rate rather than a guaranteed one. Above the ceiling you move to standard treatment from the day you cross, and check the ceiling itself before planning around it: the threshold for being pushed onto the general tax regime was raised with effect from 1 June 2026 by a later decree, PF-100. We have now read that decree, and it sets the new threshold without mentioning PP-247 or the 1% rate, so it does not tell us whether the 1 billion sum ceiling for the 1% moved with it. We read the resolution text itself, and the memo the Tax Committee published for the self-employed on 28 December 2025 gives the same 1%, for turnover up to 1 billion sum, and cites the resolution. One caveat in the text: clause 5(г) keeps the existing Tax Code procedure for calculating and reporting tax on turnover outside the payment platforms the resolution sets up, and a bank wire from a client is unlikely to count as platform turnover. We read that clause as being about how the tax is worked out and filed rather than about the rate, and the Tax Committee memo attaches no platform condition to the 1%, but confirm with the tax office how your receipts are reported before you plan around it."
          }
         },
         {
@@ -6345,6 +6410,11 @@
      "rel": "noopener noreferrer"
     },
     {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
+     "rel": "noopener noreferrer"
+    },
+    {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
      "rel": "noopener noreferrer"
@@ -6509,8 +6579,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 8125,
-   "mainTextHash": "488a3551967a"
+   "wordCount": 8379,
+   "mainTextHash": "d5a1cb574399"
   },
   "/receive/usd-to-inr": {
    "title": "Receive USD in India: real costs compared 2026 | Paid Across",
@@ -6557,7 +6627,7 @@
        "@id": "https://paidacross.com/receive/usd-to-inr#article",
        "headline": "How to receive USD in India: the GST nobody quotes, and the register nobody checks",
        "datePublished": "2026-09-25T00:00:00+00:00",
-       "dateModified": "2026-11-09T00:00:00+00:00",
+       "dateModified": "2026-11-27T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-inr",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -6611,7 +6681,7 @@
          "name": "Can an Indian freelancer really get US account details from Wise?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, and the confusion is about the word business. Wise's India receiving product is licensed as a cross-border payment aggregator for business customers, which makes people assume they need a company. They do not. Wise lists five accepted categories and the first is sole trader or freelancer: you make money as an individual, your PAN is under your personal name, and your rupee receiving account is under your personal name. That is the whole requirement. The separate sole proprietorship category, for people trading under a business name, is the one that asks for a GST number or an IEC. Verification runs as video KYC using Aadhaar OTP, PAN and Digilocker, and Wise says the account is usable within two working days. The details you get are US domestic ones, so your client pays them like any American supplier rather than sending an international wire."
+          "text": "Yes, and the confusion is about the word business. Wise's India receiving product is licensed as a cross-border payment aggregator for business customers, which makes people assume they need a company. They do not. Wise lists five accepted categories and the first is sole trader or freelancer: you make money as an individual, your PAN is under your personal name, and your rupee receiving account is under your personal name. Add your Aadhaar, which Wise checks on a video KYC call you must take from inside India, and you need no company and no GST number. The separate sole proprietorship category, for people trading under a business name, is the one that asks for a GST number or an IEC. Verification runs as video KYC using Aadhaar OTP, PAN and Digilocker, and Wise says the account is usable within two working days. The details you get are US domestic ones, so your client pays them like any American supplier rather than sending an international wire."
          }
         },
         {
@@ -6810,6 +6880,11 @@
      "rel": "noopener noreferrer"
     },
     {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
+     "rel": "noopener noreferrer"
+    },
+    {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
      "rel": "noopener noreferrer"
@@ -6965,24 +7040,24 @@
     }
    ],
    "status": 200,
-   "wordCount": 5102,
-   "mainTextHash": "9f9d1767ef12"
+   "wordCount": 5191,
+   "mainTextHash": "4502ef898ee6"
   },
   "/receive/usd-to-cop": {
    "title": "Receive USD in Colombia: real costs (2026) | Paid Across",
-   "description": "Real cost of receiving USD in Colombia: service exports need not use the exchange market, there is no dollar account here, and IVA has a checklist.",
+   "description": "Real cost of receiving USD in Colombia: service exports need not use the exchange market, Colombian banks cannot hold your dollars, and IVA has a checklist.",
    "canonical": "https://paidacross.com/receive/usd-to-cop",
    "robots": null,
    "og": {
     "og:title": "Receive USD in Colombia: real costs (2026)",
-    "og:description": "Real cost of receiving USD in Colombia: service exports need not use the exchange market, there is no dollar account here, and IVA has a checklist.",
+    "og:description": "Real cost of receiving USD in Colombia: service exports need not use the exchange market, Colombian banks cannot hold your dollars, and IVA has a checklist.",
     "og:url": "https://paidacross.com/receive/usd-to-cop",
     "og:type": "article"
    },
    "twitter": {
     "twitter:card": "summary_large_image",
     "twitter:title": "Receive USD in Colombia: real costs (2026)",
-    "twitter:description": "Real cost of receiving USD in Colombia: service exports need not use the exchange market, there is no dollar account here, and IVA has a checklist."
+    "twitter:description": "Real cost of receiving USD in Colombia: service exports need not use the exchange market, Colombian banks cannot hold your dollars, and IVA has a checklist."
    },
    "jsonld": [
     {
@@ -7013,7 +7088,7 @@
        "@id": "https://paidacross.com/receive/usd-to-cop#article",
        "headline": "How to receive USD in Colombia: free to arrive, hard to keep in dollars",
        "datePublished": "2026-09-27T00:00:00+00:00",
-       "dateModified": "2026-11-09T00:00:00+00:00",
+       "dateModified": "2026-11-28T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-cop",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -7075,7 +7150,7 @@
          "name": "Do I need to file a declaracion de cambio when a US client pays me?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Not by default, and the reason is definitional rather than an absence of a rule. Article 88 defines the declaracion de cambio as the information on exchange operations channelled through the regulated market. Your service receipts do not have to be channelled, because article 41 does not list services, so nothing obliges you to declare them. That changes if you choose to channel them, which selling the dollars to a Colombian bank can amount to, and we come back to that below. There is one restriction that comes with being in the free market and you should hear it from us. Article 82 limits what you may do with foreign currency you did not channel: sell it to other residents, spend it on specified things like international freight and tickets and card purchases, invest it abroad, or channel it voluntarily. Read plainly, the two moves a freelancer wants are both permitted, selling the dollars for pesos or spending them abroad. Selling them through a Colombian bank is where paperwork can come back in: article 36 makes voluntarily channelled currency part of the exchange market, and Banco de la Republica has a declaration form for service income channelled this way, Formulario No. 5. The bank may ask you for it, so ask the bank which form it wants. We mention it so this page does not look like it only read the articles that helped."
+          "text": "Not by default, and the reason is definitional rather than an absence of a rule. Article 88 defines the declaracion de cambio as the information on exchange operations channelled through the regulated market. Your service receipts do not have to be channelled, because article 41 does not list services, so nothing obliges you to declare them. That changes if you choose to channel them, which selling the dollars to a Colombian bank can amount to, and we come back to that below. There is one restriction that comes with being in the free market and you should hear it from us. Article 82 limits what you may do with foreign currency you did not channel: sell it to other residents, spend it on specified things like international freight and tickets and card purchases, invest it abroad, or channel it voluntarily. Read plainly, the two moves a freelancer wants are both permitted, selling the dollars for pesos or spending them abroad. Selling them through a Colombian bank is where paperwork can come back in: article 36 makes voluntarily channelled currency part of the exchange market, and Banco de la Republica's rules call for a declaracion de cambio for services, transfers and other concepts when service income is channelled this way, the declaration that used to be Formulario No. 5. The bank may ask you for it, so ask the bank which form it wants. We mention it so this page does not look like it only read the articles that helped."
          }
         },
         {
@@ -7115,7 +7190,7 @@
          "name": "Can my client just send the money to my Nequi or Daviplata?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Not in any way you should build on. Both are consumer products that receive money when a person decides to send it to you: an app link, a PayPal pull, or a remittance company. Neither gives you a SWIFT code, an IBAN, or an account and routing number, which means there is nothing to put on an invoice and nothing a US company's accounts payable system can pay on net thirty. Keep two sets of limits apart here. The Payoneer route into Nequi is capped at $2,000 a month on a deposito de bajo monto and $5,000 on a cuenta de ahorros, with $2,000 the most in any one movement. Nequi's own limits are a separate thing: COP 11,024,727.50 a month on a deposito de bajo monto, which Nequi frames both as what you can send, withdraw and pay in a month and as a balance ceiling, since it says that once you hit the top you cannot receive any more money. That second framing is the one that matters to someone being paid. A cuenta de ahorros has no cap at all. So the caps are an argument against that particular route, not against Nequi. The Payoneer to Nequi route is one exception, and Wise, which says it can send pesos to Nequi wallets, is another. Both are a provider's product with Nequi at the end of it, so your client still pays the provider first."
+          "text": "Not in any way you should build on. Both are consumer products that receive money when a person decides to send it to you: an app link, a PayPal pull, or a remittance company. Neither gives you a SWIFT code, an IBAN, or an account and routing number, which means there is nothing to put on an invoice and nothing a US company's accounts payable system can pay on net thirty. Keep two sets of limits apart here. The Payoneer route into Nequi is capped at $2,000 a month on a deposito de bajo monto and $5,000 on a cuenta de ahorros, with $2,000 the most in any one movement. Nequi's own limits are a separate thing: COP 11,024,727 a month on a deposito de bajo monto, which Nequi frames both as what you can send, withdraw and pay in a month and as a balance ceiling, since it says that once you hit the top you cannot receive any more money. That second framing is the one that matters to someone being paid. A cuenta de ahorros has no cap at all. So the caps are an argument against that particular route, not against Nequi. The Payoneer to Nequi route is one exception, and Wise, which says it can send pesos to Nequi wallets, is another. Both are a provider's product with Nequi at the end of it, so your client still pays the provider first."
          }
         },
         {
@@ -7147,7 +7222,7 @@
          "name": "What is the cheapest way to receive USD in Colombia?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Wise, on published numbers, and by a margin wide enough that it is worth one awkward email to your client. Free to receive by ACH, then about $1.97 plus 1.36% to convert and pay out to your Colombian bank account at the live interbank mid, which Wise's own send page showed as $15.57 on a thousand dollars in November 2026. Wise's own pages disagree on whether a peso transfer can be paid from your Wise balance, so test a small conversion in the app before you rely on it. Payoneer is workable but its exit is priced as a range it will not narrow. PayPal is around 9% all in and is the thing most people reading this are currently using. Two caveats we will not bury. Wise pays us a commission, so our incentive and our recommendation point the same way here, and you should weigh that. And our comparison has a hole in it: Global66 sells a competing dollar account with US details and publishes no figure we could find for receiving dollars or converting them to pesos, so we cannot tell you where it sits. Run your own numbers for your own invoice size in the calculator above rather than taking a ranking computed at a thousand dollars."
+          "text": "Wise, on published numbers, and by a margin wide enough that it is worth one awkward email to your client. Free to receive by ACH, then about $1.93 plus 1.36% to convert and pay out to your Colombian bank account at the live interbank mid, which Wise's own send page showed as $15.54 on a thousand dollars on 18 November 2026. Wise's own pages disagree on whether a peso transfer can be paid from your Wise balance, so test a small conversion in the app before you rely on it. Payoneer is workable but its exit is priced as a range it will not narrow. PayPal is around 9% all in and is the thing most people reading this are currently using. Two caveats we will not bury. Wise pays us a commission, so our incentive and our recommendation point the same way here, and you should weigh that. And our comparison has a hole in it: Global66 sells a competing dollar account with US details and publishes no figure we could find for receiving dollars or converting them to pesos, so we cannot tell you where it sits. One more limit: Wise's US send page caps a peso transfer at $2,900 while its guide to COP transfers says $56,000, so above $2,900 our calculator still prices Wise but does not rank it. Run your own numbers for your own invoice size in the calculator above rather than taking a ranking computed at a thousand dollars."
          }
         }
        ]
@@ -7275,6 +7350,11 @@
     {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
      "rel": "noopener noreferrer"
     },
     {
@@ -7432,8 +7512,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 5086,
-   "mainTextHash": "69f5c88110a3"
+   "wordCount": 5385,
+   "mainTextHash": "a55b88899a99"
   },
   "/receive/usd-to-zar": {
    "title": "Receive USD in South Africa: real costs (2026) | Paid Across",
@@ -7480,7 +7560,7 @@
        "@id": "https://paidacross.com/receive/usd-to-zar#article",
        "headline": "How to receive USD in South Africa: repatriate, but do not convert",
        "datePublished": "2026-10-23T00:00:00+00:00",
-       "dateModified": "2026-11-15T00:00:00+00:00",
+       "dateModified": "2026-11-22T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-zar",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -7558,7 +7638,7 @@
          "name": "What happens if the bank picks the wrong category for me?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "You get a window to fix it, and you should use it. Under about R50,000 per transaction a natural person may not have to complete the full form at all, provided the purpose is disclosed clearly in the payment message. But the dispensation comes with a condition: where no mandate is in place, the bank must send you a confirmation after each transaction stating the category it reported, and if you disagree you must dispute it within 14 days. That is the reason to read the message your bank sends rather than ignoring it. A caution on consequences: the manual prescribes no penalty on you for a wrong code. What it does create is a misreported category that reaches both the Reserve Bank and SARS, and a 14 day window in which it is easy to correct. We are not going to invent a fine."
+          "text": "You get a window to fix it, and you should use it. Under about R50,000 per transaction a natural person may not have to complete the full form at all, provided the purpose is disclosed clearly in the payment message. But the dispensation comes with a condition: where no mandate is in place, the bank must send you a confirmation after each transaction stating the category it reported, and if you disagree you must dispute it within 14 days. That is the reason to read the message your bank sends rather than ignoring it. A caution on consequences: we found no penalty in the manual aimed specifically at a wrong code. It does say, in general terms, that action may be taken for transgressions of the regulations and non-compliance with the manual, and that its directives need to be adhered to by both the bank and its clients. What a wrong code certainly creates is a misreported category that reaches both the Reserve Bank and SARS, and a 14 day window in which it is easy to correct. We are not going to invent a fine."
          }
         },
         {
@@ -7728,6 +7808,11 @@
      "rel": "noopener noreferrer"
     },
     {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
+     "rel": "noopener noreferrer"
+    },
+    {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
      "rel": "noopener noreferrer"
@@ -7891,8 +7976,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 4832,
-   "mainTextHash": "be9c7d2d07bc"
+   "wordCount": 4942,
+   "mainTextHash": "2ab63873fdf2"
   },
   "/receive/usd-to-ars": {
    "title": "Receive USD in Argentina: real costs (2026) | Paid Across",
@@ -7939,7 +8024,7 @@
        "@id": "https://paidacross.com/receive/usd-to-ars#article",
        "headline": "How to receive USD in Argentina: you can keep the dollars now",
        "datePublished": "2026-10-23T00:00:00+00:00",
-       "dateModified": "2026-11-16T00:00:00+00:00",
+       "dateModified": "2026-11-30T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-ars",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -8017,7 +8102,7 @@
          "name": "Does Wise work for getting paid in Argentina?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "In two ways, and only one of them is a single step. Wise carries dollars to an Argentine bank account by SWIFT for a published Swift payout fee of $13.47, with the intermediary bank deductions predicted and pre-funded so you get the full amount. That is the figure in our table, with nothing added for the way your client pays in, because Wise does not charge to receive an ACH payment into your dollar details. It may not be the whole cost: Wise's own worked example for a Swift send paid from a Wise balance adds a separate Wise fee, 1.13 USD in that example, on top of the Swift payout fee, so check the total on your own screen. Combined with the ban on your bank charging you to receive, that is the cheapest clean route here at a thousand dollars, though below roughly 450 dollars Payoneer's roughly 3% dollar withdrawal comes out cheaper on our figures. Pesos are different. Your client cannot send pesos: Wise's US send page says it is not there yet and offers a waiting list. Wise does pay pesos out to any Argentine bank account, and you can reach that by converting dollars you already hold in your Wise account and sending them to your own CBU. You will need the full name, address, CBU and CUIT or CUIL, the pesos can only come from a conversion inside Wise rather than from an outside deposit, and Wise caps it at the equivalent of USD 18,000 per transfer, per calendar month. We have left that route out of our table rather than price it, because we could not find a Wise public page that shows a price for it, and the only quotes we could get come from Wise's pricing system, which does not say which ways of paying in can reach a peso payout."
+          "text": "In two ways, and only one of them is a single step. Wise carries dollars to an Argentine bank account by SWIFT for a published Swift payout fee of $13.47, with the intermediary bank deductions predicted and pre-funded so you get the full amount. That is the figure in our table, with nothing added for the way your client pays in, because Wise does not charge to receive an ACH payment into your dollar details. It may not be the whole cost: Wise's own worked example for a Swift send paid from a Wise balance adds a separate Wise fee, 1.13 USD in that example, on top of the Swift payout fee, so check the total on your own screen. Combined with the ban on your bank charging you to receive, that is the cheapest clean route here at a thousand dollars, though below roughly 450 dollars Payoneer's roughly 3% dollar withdrawal comes out cheaper on our figures. Pesos are different. Your client cannot send pesos: Wise's US send page says it is not there yet and offers a waiting list. Wise does pay pesos out to any Argentine bank account, and you can reach that by converting dollars you already hold in your Wise account and sending them to your own CBU. You will need the full name, address, CBU and CUIT or CUIL, the pesos can only come from a conversion inside Wise rather than from an outside deposit, and Wise caps it at the equivalent of USD 18,000 per transfer, per calendar month, with a much lower limit of 600,000 pesos per transfer, roughly 400 dollars at the late-October rate, once the pesos are already sitting in your Wise balance. We have left that route out of our table rather than price it, because we could not find a Wise public page that shows a price for it, and the only quotes we could get come from Wise's pricing system, which does not say which ways of paying in can reach a peso payout."
          }
         },
         {
@@ -8041,7 +8126,7 @@
          "name": "What do I keep as proof the money came from abroad?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "There is no single certificate like the ones India or Bangladesh issue. What you keep is the export invoice, issued through the tax authority's system after enabling an export point of sale and carrying the destination country's tax identifier in the buyer field, together with the bank's settlement records for the operation. Where you invoice in pesos, the rate to use is the Banco Nacion buying rate from the day before you issue. Keep the invoice and the bank records together, because they need to tell the same story."
+          "text": "There is no single certificate like the ones India or Bangladesh issue. What you keep is the export invoice, issued through the tax authority's system after enabling an export point of sale and carrying in the buyer's CUIT field the CUIT the tax authority lists for your client's country in its published CUIT by country table, together with the bank's settlement records for the operation. The export invoice can be issued in pesos or in a foreign currency. If you issue it in dollars, it is converted to pesos at Banco Nacion's selling rate for transfers at the close of the business day before you issue, and the electronic invoicing system fills that rate in for you. Keep the invoice and the bank records together, because they need to tell the same story."
          }
         },
         {
@@ -8175,6 +8260,11 @@
     {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
      "rel": "noopener noreferrer"
     },
     {
@@ -8331,8 +8421,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 4206,
-   "mainTextHash": "b516368f58b8"
+   "wordCount": 4427,
+   "mainTextHash": "5036132edae0"
   },
   "/receive/usd-to-pln": {
    "title": "Receive USD in Poland: real costs (2026) | Paid Across",
@@ -8379,7 +8469,7 @@
        "@id": "https://paidacross.com/receive/usd-to-pln#article",
        "headline": "How to receive USD in Poland: the transfer is cheap, the tax choice is not",
        "datePublished": "2026-10-23T00:00:00+00:00",
-       "dateModified": "2026-11-10T00:00:00+00:00",
+       "dateModified": "2026-11-24T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-pln",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -8465,7 +8555,7 @@
          "name": "Do I have to use the national e-invoicing system for a US client?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, and this is the thing most likely to make an otherwise good guide wrong by omission. Structured e-invoicing through the national system became mandatory on 1 February 2026 for the very largest businesses and on 1 April 2026 for everyone else. A Polish freelancer invoicing a foreign business sits in no exclusion. There is a transitional easement until 31 December 2026, stated on the system's own official pages, letting you issue outside the system in a month where such invoices total no more than 10,000 zloty including VAT. The official wording is that they must not exceed 10,000, so 10,000 itself is still inside the easement, and once an invoice takes you past it, that invoice and every one after it go through the system, even if a later month stays under the limit. The practical question is what your client sees, and the system's own FAQ answers it directly: a foreign customer has no Polish tax identifier, cannot log in and cannot download the invoice, so you issue it in the system and then send the client the document separately however you have agreed, typically a PDF by email, carrying a QR code that lets them verify the invoice really exists in the system. So your workflow changes and your client's does not."
+          "text": "Yes, and this is the thing most likely to make an otherwise good guide wrong by omission. Structured e-invoicing through the national system became mandatory on 1 February 2026 for the very largest businesses and on 1 April 2026 for everyone else. A Polish freelancer invoicing a foreign business sits in no exclusion. There is a transitional easement until 31 December 2026, stated on the system's own official pages, letting you issue outside the system in a month where such invoices total no more than 10,000 zloty including VAT. The official wording is that they must not exceed 10,000, so 10,000 itself is still inside the easement, and once an invoice takes you past it, that invoice and every one after it go through the system, even if a later month stays under the limit. The easement is temporary: it ends on 31 December 2026, and in the ministry's own worked example a small business that stayed under the limit has to use the system from 1 January 2027, so plan on every invoice to your US client going through it from January. The practical question is what your client sees, and the system's own FAQ answers it directly: a foreign customer has no Polish tax identifier, cannot log in and cannot download the invoice, so you issue it in the system and then send the client the document separately however you have agreed, typically a PDF by email, carrying a QR code that lets them verify the invoice really exists in the system. So your workflow changes and your client's does not."
          }
         },
         {
@@ -8481,7 +8571,7 @@
          "name": "Can I keep the dollars instead of converting them?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, and Poland makes this easier than any other country on this site because there is no currency law to satisfy. mBank's foreign-currency account is free to open and run and comes in ten currencies including dollars, so you can take a dollar payment, hold it, and sell when you choose. The catch is purely commercial rather than legal, and it runs the other way from most corridors here: Wise publishes a $27.24 Swift fee to carry dollars to Poland, which it says does not include what it charges for how you pay for the transfer, against $4.38 on its own send page to convert and pay out zloty on a thousand dollars. So holding dollars costs noticeably more at ordinary invoice sizes. Do it because you want to choose when you sell, not to save money. And remember the spread is deferred, not escaped: you pay it whenever you convert, and if you let a Polish bank do the converting into a mismatched account it may cross twice."
+          "text": "Yes, and Poland makes this easier than any other country on this site because there is no exchange control in the way. mBank's foreign-currency account is free to open and run and comes in ten currencies including dollars, so you can take a dollar payment, hold it, and sell when you choose. The catch is purely commercial rather than legal, and it runs the other way from most corridors here: Wise publishes a $27.24 Swift fee to carry dollars to Poland, which it says does not include what it charges for how you pay for the transfer, against $4.35 on its own send page, read on 24 November 2026, to convert and pay out zloty on a thousand dollars. So holding dollars costs noticeably more at ordinary invoice sizes. Do it because you want to choose when you sell, not to save money. And remember the spread is deferred, not escaped: you pay it whenever you convert, and if you let a Polish bank do the converting into a mismatched account it may cross twice."
          }
         },
         {
@@ -8615,6 +8705,11 @@
     {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
      "rel": "noopener noreferrer"
     },
     {
@@ -8776,24 +8871,24 @@
     }
    ],
    "status": 200,
-   "wordCount": 4207,
-   "mainTextHash": "20389c892777"
+   "wordCount": 4419,
+   "mainTextHash": "a15b3acd57ff"
   },
   "/receive/usd-to-uah": {
    "title": "Receive USD in Ukraine: real costs (2026) | Paid Across",
-   "description": "Real cost of receiving USD in Ukraine: no forced conversion, the two banks we could price charge nothing to receive a wire, and Wise cannot give you an account.",
+   "description": "Real cost of receiving USD in Ukraine: no forced conversion, the two banks we priced take a wire free on most accounts, and Wise cannot give you an account.",
    "canonical": "https://paidacross.com/receive/usd-to-uah",
    "robots": null,
    "og": {
     "og:title": "Receive USD in Ukraine: real costs (2026)",
-    "og:description": "Real cost of receiving USD in Ukraine: no forced conversion, the two banks we could price charge nothing to receive a wire, and Wise cannot give you an account.",
+    "og:description": "Real cost of receiving USD in Ukraine: no forced conversion, the two banks we priced take a wire free on most accounts, and Wise cannot give you an account.",
     "og:url": "https://paidacross.com/receive/usd-to-uah",
     "og:type": "article"
    },
    "twitter": {
     "twitter:card": "summary_large_image",
     "twitter:title": "Receive USD in Ukraine: real costs (2026)",
-    "twitter:description": "Real cost of receiving USD in Ukraine: no forced conversion, the two banks we could price charge nothing to receive a wire, and Wise cannot give you an account."
+    "twitter:description": "Real cost of receiving USD in Ukraine: no forced conversion, the two banks we priced take a wire free on most accounts, and Wise cannot give you an account."
    },
    "jsonld": [
     {
@@ -8824,7 +8919,7 @@
        "@id": "https://paidacross.com/receive/usd-to-uah#article",
        "headline": "How to receive USD in Ukraine: nobody makes you convert, and Wise will not take you",
        "datePublished": "2026-10-26T00:00:00+00:00",
-       "dateModified": "2026-11-11T00:00:00+00:00",
+       "dateModified": "2026-11-25T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-uah",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -8942,7 +9037,7 @@
          "name": "Can I use Diia City and its 5% rate?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Almost certainly not, and the reason is who the regime is written for. The 5% personal income tax attaches to salary and to gig contract pay handed out BY a company that is a Diia City resident, and that resident is a Ukrainian legal entity which has to keep meeting monthly tests, reported as an average remuneration floor and a minimum headcount of employees and gig specialists. A sole trader invoicing a US client directly is nobody's gig specialist, so the regime does not reach you. It becomes relevant if you stop freelancing and join a Ukrainian company inside the regime. Our sources here are a professional services brochure and Ukrainian tax press, because the Diia City site did not resolve for us and the law itself would not load, so treat the thresholds as indicative."
+          "text": "Almost certainly not, and the reason is who the regime is written for. The 5% personal income tax attaches to salary and to gig contract pay handed out BY a company that is a Diia City resident, and that resident is a Ukrainian legal entity which has to keep meeting resident tests, among them an average monthly remuneration floor and a minimum headcount of employees and gig specialists. A sole trader invoicing a US client directly is nobody's gig specialist, so the regime does not reach you. It becomes relevant if you stop freelancing and join a Ukrainian company inside the regime. The 5% rate is published on the Diia City portal, and the state Diia services page lists the resident tests as at least nine employees and gig specialists between them and average monthly pay of at least the equivalent of 1,200 euros. Neither page says how often those tests are checked, and the law itself would not load for us, so treat the thresholds as indicative and confirm them against the current law."
          }
         },
         {
@@ -8950,7 +9045,7 @@
          "name": "Does my bank charge me to receive the transfer?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "On the two banks whose tariffs we could open, no. monobank states that receiving an incoming transfer is free. PrivatBank charges nothing on a personal current account or a premium card, and 1% on its payout and internet cards, while noting that correspondent banks in the chain may take their own cut depending on whether your client chose to pay those charges. PrivatBank's package for IT sole traders prices opening and monthly servicing at nothing, and its IT business page credits Payoneer payouts to a sole trader account from 08:00 to 20:00 on working days rather than at any hour. What you cannot avoid is your client's own bank charging them to send, which is the figure in our table. One gap worth naming: neither bank publishes an inbound commission for a sole trader foreign currency account specifically, so the free figure is read off personal account and package schedules rather than a sole trader tariff."
+          "text": "On the two banks whose tariffs we could open, usually not. monobank states that receiving an incoming transfer is free. PrivatBank charges nothing on a personal current account, its Universal card or a premium card, and 1% on its payout and internet cards, while noting that correspondent banks in the chain may take their own cut depending on whether your client chose to pay those charges. PrivatBank's package for IT sole traders prices opening and monthly servicing at nothing, and its IT business page credits Payoneer payouts to a sole trader account from 08:00 to 20:00 on working days rather than at any hour. What you cannot avoid is your client's own bank charging them to send, which is the figure in our table. One gap worth naming: neither bank publishes an inbound commission for a sole trader foreign currency account specifically, so the free figure is read off personal account and package schedules rather than a sole trader tariff."
          }
         },
         {
@@ -9102,6 +9197,11 @@
     {
      "href": "https://open.er-api.com",
      "text": "open.er-api.com",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://fastforex.io",
+     "text": "FastForex",
      "rel": "noopener noreferrer"
     },
     {
@@ -9269,12 +9369,12 @@
     }
    ],
    "status": 200,
-   "wordCount": 5273,
-   "mainTextHash": "1bd41fcd8061"
+   "wordCount": 5488,
+   "mainTextHash": "b51fdef0220c"
   },
   "/rates/payoneer-usd-to-pkr": {
-   "title": "Payoneer USD to PKR rate today: what you net | Paid Across",
-   "description": "Today's mid-market USD to PKR rate, what Payoneer's published fees take out, and roughly what lands in your Pakistani bank account. Payoneer publishes no rate.",
+   "title": "Payoneer USD to PKR rate today: est. 267 rupees net",
+   "description": "Our estimate: about 266.53 PKR per dollar through Payoneer on a 1,000 USD client payment, at the middle of its withdrawal fee range. Mid-market rate: 276.41.",
    "canonical": "https://paidacross.com/rates/payoneer-usd-to-pkr",
    "robots": null,
    "og": {
@@ -9326,7 +9426,7 @@
        "headline": "Payoneer USD to PKR rate today, and what you can expect to receive",
        "description": "Today's mid-market USD to PKR rate, what Payoneer's published fees take out, and roughly what lands in your Pakistani bank account. Payoneer publishes no rate.",
        "datePublished": "2026-10-26T00:00:00+00:00",
-       "dateModified": "2026-11-16T00:00:00+00:00",
+       "dateModified": "2026-11-23T00:00:00+00:00",
        "author": {
         "@type": "Person",
         "name": "George I.",
@@ -9389,7 +9489,7 @@
          "name": "Did Payoneer add a 3% withdrawal fee in Pakistan?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Possibly, but we cannot confirm it for Pakistan. Pakistani press reported a 3% withdrawal fee in May 2025, and Payoneer's help centre has a fee update article that lists 3% of the transaction amount for a withdrawal to a bank account in a different currency, or in a currency that is not your local one. That article's table changes by country and shows no dates, and we could not see which of its rows, if any, apply to Pakistan. The reports said withdrawals to a bank account in a foreign currency, such as dollars, euros or pounds, and transfers to third-party bank accounts, now carry a flat 3%. Profit, citing The Express Tribune, added that Payoneer's currency conversion fees stayed in place with the new charges on top, and none of the reports we read said the 3% applies to a withdrawal converted to rupees. Profit also reported that Payoneer had not issued a statement, and none of the other outlets we read quoted Payoneer at all. A 3% charge would sit inside the 1.2% to 4% band in Payoneer's fee schedule, last updated 1 January 2026, and at the top of the 0.5% to 3% range in Payoneer's Pakistan article dated 30 June 2026, but it is 0.4 points above the 2.6% our table uses, so if it applies to your rupee withdrawals you will net a little less than the table shows. If you withdraw dollars to a dollar account, read the fee on the withdrawal screen before you confirm."
+          "text": "Possibly, but we cannot confirm it for Pakistan. Pakistani press reported a 3% withdrawal fee in May 2025, and Payoneer's help centre has a fee update article that lists 3% of the transaction amount for a withdrawal to a bank account in a different currency, or in a currency that is not your local one. That article's table changes with the country you select, and Payoneer says the date a change takes effect does too. With no country selected, its 3% withdrawal rows show 20 October 2024, and we could not see which of its rows, if any, apply to Pakistan. The reports said withdrawals to a bank account in a foreign currency, such as dollars, euros or pounds, and transfers to third-party bank accounts, now carry a flat 3%. Profit, citing The Express Tribune, added that Payoneer's currency conversion fees stayed in place with the new charges on top, and none of the reports we read said the 3% applies to a withdrawal converted to rupees. Profit also reported that Payoneer had not issued a statement, and none of the other outlets we read quoted Payoneer at all. A 3% charge would sit inside the 1.2% to 4% band in Payoneer's fee schedule, last updated 1 January 2026, and at the top of the 0.5% to 3% range in Payoneer's Pakistan article, which gives that range in its FAQ and 1.2% to 4% in its summary, but it is 0.4 points above the 2.6% our table uses, so if it applies to your rupee withdrawals you will net a little less than the table shows. If you withdraw dollars to a dollar account, read the fee on the withdrawal screen before you confirm."
          }
         },
         {
@@ -9405,7 +9505,7 @@
          "name": "What exchange rate does Payoneer use?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Its own. Payoneer converts at a rate it sets, which sits some distance below the mid-market rate, and its fee schedule describes that distance as a band of 1.2% to 4% for a withdrawal, while a separate Payoneer explainer says up to 2% for a withdrawal to a local bank account in a different currency. Payoneer's Pakistan article, dated 30 June 2026, gives a third figure: withdrawals between 0.5% and 3%, with FX fees usually 1% to 2% above market. None of the three says exactly where Pakistani rupees fall, and Payoneer does not publish the rate itself anywhere outside your account. The closest you can get to checking it is what this page does: take the mid-market rate at the moment you withdraw, compare it with the rate on your withdrawal screen, and the difference is what the conversion cost you."
+          "text": "Its own. Payoneer converts at a rate it sets, which sits some distance below the mid-market rate, and its fee schedule describes that distance as a band of 1.2% to 4% for a withdrawal, while a separate Payoneer explainer says up to 2% for a withdrawal to a local bank account in a different currency. Payoneer's Pakistan article repeats the 1.2% to 4% band for a rupee withdrawal in its summary, but its FAQ gives a third figure: withdrawals between 0.5% and 3%, with FX fees usually 1% to 2% above market. None of them says exactly where Pakistani rupees fall, and Payoneer does not publish the rate itself anywhere outside your account. The closest you can get to checking it is what this page does: take the mid-market rate at the moment you withdraw, compare it with the rate on your withdrawal screen, and the difference is what the conversion cost you."
          }
         },
         {
@@ -9445,7 +9545,7 @@
          "name": "How often does this page update?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The page checks our rate source for a new mid-market rate up to once an hour, but that source publishes a new rate only once a day, so the rate shown can be up to a day old. The date it was published is printed next to it, so you can see how fresh it is rather than trusting us. The Payoneer fee figures change far less often and are re-checked on a weekly rotation against Payoneer's own published pricing, with the date at the foot of the page showing when Payoneer's figures for every country we cover were last re-read in full, which can be older than this page's own update date. If you spot a figure that no longer matches Payoneer's own page, that is worth more to us than a compliment."
+          "text": "The page checks for a new mid-market rate up to once an hour, and only when someone opens it. The rate comes from FastForex, which updates at least once a minute, or, if FastForex is unavailable, from open.er-api.com, which updates once a day, so the rate can then be up to a day old. The source and the time or date of the rate are printed next to it, so you can see how fresh it is rather than trusting us. The Payoneer fee figures change far less often and are re-checked on a weekly rotation against Payoneer's own published pricing, with the date at the foot of the page showing when Payoneer's figures for every country we cover were last re-read in full, which can be older than this page's own update date. If you spot a figure that no longer matches Payoneer's own page, that is worth more to us than a compliment."
          }
         }
        ]
@@ -9544,12 +9644,12 @@
     }
    ],
    "status": 200,
-   "wordCount": 2315,
-   "mainTextHash": "72f05e823952"
+   "wordCount": 2416,
+   "mainTextHash": "fdb23698f337"
   },
   "/rates/payoneer-usd-to-bdt": {
-   "title": "Payoneer dollar rate in Bangladesh today | Paid Across",
-   "description": "Today's mid-market USD to BDT rate, what Payoneer's fees take out, and roughly what reaches your Bangladeshi bank or bKash. Payoneer publishes no rate.",
+   "title": "Payoneer dollar rate in Bangladesh today: est. 120 taka net",
+   "description": "Our estimate: about 120.48 BDT per dollar through Payoneer on a 1,000 USD client payment, at the middle of its withdrawal fee range. Mid-market rate: 124.95.",
    "canonical": "https://paidacross.com/rates/payoneer-usd-to-bdt",
    "robots": null,
    "og": {
@@ -9601,7 +9701,7 @@
        "headline": "Payoneer USD to BDT rate today, and what you can expect to receive",
        "description": "Today's mid-market USD to BDT rate, what Payoneer's fees take out, and roughly what reaches your Bangladeshi bank or bKash. Payoneer publishes no rate.",
        "datePublished": "2026-10-26T00:00:00+00:00",
-       "dateModified": "2026-11-10T00:00:00+00:00",
+       "dateModified": "2026-11-24T00:00:00+00:00",
        "author": {
         "@type": "Person",
         "name": "George I.",
@@ -9680,7 +9780,7 @@
          "name": "Does a Payoneer withdrawal count for the 2.5% freelancer incentive?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Only a withdrawal to a bank account can, because the incentive needs a Foreign Inward Remittance Certificate and only a bank issues one. Payoneer to bKash produces no certificate, and bKash's own Payoneer page says the government incentive does not apply to that service. Bangladesh Bank confirmed the 2.5% rate for individual freelancers for the year from 1 July 2026, and these incentives are expected to be phased out around the country's graduation from least developed country status, so check the current position with your bank before counting on it."
+          "text": "Only a withdrawal to a bank account can, because the incentive needs a Foreign Inward Remittance Certificate and only a bank issues one. Payoneer to bKash produces no certificate, and bKash's own Payoneer page says the government incentive does not apply to that service. Bangladesh Bank confirmed the 2.5% rate for individual freelancers for the year from 1 July 2026. These incentives are expected to be phased out around the country's graduation from least developed country status. That graduation had been due on 24 November 2026, but on 29 October 2026 the UN General Assembly extended Bangladesh's preparatory period, and press reports of the decision put the new date at 24 November 2029. Check the current position with your bank before counting on it."
          }
         },
         {
@@ -9696,7 +9796,7 @@
          "name": "How often does this page update?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The mid-market rate refreshes hourly, with the publication date printed next to it. The Payoneer fees change far less often and come from the same data as our Bangladesh page, which is re-checked against Payoneer's published pricing on a weekly rotation. The fee check date at the foot of this page is the last time we re-read Payoneer's figures for every country we cover at once, so it can be months older than our latest check of the Bangladesh figures, and older than this page's own update date. If a figure here no longer matches what Payoneer shows you, tell us and we will fix it."
+          "text": "The page checks for a new mid-market rate up to once an hour, and only when someone opens it. The rate comes from FastForex, which updates at least once a minute, or, if FastForex is unavailable, from open.er-api.com, which updates once a day, so the rate can then be up to a day old. The source and the time or date of the rate are printed next to it, so you can see how fresh it is rather than trusting us. The Payoneer fees change far less often and come from the same data as our Bangladesh page, which is re-checked against Payoneer's published pricing on a weekly rotation. The fee check date at the foot of this page is the last time we re-read Payoneer's figures for every country we cover at once, so it can be months older than our latest check of the Bangladesh figures, and older than this page's own update date. If a figure here no longer matches what Payoneer shows you, tell us and we will fix it."
          }
         }
        ]
@@ -9795,8 +9895,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 1484,
-   "mainTextHash": "e44940fb1969"
+   "wordCount": 1604,
+   "mainTextHash": "793ef658530e"
   }
  }
 }
