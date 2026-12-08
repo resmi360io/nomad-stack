@@ -171,7 +171,7 @@ export const RATE_PAGES: RatePage[] = [
       {
         q: 'Why is the Payoneer dollar rate lower than the bank rate?',
         a:
-          'Usually because it is further from the mid-market rate. Bangladeshi banks convert an incoming wire at their TT buying rate, which banks do not usually publish as a distance from the mid (our Bangladesh table assumes about 1.5% below it), and Payoneer\'s fee schedule gives its conversion cost as 1.2% to 4%. But a bank rate is not the whole cost of a wire. Your client\'s US bank usually charges $25 to $45 to send it and an intermediary bank can take a cut, so on a $500 payment the wire can still lose more in total. On payments of a few thousand dollars the bank route often wins. Our Bangladesh page compares the two at different amounts.',
+          'Often, though not always, and when it is, the reason is that it sits further from the mid-market rate. Bangladeshi banks convert an incoming wire at their TT buying rate, which banks do not usually publish as a distance from the mid (our Bangladesh table assumes about 1.5% below it), and Payoneer\'s fee schedule gives its conversion cost as 1.2% to 4%. But a bank rate is not the whole cost of a wire. Your client\'s US bank usually charges $25 to $45 to send it and an intermediary bank can take a cut, so on a $500 payment the wire can still lose more in total. On payments of a few thousand dollars the bank route often wins. Our Bangladesh page compares the two at different amounts.',
       },
       {
         q: 'Is Payoneer to bKash cheaper than Payoneer to a bank account?',
@@ -181,7 +181,7 @@ export const RATE_PAGES: RatePage[] = [
       {
         q: 'Does a Payoneer withdrawal count for the 2.5% freelancer incentive?',
         a:
-          'Only a withdrawal to a bank account can, because the incentive needs a Foreign Inward Remittance Certificate and only a bank issues one. Payoneer to bKash produces no certificate, and bKash\'s own Payoneer page says the government incentive does not apply to that service. Bangladesh Bank confirmed the 2.5% rate for individual freelancers for the year from 1 July 2026. These incentives are expected to be phased out around the country\'s graduation from least developed country status. That graduation had been due on 24 November 2026, but on 29 October 2026 the UN General Assembly extended Bangladesh\'s preparatory period, and press reports of the decision put the new date at 24 November 2029. Check the current position with your bank before counting on it.',
+          'Only a withdrawal to a bank account can, because the incentive needs a Foreign Inward Remittance Certificate and only a bank issues one, so ask yours whether it will do so for a Payoneer withdrawal. Payoneer to bKash produces no certificate, and bKash\'s own Payoneer page says the government incentive does not apply to that service. Bangladesh Bank confirmed the 2.5% rate for individual freelancers for the year from 1 July 2026. These incentives are expected to be phased out around the country\'s graduation from least developed country status. That graduation had been due on 24 November 2026, but on 29 October 2026 the UN General Assembly extended Bangladesh\'s preparatory period, and press reports of the decision put the new date at 24 November 2029. Check the current position with your bank before counting on it.',
       },
       {
         q: 'How much can I send from Payoneer to bKash at once?',
@@ -195,6 +195,6 @@ export const RATE_PAGES: RatePage[] = [
       },
     ],
     publishedDate: '2026-10-26',
-    updatedDate: '2026-11-24',
+    updatedDate: '2026-12-08',
   },
 ];

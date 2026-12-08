@@ -48,6 +48,30 @@ export const LISTED_ROUTES: ListedRoute[] = [
     routeType: 'sender-transfer',
     summary: 'Your client can send naira from Wise straight to your Nigerian bank account. You open nothing, but they have to set it up each time.',
   },
+  {
+    country: 'MX',
+    provider: 'grabrfi',
+    name: 'GrabrFi',
+    status: 'unpriced',
+    routeType: 'recipient-account',
+    summary: 'Gives you US account details and pays out to a Mexican bank for a $2 fee, but GrabrFi does not publish the margin in its exchange rate, so we do not put a price on it.',
+  },
+  {
+    country: 'MX',
+    provider: 'revolut',
+    name: 'Revolut',
+    status: 'unpriced',
+    routeType: 'recipient-account',
+    summary: 'Revolut Mexico is a licensed Mexican bank, but as far as we can establish it receives dollars by SWIFT rather than through US account details, and it publishes no inbound fee or conversion rate we could read, so we do not put a price on it.',
+  },
+  {
+    country: 'MX',
+    provider: 'wise',
+    name: 'Wise',
+    status: 'sender',
+    routeType: 'sender-transfer',
+    summary: 'Wise does not offer you an account in Mexico, but your client can send pesos from Wise straight to your CLABE at most Mexican banks. You open nothing, but they have to set it up each time.',
+  },
 ];
 
 export function listedRoutesFor(country: CountryCode): ListedRoute[] {

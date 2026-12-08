@@ -286,8 +286,8 @@ export default async function ReceiveInternationalPaymentsPage() {
             Bangladesh is similar. The 2.5% export cash incentive for individual freelancers needs
             a Foreign Inward Remittance Certificate from your bank. Payoneer to bKash is fast and
             popular, but it produces no certificate, so the money it moves cannot earn the
-            incentive. In both countries a route that costs half a percent more can leave you
-            better off. The country pages give the details, and they are no substitute for a local
+            incentive. In both countries the route that produces the right paperwork can leave you
+            better off than a faster or cheaper one. The country pages give the details, and they are no substitute for a local
             tax adviser.
           </p>
         </section>

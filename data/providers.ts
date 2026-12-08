@@ -235,7 +235,7 @@ export const PROVIDERS: Provider[] = [
         fxMarkupBps: 0,
         typicalHours: 24,
         fxMarkupEstimated: true,
-        notes: 'Single public data point only. wise.com/us/send-money/send-money-to-poland read 2026-11-24 prices 1,000 USD to PLN at 4.35 USD from a Wise balance (direct debit 6.35, bank transfer 10.76, debit card 16.92; 4.36 on 2026-11-17, 4.38 on 2026-11-10) and states it uses the mid-market rate. No second amount is published, so the old price-grid split (1.19 plus 0.35%, 4.69 on 1,000 and 18.69 on 5,000) has no public basis and is withdrawn; this models the 1,000 USD price proportionally, as the ZA and GE rows do. fxMarkupEstimated marks the estimated percentage, not a markup, and bars the badge.',
+        notes: 'Single public data point only. wise.com/us/send-money/send-money-to-poland read 2026-11-24 prices 1,000 USD to PLN at 4.35 USD from a Wise balance (direct debit 6.35, bank transfer 10.76; 4.36 on 2026-11-17, 4.38 on 2026-11-10) and states it uses the mid-market rate. Two reads on 2026-12-08 showed the same balance, direct debit and bank transfer figures. Card figures are deliberately not recorded: those two reads, minutes apart, gave debit card 53.08 then 20.01 and credit card 68.97 then 65.83, and the Wise US long-form disclosure (September 2026) prices debit card funding from 0.19% to 7.80%, so a card figure on the send page is one point in a range, not a stable price. No second amount is published, so the old price-grid split (1.19 plus 0.35%, 4.69 on 1,000 and 18.69 on 5,000) has no public basis and is withdrawn; this models the 1,000 USD price proportionally, as the ZA and GE rows do. fxMarkupEstimated marks the estimated percentage, not a markup, and bars the badge.',
       },
       // NO US to UA row, in either currency, and that is deliberate. Wise has not launched
       // sending to Ukraine from the United States: wise.com/us/send-money/send-money-to-ukraine
@@ -1412,7 +1412,7 @@ export const PROVIDERS: Provider[] = [
     lastVerified: '2026-08-27',
     supportedSourceCountries: ['US'],
     // MX removed from DESTINATIONS 2026-09-24. The Mexico withdrawal fee is $2 per help.grabrfi.com's
-    // full schedule of fees (effective 2026-11-06), read 2026-11-17.
+    // full schedule of fees (effective 2026-11-27), read 2026-12-08.
     // Earlier readings of 0.3% or a per-country table without Mexico were secondary sources.
     // Mexico not re-added here because the spread is unpublished. The spread is
     // confirmed ABSENT: GrabrFi publishes none, the rate is shown in-app and locked at
