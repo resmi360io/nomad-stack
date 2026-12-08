@@ -1412,7 +1412,7 @@ export const PROVIDERS: Provider[] = [
     lastVerified: '2026-08-27',
     supportedSourceCountries: ['US'],
     // MX removed from DESTINATIONS 2026-09-24. The Mexico withdrawal fee is $2 per help.grabrfi.com's
-    // full schedule of fees (effective 2026-11-06), read 2026-11-17.
+    // full schedule of fees (effective 2026-11-27), read 2026-12-08.
     // Earlier readings of 0.3% or a per-country table without Mexico were secondary sources.
     // Mexico not re-added here because the spread is unpublished. The spread is
     // confirmed ABSENT: GrabrFi publishes none, the rate is shown in-app and locked at
