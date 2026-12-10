@@ -72,6 +72,14 @@ export const LISTED_ROUTES: ListedRoute[] = [
     routeType: 'sender-transfer',
     summary: 'Wise does not offer you an account in Mexico, but your client can send pesos from Wise straight to your CLABE at most Mexican banks. You open nothing, but they have to set it up each time.',
   },
+  {
+    country: 'PH',
+    provider: 'maya',
+    name: 'Maya',
+    status: 'unverified',
+    routeType: 'recipient-account',
+    summary: 'We could not confirm any US dollar receiving details on Maya\'s own pages that a client could pay into, so treat it as a peso cash-out destination rather than a way to receive client payments.',
+  },
 ];
 
 export function listedRoutesFor(country: CountryCode): ListedRoute[] {
