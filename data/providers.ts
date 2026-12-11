@@ -914,7 +914,7 @@ export const PROVIDERS: Provider[] = [
         fixedFee: 0,
         percentageFee: 0.01,
         fxMarkupBps: 260,
-        typicalHours: 24,
+        typicalHours: 48,
         fxMarkupEstimated: true,  // published as a 1.2% to 4% range, not a rate
         notes: 'Payoneer India withdraws eligible payments automatically, within 24 hours on its payment-request page and within 48 hours on its pricing page.',
       },
