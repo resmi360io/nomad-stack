@@ -15,7 +15,7 @@ wins until someone updates both.
 |---|---|---|
 | Auto-merge reports | no | Owner only. When `yes`, the weekly audit may merge its own PR if it touches nothing outside `docs/seo/` and `SEO_PLAN.md`. |
 | Audit cadence | weekly | Owner |
-| Last checked (WATCH) | 2026-12-07 | The agent, every run, to the run date |
+| Last checked (WATCH) | 2026-12-14 | The agent, every run, to the run date |
 | Search Console property | paidacross.com (domain), OpenRush website_id `aab70b77-7a4d-4d6e-9f13-85584c82a534` | |
 | Bing property | `https://paidacross.com/`, read through the Hermoso MCP `call_tool` (read tools only) | |
 | Scheduled host session | `session_01VKcrwYQyMXZjGMh7HhZDFH` ("SEO audit host (repo at start)"), created 2026-10-30 with `source_url`, Sonnet, pushes to `claude/seo-audit`. Recorded at creation as having no MCP connectors, but its 2026-11-04 run read Search Console through OpenRush and Bing through Hermoso, and listed a PostHog MCP. Check the tool list at the start of each run instead of assuming either way; when the tools are present, SKILL.md steps 7a and 7b are due in the first audit of the month. On 2026-11-09 its PostHog MCP was connected to a project with no paidacross.com events at all (the 2026-11-01 read had found them in the same window): select the paidacross.com project before step 7b, and treat a zero with a zero denominator as unmeasured, never as zero. | Owner or an interactive session |
@@ -411,8 +411,12 @@ Reconciled rules for a site with about 355 impressions and 2 clicks a month:
    2026-11-24 ("The rollout was complete as of November 24, 2026"), so ranking reads were allowed from 2026-12-01, but
    every 28-day window ending on or before 2026-12-21 still holds part of it. The December 2026 core update was
    preannounced on 2026-11-24 (incident AXrqxXXdtSjj3672ux7X, "scheduled to be released in December 2026", focused on
-   ranking "including for longer and more complex questions" and on personalized results); not released on 2026-12-07.
-   Reads due in December and January state whether their window overlaps it. Google's ranking docs ask for "at least a
+   ranking "including for longer and more complex questions" and on personalized results); still not released on
+   2026-12-14 (no "Released" update). The December 2026 spam update (incident heo3hA3QQ3rnMjqxFW5z) was released
+   2026-12-08 and complete 2026-12-09; Google's spam updates page gives no post-rollout wait
+   (https://developers.google.com/search/docs/appearance/spam-updates), so a window holding those two days says so. That
+   leaves 2026-12-01 to 2026-12-07 against 2026-11-03 to 2026-11-09 as the one pair of clean weeks around the November
+   update. Reads due in December and January state whether their window overlaps either. Google's ranking docs ask for "at least a
    week of post-rollout data" (https://developers.google.com/search/docs/ranking/stay-informed).
 10. **Engagement.** Ranking claims about user signals are unproven (row 18), but whether people use the
     calculator is the product question. Add the PostHog `calc_run` event (SEO_PLAN item 5, needs owner go-ahead)
@@ -787,3 +791,11 @@ Every edit the agent proposes to this file and the orchestrator applies gets one
   favorites, aggregator and ecosystem carousel entries (2026-12-01 to 2026-12-04) and the 2006 guidance port including
   lastmod time zones (2026-12-07, our `Z` format complies): no change. Bing feed: newest item still 2026-10-13. Site
   evidence: rule 5 (Bing rows with search operators are automated). No verdict change. Last checked set to 2026-12-07.
+- 2026-12-14: Weekly WATCH, window 2026-12-08 to 2026-12-14. Status Dashboard (`incidents.json`, re-fetched 2026-12-14):
+  December 2026 spam update, incident heo3hA3QQ3rnMjqxFW5z, released 2026-12-08 08:29 UTC ("The rollout may take up to a
+  week to complete"), complete 2026-12-09; recorded in rule 9. December 2026 core update (AXrqxXXdtSjj3672ux7X) still has
+  only its 2026-11-24 preannouncement. Spam updates page (https://developers.google.com/search/docs/appearance/spam-updates,
+  read 2026-12-14): no post-rollout wait is given and improvement may come "over a period of months", so rule 9's full-week
+  wait stays specific to core updates. Documentation updates: explicit video files (2026-12-09) and UGC Fresh Data Program
+  eligibility for forum and Q&A platforms (2026-12-11), not relevant. Search Central blog: no dated post list could be read
+  this run (not assessed). Bing feed: newest item still 2026-10-13. No verdict change. Last checked set to 2026-12-14.
