@@ -1509,7 +1509,7 @@ export const PROVIDERS: Provider[] = [
         typicalHours: 24,
         // westernunion.com/us/en/send-money-to-mexico.html, read 2026-11-17: "$2,750 for receiving in a bank account, or the
         // equivalent in Mexican pesos, by person, transaction or day". calculate() prices a larger send as one transfer but
-        // leaves it unranked (status 'over-cap'). The first-transfer promotion on the page runs through 15 December.
+        // leaves it unranked (status 'over-cap'). The first-transfer promotion on the page was set to end on 15 December; still shown, with no standard fee, on 2026-12-15.
         maxAmount: 2750,
         fxMarkupEstimated: true,
         notes: 'Strong US→MX network; near-instant cash pickup available',
