@@ -5,7 +5,7 @@ are done, and add the PR number or date, so the next session starts from the tru
 memory. Fact-checking rules for anything that touches page copy live in AGENTS.md and still apply:
 verifier, then reviewer, then humanizer, and ranking-moving changes go to the owner.
 
-Last updated: 2026-11-20 (day-by-day Pareto plan in `docs/seo/DAILY_PLAN.md`; PostHog baseline, item 31; weekly audit of 2026-11-16 in `docs/seo/reports/2026-11-16.md`).
+Last updated: 2026-12-16 (owner exports in `docs/seo/exports/2026-12-16/`, sender page indexing requested; weekly audit in `docs/seo/reports/2026-12-14.md`; the 2026-11-23 and 2026-11-30 audits did not run; day-by-day plan in `docs/seo/DAILY_PLAN.md`, not updated after 2026-11-20).
 
 Legend: `[x]` done, `[~]` in progress or partly done, `[ ]` not started. Owner is **You** (site owner)
 or **Claude** (a session in this repo).
@@ -100,6 +100,26 @@ at 7.8 (1 click), `/rates/payoneer-usd-to-pkr` 165 at 22.3, `/` 161 at 75.9, pil
 83 at 14.8 (1 click); first clicks on `-brl` (11 at 5.9) and `-pln` (6 at 4.5), one each. `/pay-freelancers-internationally`
 still 0 after 21 days.
 
+Latest 28 days, 2026-11-10 to 2026-12-07 (weekly audit, read 2026-12-07; last 3 days preliminary): 9 clicks, 2,125
+impressions (945 in 2026-10-13 to 2026-11-09, a clean window), average position 23.2. Not attributable: the latest window
+holds the whole November 2026 core update rollout (2026-11-10 to 2026-11-24) and copy changed on every corridor, both rate
+pages, `/` and the pillar (rule 4). `/` 574 at 33.1 (1 click; "payoneer currency conversion fee" 257 at 54.6 and "ipaylinks
+fees" 149 at 48.7 over 90 days); `/rates/payoneer-usd-to-pkr` 308 at 15.8 (1); `/rates/payoneer-usd-to-bdt` 302 at 9.2 (2);
+pillar 146 at 47.9; `-bdt` 102 at 14.1 (1); `-idr` 101 at 17.1 (2); `-uzs` 82 at 8.9; `-pkr` 82 at 27.7; `-gel` 27 at 7.4
+(1); `-pln` 20 at 6.4 (1). `/pay-freelancers-internationally` still 0 after 42 days. Interim read, 28 days to 2026-11-23
+(preliminary, no report): 3 clicks, 1,361 impressions, position 26.7. Bing, 161 query rows to 2026-12-04: 1 click since
+2026-11-16; rows with search operators (`-site:reddit.com`) are automated fetches, not people.
+
+Latest 28 days, 2026-11-17 to 2026-12-14 (weekly audit, read 2026-12-14; last 3 days preliminary): 10 clicks, 2,546
+impressions (1,203 in 2026-10-20 to 2026-11-16, recorded as 1,084 on 2026-11-16 with preliminary days), average position
+22.0. Not attributable: the latest window holds 8 days of the November 2026 core update and the December 2026 spam update
+(2026-12-08 to 12-09), the earlier one 7 days of the November update, and every corridor and rate page is a standing bundle
+(rule 4). `/` 862 at 27.4 (1), mostly "payoneer currency conversion fee" (381 at 44.1, 90 days) and "ipaylinks fees" (188
+at 47.3), no page-1 clicks; `/rates/payoneer-usd-to-pkr` 330 at 15.3 (1); `/rates/payoneer-usd-to-bdt` 303 at 8.4 (3);
+pillar 125 at 51.2; `-idr` 125 at 17.5 (2); `-bdt` 118 at 14.1 (1); `-uzs` 79 at 9.0; `-cop` 70 at 24.9 (1); `-gel` 36 at
+11.6 (1). Pages with impressions 23 of 25 (`/pay-freelancers-internationally` and `/about/author` 0). Bing, 176 rows to
+2026-12-11: no click since 2026-11-27.
+
 Bing Webmaster (2026-09-07 to 2026-10-26): about 100 impressions and 1 click, many from long,
 chatbot-style questions where the site ranks 1 to 7. Crawl issues reported on 2026-10-29: none.
 
@@ -112,6 +132,11 @@ On 2026-11-09 (OpenRush, audit step 7a): 31 referring domains, 34 backlinks, dom
 topentreno.com (first seen 2026-11-09, spam 60), the same link-farm pattern. Not in `docs/seo/disavow.txt`:
 websquemolan.com, seopxl-ranking-boost-lab.shop and topentreno.com (link farms), and launchintel.pro and startuptile.com
 (kept on purpose). Editorial referring domains: 0. No disavow change (KNOWLEDGE.md measurement rule 6).
+2026-12-07 audit: step 7a was due and not run (OpenRush backlinks tool not loaded); do it in an interactive session.
+2026-12-14 audit (step 7a): 37 referring domains, 41 backlinks, domain rank 0. New since 2026-11-09: topentreno.com,
+lorentius.com, merrigoldfinance.com, teaserspublichouse.com, wioutlet.com, techupdatesblog.com (spam 60 to 70, the
+link-farm pattern) and 8pw.ru (spam 35, unknown, not opened). None is in `docs/seo/disavow.txt`. Editorial referring
+domains: 0. No disavow change (rule 6: no manual action on record).
 
 The zero-impression country pages are indexed (owner checked India and Brazil on 2026-10-29). The cause
 is demand, not indexing: English searches for receiving money in India are tiny (about 40 a month), and
@@ -238,6 +263,30 @@ watermark remover", and are ignored. What survives a sceptical read:
     impressions in 21 days while the pillar takes "pay freelancers internationally" (284 at 64.1, 90 days). Note whether
     it is indexed and which canonical Google chose; its 2026-11-23 preliminary read can only report 0 without this. Do not
     request indexing for the PR #72 corridors: all seven took rotation copy after 2026-11-09 (item 1).
+    **2026-12-07 audit: still not logged (35 days overdue).** `/pay-freelancers-internationally` has 0 impressions after 42
+    days (200, self canonical, no noindex, about 20 internal links), so only URL Inspection can say whether it is unindexed
+    or folded into the pillar. Also log last crawl for both rate pages, `/` and `/receive/usd-to-bdt`: the snippet release,
+    FAQ #4 and item 22 reads all count from recrawl. Then Manual actions and the Search Generative AI report (clicks now
+    included).
+    **2026-12-14 audit: still not logged (42 days overdue).** `/pay-freelancers-internationally` is on day 49 with 0
+    impressions in two consecutive 28-day windows, while the pillar takes 243 sender-intent impressions at 63 to 70 (five
+    phrasings, 90 days). Log three fields: indexed or not, Google-selected canonical, last crawl. Not indexed: request
+    indexing once. Canonical is the pillar: you decide between differentiating and consolidating, through REVIEW. Indexed
+    with its own canonical: a content and links question for the pipeline. Change neither page before this is logged.
+    **2026-12-16 (owner):** `/pay-freelancers-internationally` was NOT on Google. You inspected it, ran the live test and
+    requested indexing (date: 2026-12-16, owner-reported). This matches the Page indexing export (24 valid URLs, the sender
+    page is not among them, though the sitemap lists 25). Item 21 is therefore partly done: indexing for the sender page is
+    requested; the pillar's and the rate pages' last-crawl dates are now logged from the same export (below). Still owed from
+    the sitting: Manual actions. The Search Generative AI report is now read (item 22 note below). Expect first impressions
+    for the sender page 2 to 4 weeks after the request (2026-12-30 to 2027-01-13); do not change its copy or the pillar's
+    before the 2027-01-06 audit reads it. If it is still absent on 2027-01-13, inspect again and read the "Why" line.
+    **Last crawl, from the Page indexing export of 2026-12-16 (24 valid URLs):** `/receive/usd-to-bdt`, `-pkr`, `-idr`, `-pln`,
+    `/rates/payoneer-usd-to-pkr`, the cost index 2026-12-11; `-mxn`, `-ngn` 2026-12-10; `/rates/payoneer-usd-to-bdt`
+    2026-12-06; the pillar 2026-12-03; `/`, `-ars`, `-uzs` 2026-11-30; `-inr`, `/how-we-make-money` 2026-11-29; `-gel`,
+    `-cop` 2026-11-27; `-php`, `-uah`, `-brl` 2026-11-26; `-thb`, `-zar` 2026-11-23; `-eur-portugal` 2026-11-16 (30 days
+    old, the oldest corridor, and one of the held rotation items); `/about/author` 2026-10-29 (48 days). Indexed pages grew
+    12 (2026-09-18) to 24 (2026-10-24) and have been flat at 24 since. Google recrawls corridors every 3 to 30 days, so a
+    rotation change takes up to a month to be seen: read every bundle from its own recrawl date, not the merge date.
 22. [x] **Claude, by 2026-11-05 (build), merge on or after 2026-11-30:** rate-page template: render the rate card
     above the intro, add one estimated "through Payoneer, about X per dollar on a 1,000 dollar client payment"
     line from the same `calculate()` row as the table, and shorten each intro's first sentence so it answers
@@ -280,6 +329,24 @@ watermark remover", and are ignored. What survives a sceptical read:
     Because each rides with its corridor (item 25), its page-level read is a standing bundle. The dates above stay as
     earliest dates, the reads are at page plus query level, and each says whether its window overlaps the November 2026
     core update.
+    **2026-12-07 audit:** BDT preliminary date reached but recrawl unlogged, so direction only: 302 at 9.2 (2 clicks);
+    "payoneer dollar rate in bangladesh" 7 at 8.4 holds. The decision reads (2027-01-04 BDT, 2027-01-07 PKR) will likely
+    overlap the December 2026 core update (preannounced 2026-11-24) and must say so.
+    **2026-12-16 (owner exports):** recrawl dates now known: PKR rate page 2026-12-11, BDT rate page 2026-12-06, `-bdt` and
+    `-pkr` 2026-12-11. Google, 90 days to 2026-12-14 (Pages export): BDT rate page 4 clicks, 552 impressions, position 8.69;
+    PKR rate page 2 clicks, 524 impressions, position 17.49; `/` 2 clicks, 1,110 at 34.65. Site total 18 clicks, 4,384
+    impressions over 90 days. **Search Generative AI report, first read (90 days):** 5 clicks and 848 impressions in
+    Google's AI features, 19.3% of all impressions and 27.8% of all clicks; by page, the BDT rate page 228 of 552 impressions
+    (41%) with 2 clicks, `/receive/usd-to-bdt` 94 of 189 (50%), `/receive/usd-to-idr` 86 of 250 (34%), the PKR rate page 100
+    of 524 (19%) with 1 click, `/receive/usd-to-cop` 21 of 92 with 1 click, `/receive/usd-to-gel` 15 of 71 with 1 click, and
+    `/` only 32 of 1,110 (3%); by country Bangladesh 308 (2 clicks), Pakistan 122, United States 88, Indonesia 62; mobile 314
+    impressions and 4 clicks, desktop 514 and 1. So AI features are a real share of our visibility on the Bangladesh and
+    Indonesia pages, and 5 of the 18 Google clicks came from them. Direction only (rule 1).
+    **2026-12-14 audit:** PKR preliminary date reached, recrawl unlogged, direction only: 330 at 15.3 (1 click); "payoneer
+    usd to pkr rate today" 16 at 16.9 and "today payoneer dollar rate in pakistan" 12 at 17.2 (90 days), flat since 12-07.
+    FAQ #3 phrasings now show on the PKR rate page ("payoneer charges in pakistan" 12 at 44.5, "payoneer withdrawal fee in
+    pakistan" 8 at 30.0, four more at 5 each); still no "payoneer 3%" query for FAQ #6. Both decision reads also overlap
+    the December 2026 spam update (2026-12-08 to 12-09).
 23. [ ] **On hold (owner, 2026-11-18). You:** first voice-memo interview (item 6), question "How do freelancers receive
     payments from clients in several countries?" (GSC: 38 impressions at 43.8 and 32 at 46.9 for its two
     phrasings; the pillar read is already a bundle). Claude sends up to 10 questions one at a time. Second
@@ -373,6 +440,10 @@ watermark remover", and are ignored. What survives a sceptical read:
     **2026-11-16 audit:** Payoneer `lastVerified` is still 2026-06-02. A full rotation week has passed since this item
     opened (2026-11-10 to 2026-11-16). Claude reads that week's verifier briefs to confirm whether each corridor's Payoneer
     row was re-read; if so, option (a) is ready for your decision with a proposed date.
+    **2026-12-07 audit:** the live footer now reads "Payoneer figures for every country we cover were last re-read in full
+    2026-06-02. Page updated 2026-11-24" (BDT), so the page date is shown separately. Payoneer `lastVerified` is still
+    2026-06-02, and the per-corridor evidence table planned for 2026-11-27 is not on disk. Claude builds it; you decide (a).
+    **2026-12-14 audit:** unchanged (`data/providers.ts` Payoneer `lastVerified` 2026-06-02; no evidence table on disk).
 33. [x] **Claude:** records and tooling (done 2026-11-13: RELEASES.md rows #84 to #93 and "Current production" set to `02d79ad`; `diff.mjs` now reports "linkTextChanged" for a surviving href and, because its side-file path was wrong for `latest.json` and `seo.slim.json`, now finds the saved sitemap; SKILL.md step 10 saves `sitemap.xml` too. The first weekly run after this needs `cp` of the current sitemap once to seed it). (a) RELEASES.md: rows for the live changes of 2026-11-05 (`usd-to-uzs`),
     2026-11-08 (`usd-to-zar`), 2026-11-09 (weekly FAQ #4) and 2026-11-12 (FAQs #5 and #6, three answer corrections,
     `affiliate_click` on the rate-page, pillar and sender-page provider links), and "Current production" set to `main`. (b)
@@ -387,6 +458,10 @@ watermark remover", and are ignored. What survives a sceptical read:
     `-mxn` GrabrFi and `-ars` Payoneer H2s, both intended rewrites on surviving anchors). (c) seo-audit SKILL.md step 10:
     also copy `$RUN/robots.txt` to `docs/seo/snapshots/`; without it the diff prints "robots.txt identical: false" for an
     unchanged file. Effort S.
+    **2026-12-07 audit: overdue.** (a) now covers #94 to #115 and "Current production" `ae1ce6d`; the diff again flagged an
+    intended H2 rewrite on a surviving anchor (`-mxn` Higlobe) and printed "robots.txt identical: false" for an unchanged file.
+    **2026-12-14 audit: still overdue.** (a) now covers #94 to #123. (b) recurred: the `-mxn` Wise H2 rewrite on the surviving
+    `#provider-wise` anchor counted as a protected removal. (c) recurred.
 36. [ ] **You decide (raised 2026-11-20 by the rate-page reviewer):** ExchangeRate-API's free-tier terms. When the site
     falls back to open.er-api.com (only when FastForex fails), its pages print "from open.er-api.com" without the required
     link text "Rates By Exchange Rate API" (https://www.exchangerate-api.com/docs/free), and `/api/rates` re-serves that
@@ -394,12 +469,29 @@ watermark remover", and are ignored. What survives a sceptical read:
     (a) Claude adds the attribution link whenever the fallback is used and `/api/rates` stops serving fallback data (the
     browser calculator would then show "rates unavailable" in a FastForex outage); (b) you ask ExchangeRate-API in
     writing. Recommended: (a), through REVIEW. Effort S.
+37. [ ] **Claude, through REVIEW:** `app/sitemap.ts` gives `/`, the pillar, `/how-we-make-money` and `/about/author`
+    `lastModified: now`, so their lastmod is the build time (2026-11-16T09:23:02.733Z, then 2026-11-30T09:23:59.405Z on all
+    four) whether or not they changed. Google uses lastmod only when it is "consistently and verifiably accurate" and says
+    "Avoid changing a page's date unless the content has substantially changed"
+    (https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality). Use real content dates. Know it
+    worked when two consecutive sitemaps keep an unchanged page's lastmod. Effort S.
+    **2026-12-14 audit: evidence.** The 2026-12-14 build re-dated all four from 2026-11-30T09:23:59.405Z to
+    2026-12-14T09:29:47.083Z, while the diff reports `/`, `/how-we-make-money` and `/about/author` unchanged. Not started.
 35. [ ] **You decide, Claude proposes:** the rotation's metadata and heading changes through the SEO diff. In the week to
     2026-11-16 it changed 7 meta descriptions and 2 H2s with no REVIEW verdict recorded, which AGENTS.md requires for
     "metadata, titles, descriptions, headings". Proposal: the rotation's stage 3 snapshots its local build, runs
     `scripts/seo/diff.mjs` against production and pastes the summary into its PR; the analyst's REVIEW is needed only when
     the exit code is 1 or a title changes. It records, it does not block a reviewer-approved correction. Changing the
     rotation prompt is done from inside the host or through AGENTS.md. Effort S to M.
+    **2026-12-07 audit:** between 2026-11-16 and 2026-12-07, 10 corridor and homepage descriptions and 1 H2 changed with no
+    REVIEW verdict on record (most removed "Live", following AGENTS.md of 2026-11-18). Still yours to decide.
+    **2026-12-14 audit:** in the week to 2026-12-14 the rotation changed 1 protected H2 (`-mxn` Wise, accurate, anchor kept)
+    and no corridor title or description, with no REVIEW verdict on record.
+38. [ ] **You decide, Claude prepares:** the rotation items held between 2026-12-09 and 2026-12-12 on `/receive/usd-to-brl`,
+    `/receive/usd-to-uzs` and `/receive/usd-to-eur-portugal` (no copy change since 2026-11-25, 11-27 and 11-28). Claude
+    lists each held item from the rotation PRs (#118 to #123) with the reviewer's reason and the ranking consequence computed
+    by `tests/snapshot-quotes.ts`, as for PR #90, and confirms whether `-uah` (no change since 2026-11-25) passed clean or
+    was held. Applied items get the humanizer and an `updatedDate` bump. Effort S to M.
 2. [x] **You:** apply to the Payoneer affiliate programme (application sent 2026-10-30; awaiting reply). Both rate pages and 7 corridors earn nothing,
    and the rate pages are now linked from every page.
 3. [x] **You:** decided 2026-10-30: leave it as is (no minimum modelled). The Georgia question from PR #70: under about $300 the dollar table ranks
@@ -541,6 +633,19 @@ read for those pages is a bundle. **Decided 2026-10-30 (item 14): ship; those pa
     cited; this is the baseline for KNOWLEDGE.md measurement rule 7.
     **2026-11-09 audit:** the monthly AI Performance read is due (last 2026-10-30). **You:** export from 2026-10-28 and
     note whether the rate pages are now cited.
+    **2026-12-07 audit:** still not done (overdue since 2026-11-09).
+    **2026-12-14 audit:** still not done; do it in the item 21 sitting.
+    **2026-12-16 (owner exports, `docs/seo/exports/2026-12-16/`):** the Bing exports are in; the Topics Portfolio tab is not.
+    Bing search performance, 90 days to 2026-12-14: 5 clicks, 232 impressions; 28 days to 12-14: 1 click, 105 impressions
+    (previous 28 days: 3 clicks, 66). Bing AI Performance citations (daily, no per-page split in this export): 54 in the 29
+    days to 2026-10-14 (1.9 a day, 15 days with any), **205 in the 19 days 2026-10-15 to 11-02 (10.8 a day, every day)**,
+    then **70 in the 42 days 2026-11-03 to 12-14 (1.7 a day, 12 days with any)**, 33 of them in the last 28 days (1.2 a
+    day). Peak days 2026-11-12 (22) and 2026-12-01 (21), each on one page. So the Bing AI baseline of 2026-10-30 (11.1 a
+    day) has fallen by about 85% since 2026-11-03, with no cited-pages count above 1 since 11-02. Cause unknown: the corridor
+    copy, titles and rate-page layout all changed in that period (rule 4), so no single change can be named. Needs the
+    per-page split (export by page, or the dashboard's Pages view) at the next sitting: it decides whether `/receive/usd-to-pkr`
+    and `/receive/usd-to-php`, which held 242 of the 251 earlier citations, are the ones that stopped. Direction only
+    (rule 1; no ranking claim).
 
 ### Ongoing from now
 
@@ -611,6 +716,17 @@ read for those pages is a bundle. **Decided 2026-10-30 (item 14): ship; those pa
   of 2026-11-06), and "upwork to gcash/paypal/payoneer exchange rate differences" and "can you receive usd in paypal/wise"
   (week of 2026-11-13). Check the page's existing FAQs first. Baselines: "receive salary in usd" on `-bdt` 4 at 20.3 (#5,
   90 days to 2026-11-16); no "payoneer 3%" query yet (#6).
+  **2026-12-07 audit: no FAQ shipped since 2026-11-12** (no new H3 in the three-week diff). The PayPal candidate is largely
+  answered by the existing PHP FAQ "How do I withdraw PayPal money to GCash, and what does it cost?"; check it covers
+  PayPal's charge on money received from abroad, and if so make #7 "What rate does Payoneer give for USD to PHP?" on
+  `/receive/usd-to-php` (GSC "payoneer usd to php" 4 at 53.3; Bing "prevailing usd dollar to php in payoneer", "dollar to
+  peso philippines payoneer"). FAQ #4 preliminary (page plus query, 90 days, recrawl unlogged, November core update in the
+  window): "payoneer currency conversion fee" is `/` 257 at 54.6 and pillar 32 at 95.3, the BDT rate page at most 4; no
+  sign yet of the query moving to the rate page. Decision read on or after 2027-01-04.
+  **2026-12-14 audit: #7 is 32 days late.** None of the 10 FAQs on `/receive/usd-to-php` asks for Payoneer's USD to PHP
+  rate, so #7 is "What rate does Payoneer give for USD to PHP?" there. New Bing evidence (week of 2026-12-11): "366.50 usd to
+  php magkano kaya sa payooner ma rerecieved ?", plus Wise and PayPal USD to peso questions. "payoneer currency conversion
+  fee" now 381 at 44.1 on `/` (90 days), so FAQ #4 has not pulled it to the BDT rate page.
 - [ ] **You:** one pitch or correction email a day (newsletters, PK and BD tech press, authors still
   quoting Payoneer "up to 2%"), plus two helpful Reddit or Quora answers a week from a branded account
   that says who you are. Never astroturf.
@@ -623,6 +739,12 @@ read for those pages is a bundle. **Decided 2026-10-30 (item 14): ship; those pa
 - [ ] **Claude (rotation):** the daily verification job keeps running. When it corrects a fact that the
   pillar, the sender page or a rate page repeats, carry the change there by hand. Check that main
   actually moves, not the trigger's "succeeded" status.
+  **2026-12-07 audit:** no corridor `updatedDate` is later than 2026-11-30, while every rotation day from 2026-11-22 to
+  2026-11-30 changed its corridors' copy. Check the host session and `origin/main` dates; if the lapsed balance stopped it,
+  re-run the missed weekday sets by hand.
+  **2026-12-14 audit: resumed.** Rotation merges on main from 2026-12-09 (PRs #118 to #123); `updatedDate` moved on every
+  weekday set from 2026-12-08 to 2026-12-14. The week 2026-12-01 to 12-07 was missed and not re-run, so every corridor went
+  14 days between checks. Held: `-brl`, `-uzs`, `-eur-portugal` (item 38).
 - [ ] **You:** monthly, open Search Console's Manual actions report. Re-upload the disavow list only if
   there is a manual action, or if spam domains grow to the point where one looks likely (Google's test:
   https://support.google.com/webmasters/answer/2648487, "most sites will not need to use this tool").
@@ -673,8 +795,24 @@ so. The PR #72 CTR question below is dropped (item 1).
   Leave both title templates alone until the decision read (rule 2). After recrawl, record whether Google shows our
   number in the title link or rewrites it (Google's title-link guidance says it will likely not show fast-changing
   prices for flight pages; the title is rounded to a whole number to stay stable between crawls).
+  **2026-12-07 audit:** live titles 51 and 59 characters, matching the body (est. 267 for 266.53, est. 120 for 120.48).
+  Both rate pages: 3 clicks on 610 impressions in 2026-11-10 to 2026-12-07 (noise, rule 1; recrawl unlogged). Guards: the
+  two PKR queries moved more than 2 places (16.9 and 17.2, 90 days), so no CTR read for them; BDT holds at 8.4. Record the
+  title link shown in Pakistan and Bangladesh with OpenRush `inspect_serp`.
 - [ ] **Claude:** this checkpoint needs the item 21 crawl dates and the item 31 PostHog fix. Without them, read only the
   cannibalization check and Search Console trends, and say so.
+  **2026-12-07 audit: the checkpoint was not held.** The November 2026 core update completed 2026-11-24, so ranking reads
+  were allowed from 2026-12-01; the December 2026 core update was preannounced the same day and is not yet released. Take
+  the replacement read before it starts: 2026-12-01 to 12-07 (once final) against 2026-11-03 to 11-09, page and page plus
+  query, with the date-restricted cannibalization check, direction only. Quarter targets on 2026-12-07 (contaminated
+  window, direction only): impressions 2,125 (floor 2,000), clicks 9 (25), position 23.2 (25), pages with impressions 24
+  of 25; Bing about 1 click a month (8); calculator runs, AI referrals and editorial links unmeasured this month.
+  **2026-12-14 audit: still not taken, still valid.** The December 2026 spam update ran 2026-12-08 to 12-09 and the December
+  core update is still unreleased, so 2026-12-01 to 12-07 against 2026-11-03 to 11-09 remains the one clean pair of weeks.
+  Take it now. If the core update is still unreleased on 2026-12-16, the 2026-12-21 audit also reads 12-10 to 12-16 against
+  12-01 to 12-07. Quarter targets on 2026-12-14 (contaminated window, direction only): impressions 2,546 (floor 2,000, most
+  of the rise on `/` at positions 30 to 50), clicks 10 (25), position 22.0 (25), pages with impressions 23 of 25, pages in
+  the top 10 for a query at least 7 (12), editorial referring domains 0 (3), Bing clicks about 1 a month (8).
 
 ### December 2026
 
@@ -717,6 +855,11 @@ so. The PR #72 CTR question below is dropped (item 1).
   before, so that read is not disturbed. A year is honest here because the weekly fact-check keeps each page
   current; dropping it now would be a title change on 17 pages inside their measurement windows for no
   measured gain. Fold in the held Pakistan title (63 characters) in the same release.
+  **2026-12-07 audit:** decide by 2026-12-21. The PR #72 decision read this timing protected will likely overlap the
+  December 2026 core update, so there is no clean read left to protect; the recommendation (2027 in the first week of
+  January, through REVIEW) stands. Titles are claims (item 24): ship each only after that page's rotation pass that week.
+  **2026-12-14 audit:** still yours by 2026-12-21. The December core update is still unreleased on 2026-12-14, so the
+  release will probably land in or next to its rollout whatever date is chosen; that is not a reason to wait.
 
 ### Q1 2027, decisions rather than tasks
 
