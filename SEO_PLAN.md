@@ -5,7 +5,7 @@ are done, and add the PR number or date, so the next session starts from the tru
 memory. Fact-checking rules for anything that touches page copy live in AGENTS.md and still apply:
 verifier, then reviewer, then humanizer, and ranking-moving changes go to the owner.
 
-Last updated: 2026-12-14 (weekly audit in `docs/seo/reports/2026-12-14.md`; the 2026-11-23 and 2026-11-30 audits did not run; day-by-day plan in `docs/seo/DAILY_PLAN.md`, not updated after 2026-11-20).
+Last updated: 2026-12-16 (owner exports in `docs/seo/exports/2026-12-16/`, sender page indexing requested; weekly audit in `docs/seo/reports/2026-12-14.md`; the 2026-11-23 and 2026-11-30 audits did not run; day-by-day plan in `docs/seo/DAILY_PLAN.md`, not updated after 2026-11-20).
 
 Legend: `[x]` done, `[~]` in progress or partly done, `[ ]` not started. Owner is **You** (site owner)
 or **Claude** (a session in this repo).
@@ -273,6 +273,20 @@ watermark remover", and are ignored. What survives a sceptical read:
     phrasings, 90 days). Log three fields: indexed or not, Google-selected canonical, last crawl. Not indexed: request
     indexing once. Canonical is the pillar: you decide between differentiating and consolidating, through REVIEW. Indexed
     with its own canonical: a content and links question for the pipeline. Change neither page before this is logged.
+    **2026-12-16 (owner):** `/pay-freelancers-internationally` was NOT on Google. You inspected it, ran the live test and
+    requested indexing (date: 2026-12-16, owner-reported). This matches the Page indexing export (24 valid URLs, the sender
+    page is not among them, though the sitemap lists 25). Item 21 is therefore partly done: indexing for the sender page is
+    requested; the pillar's and the rate pages' last-crawl dates are now logged from the same export (below). Still owed from
+    the sitting: Manual actions. The Search Generative AI report is now read (item 22 note below). Expect first impressions
+    for the sender page 2 to 4 weeks after the request (2026-12-30 to 2027-01-13); do not change its copy or the pillar's
+    before the 2027-01-06 audit reads it. If it is still absent on 2027-01-13, inspect again and read the "Why" line.
+    **Last crawl, from the Page indexing export of 2026-12-16 (24 valid URLs):** `/receive/usd-to-bdt`, `-pkr`, `-idr`, `-pln`,
+    `/rates/payoneer-usd-to-pkr`, the cost index 2026-12-11; `-mxn`, `-ngn` 2026-12-10; `/rates/payoneer-usd-to-bdt`
+    2026-12-06; the pillar 2026-12-03; `/`, `-ars`, `-uzs` 2026-11-30; `-inr`, `/how-we-make-money` 2026-11-29; `-gel`,
+    `-cop` 2026-11-27; `-php`, `-uah`, `-brl` 2026-11-26; `-thb`, `-zar` 2026-11-23; `-eur-portugal` 2026-11-16 (30 days
+    old, the oldest corridor, and one of the held rotation items); `/about/author` 2026-10-29 (48 days). Indexed pages grew
+    12 (2026-09-18) to 24 (2026-10-24) and have been flat at 24 since. Google recrawls corridors every 3 to 30 days, so a
+    rotation change takes up to a month to be seen: read every bundle from its own recrawl date, not the merge date.
 22. [x] **Claude, by 2026-11-05 (build), merge on or after 2026-11-30:** rate-page template: render the rate card
     above the intro, add one estimated "through Payoneer, about X per dollar on a 1,000 dollar client payment"
     line from the same `calculate()` row as the table, and shorten each intro's first sentence so it answers
@@ -318,6 +332,16 @@ watermark remover", and are ignored. What survives a sceptical read:
     **2026-12-07 audit:** BDT preliminary date reached but recrawl unlogged, so direction only: 302 at 9.2 (2 clicks);
     "payoneer dollar rate in bangladesh" 7 at 8.4 holds. The decision reads (2027-01-04 BDT, 2027-01-07 PKR) will likely
     overlap the December 2026 core update (preannounced 2026-11-24) and must say so.
+    **2026-12-16 (owner exports):** recrawl dates now known: PKR rate page 2026-12-11, BDT rate page 2026-12-06, `-bdt` and
+    `-pkr` 2026-12-11. Google, 90 days to 2026-12-14 (Pages export): BDT rate page 4 clicks, 552 impressions, position 8.69;
+    PKR rate page 2 clicks, 524 impressions, position 17.49; `/` 2 clicks, 1,110 at 34.65. Site total 18 clicks, 4,384
+    impressions over 90 days. **Search Generative AI report, first read (90 days):** 5 clicks and 848 impressions in
+    Google's AI features, 19.3% of all impressions and 27.8% of all clicks; by page, the BDT rate page 228 of 552 impressions
+    (41%) with 2 clicks, `/receive/usd-to-bdt` 94 of 189 (50%), `/receive/usd-to-idr` 86 of 250 (34%), the PKR rate page 100
+    of 524 (19%) with 1 click, `/receive/usd-to-cop` 21 of 92 with 1 click, `/receive/usd-to-gel` 15 of 71 with 1 click, and
+    `/` only 32 of 1,110 (3%); by country Bangladesh 308 (2 clicks), Pakistan 122, United States 88, Indonesia 62; mobile 314
+    impressions and 4 clicks, desktop 514 and 1. So AI features are a real share of our visibility on the Bangladesh and
+    Indonesia pages, and 5 of the 18 Google clicks came from them. Direction only (rule 1).
     **2026-12-14 audit:** PKR preliminary date reached, recrawl unlogged, direction only: 330 at 15.3 (1 click); "payoneer
     usd to pkr rate today" 16 at 16.9 and "today payoneer dollar rate in pakistan" 12 at 17.2 (90 days), flat since 12-07.
     FAQ #3 phrasings now show on the PKR rate page ("payoneer charges in pakistan" 12 at 44.5, "payoneer withdrawal fee in
@@ -611,6 +635,17 @@ read for those pages is a bundle. **Decided 2026-10-30 (item 14): ship; those pa
     note whether the rate pages are now cited.
     **2026-12-07 audit:** still not done (overdue since 2026-11-09).
     **2026-12-14 audit:** still not done; do it in the item 21 sitting.
+    **2026-12-16 (owner exports, `docs/seo/exports/2026-12-16/`):** the Bing exports are in; the Topics Portfolio tab is not.
+    Bing search performance, 90 days to 2026-12-14: 5 clicks, 232 impressions; 28 days to 12-14: 1 click, 105 impressions
+    (previous 28 days: 3 clicks, 66). Bing AI Performance citations (daily, no per-page split in this export): 54 in the 29
+    days to 2026-10-14 (1.9 a day, 15 days with any), **205 in the 19 days 2026-10-15 to 11-02 (10.8 a day, every day)**,
+    then **70 in the 42 days 2026-11-03 to 12-14 (1.7 a day, 12 days with any)**, 33 of them in the last 28 days (1.2 a
+    day). Peak days 2026-11-12 (22) and 2026-12-01 (21), each on one page. So the Bing AI baseline of 2026-10-30 (11.1 a
+    day) has fallen by about 85% since 2026-11-03, with no cited-pages count above 1 since 11-02. Cause unknown: the corridor
+    copy, titles and rate-page layout all changed in that period (rule 4), so no single change can be named. Needs the
+    per-page split (export by page, or the dashboard's Pages view) at the next sitting: it decides whether `/receive/usd-to-pkr`
+    and `/receive/usd-to-php`, which held 242 of the 251 earlier citations, are the ones that stopped. Direction only
+    (rule 1; no ranking claim).
 
 ### Ongoing from now
 
