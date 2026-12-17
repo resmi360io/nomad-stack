@@ -1397,10 +1397,12 @@ export const PROVIDERS: Provider[] = [
 
   // ─── GrabrFi ───────────────────────────────────────────────────────────────
   // Source: https://grabrfi.com/pricing (2026-06-02)
-  // Freelancer-focused; USD checking product. Account eligibility is a fixed list of
-  // countries whose residents GrabrFi offers accounts to (help.grabrfi.com, 26 countries, read
-  // 2026-10-25), and it excludes Georgia, Thailand and Indonesia. Portugal is on the eligibility list but GrabrFi EUR payout to a Portuguese
-  // bank is unconfirmed, so PT is not listed as a destination. Local-currency withdrawal: MX.
+  // Freelancer-focused; USD checking product. Account eligibility is a fixed list of countries whose
+  // residents GrabrFi offers accounts to, and help.grabrfi.com disagrees with itself: the availability
+  // article lists 49 countries (read 2026-12-17; includes PH, GE and UZ, excludes TH and ID), while the
+  // requirements article gives ID rules for only 26 (no PH, no GE). Portugal is on both lists but GrabrFi EUR payout to a Portuguese
+  // bank is unconfirmed, so PT is not listed as a destination. The fee schedule effective 2026-11-27 lists
+  // local-currency withdrawal for AR, BO, CO, MX, PE, NG, BR and UY only.
   {
     slug: 'grabrfi',
     name: 'GrabrFi',
