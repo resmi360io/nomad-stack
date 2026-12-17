@@ -80,6 +80,14 @@ export const LISTED_ROUTES: ListedRoute[] = [
     routeType: 'recipient-account',
     summary: 'We could not confirm any US dollar receiving details on Maya\'s own pages that a client could pay into, so treat it as a peso cash-out destination rather than a way to receive client payments.',
   },
+  {
+    country: 'PH',
+    provider: 'grabrfi',
+    name: 'GrabrFi',
+    status: 'unverified',
+    routeType: 'recipient-account',
+    summary: 'GrabrFi\'s own help centre lists the Philippines among the countries where it opens accounts, but another of its articles leaves it out and its fee schedule lists no peso withdrawal, so we have not confirmed or priced this route.',
+  },
 ];
 
 export function listedRoutesFor(country: CountryCode): ListedRoute[] {
