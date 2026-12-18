@@ -88,6 +88,14 @@ export const LISTED_ROUTES: ListedRoute[] = [
     routeType: 'recipient-account',
     summary: 'GrabrFi\'s own help centre lists the Philippines among the countries where it opens accounts, but another of its articles leaves it out and its fee schedule lists no peso withdrawal, so we have not confirmed or priced this route.',
   },
+  {
+    country: 'GE',
+    provider: 'grabrfi',
+    name: 'GrabrFi',
+    status: 'unverified',
+    routeType: 'recipient-account',
+    summary: "GrabrFi's own help centre lists Georgia among the countries where it opens accounts, but another of its articles leaves it out and its fee schedule lists no lari withdrawal, so we have not confirmed or priced this route.",
+  },
 ];
 
 export function listedRoutesFor(country: CountryCode): ListedRoute[] {
