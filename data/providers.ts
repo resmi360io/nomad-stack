@@ -415,6 +415,9 @@ export const PROVIDERS: Provider[] = [
       // markets the multi-currency account, account details from over ten countries and the card.
       // Judged not strong enough to delist or move the badge. The corridor copy scopes the claim
       // for the reader instead: if you do not already hold USD details, check you can get them.
+      // RE-READ 2026-12-20: the Thailand restriction line is GONE from 2813542 (plain, /gb/ and /us/
+      // forms all show an empty Additional restrictions cell; seven other countries still carry one).
+      // Corridor copy now records the pause as past, with the dated read. Ranking unchanged.
       {
         source: { country: 'US', currency: 'USD' },
         destination: { country: 'TH', currency: 'THB' },
@@ -423,10 +426,10 @@ export const PROVIDERS: Provider[] = [
         fxMarkupBps: 0,
         typicalHours: 36,
         // The 1.83 + 0.587% split is fitted to three v1/price reads. Wise's public US send page prices only 350 USD
-        // (3.85 from balance, read 2026-11-15), so the percentage part has no public check: flagged estimated,
+        // (3.85 from balance read 2026-11-15, 3.83 read 2026-12-20), so the percentage part has no public check: flagged estimated,
         // which bars the badge (same basis as US/BR/BRL, 2026-11-04). No Wise page states a markup; Wise converts at mid.
         fxMarkupEstimated: true,
-        notes: 'Typically 1 to 2 business days for THB. Wise\'s eligibility page says it has temporarily stopped issuing currencies and account details for customers in Thailand, with no date given. Once your account moves to Wise Thailand, non-THB client payments are auto-converted to THB on arrival, and payments or transfers out are capped at 10,000 THB per transaction and 30,000 THB per day. Wise publishes a price for one amount only, 350 USD, so the fee at other amounts is estimated. Verify current.',
+        notes: 'Typically 1 to 2 business days for THB. Wise\'s eligibility page no longer says it has stopped issuing currencies and account details for customers in Thailand (line gone when read 2026-12-20); check the app will issue USD details before relying on this row. Once your account moves to Wise Thailand, non-THB client payments are auto-converted to THB on arrival, and payments or transfers out are capped at 10,000 THB per transaction and 30,000 THB per day. Wise publishes a price for one amount only, 350 USD, so the fee at other amounts is estimated. Verify current.',
       },
       {
         source: { country: 'GB', currency: 'GBP' },
