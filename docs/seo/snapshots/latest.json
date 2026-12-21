@@ -1,6 +1,6 @@
 {
  "base": "https://paidacross.com",
- "takenAt": "2026-12-14T14:24:01.849Z",
+ "takenAt": "2026-12-21T14:24:09.307Z",
  "paths": [
   "/",
   "/receive-international-payments",
@@ -1498,7 +1498,7 @@
        "@id": "https://paidacross.com/receive/usd-to-pkr#article",
        "headline": "How to receive USD in Pakistan: fees, FX spread, and what you actually net",
        "datePublished": "2026-06-03T00:00:00+00:00",
-       "dateModified": "2026-12-14T00:00:00+00:00",
+       "dateModified": "2026-12-21T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-pkr",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -1576,7 +1576,7 @@
          "name": "How long does it take to receive international payments in Pakistan?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Payoneer to a local PKR bank account: within minutes via the real-time HBL or Meezan Bank app integrations. For a standard bank withdrawal Payoneer gives two figures: its withdrawals page says one to three business days, and its help centre says most withdrawals land the same day and some take up to 2 business days once you receive the withdrawal confirmation email, which gives a more exact arrival time. Neither is specific to Pakistan, so treat them as indicative. Payoneer balance to balance is near-instant. Western Union bank deposit: its US page for Pakistan gives no delivery time for a bank deposit and says the date the money will be available is shown on your receipt. Its Australian page says transfers to banks such as HBL, National Bank of Pakistan and Meezan Bank can happen in real time, and that a name or account mismatch can delay delivery, but that page is for sending from Australia, so treat real time from the US as possible rather than promised. SWIFT wire from a US bank to a Pakistani bank: 3 to 7 business days, sometimes longer if intermediate correspondent banks add delays."
+          "text": "Payoneer to a local PKR bank account: within minutes via the real-time HBL or Meezan Bank app integrations. For a standard bank withdrawal Payoneer gives two figures: its withdrawals page says one to three business days, and its help centre says most withdrawals land the same day and some take up to 2 business days once you receive the withdrawal confirmation email, which gives a more exact arrival time. Neither is specific to Pakistan, so treat them as indicative. Payoneer balance to balance is near-instant. Western Union bank deposit: its US page for Pakistan gives no delivery time for a bank deposit and says the date the money will be available is shown on your receipt. Its Australian page says transfers to banks such as HBL, National Bank of Pakistan and Meezan Bank can happen in real time, and that a name or account mismatch can delay delivery, but that page is for sending from Australia, so treat real time from the US as possible rather than promised. SWIFT wire from a US bank to a Pakistani bank: Chase's guide to wiring money says an international wire can take 1 to 5 business days, and that timing can vary with cut-off times, weekends and bank holidays. That is a general figure, not one for Pakistan, so ask your client's bank and your own for their estimate."
          }
         },
         {
@@ -1879,8 +1879,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 3367,
-   "mainTextHash": "212816337b31"
+   "wordCount": 3402,
+   "mainTextHash": "093e9db4361b"
   },
   "/receive/usd-to-bdt": {
    "title": "Receive USD in Bangladesh: fees compared 2026 | Paid Across",
@@ -1927,7 +1927,7 @@
        "@id": "https://paidacross.com/receive/usd-to-bdt#article",
        "headline": "How to receive USD in Bangladesh: fees, FX spread, and what you actually net",
        "datePublished": "2026-06-04T00:00:00+00:00",
-       "dateModified": "2026-12-08T00:00:00+00:00",
+       "dateModified": "2026-12-15T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-bdt",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -1989,7 +1989,7 @@
          "name": "Does the 2.5% remittance incentive apply to freelancing?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No. The widely-known 2.5% government cash incentive is the Wage-Earner Remittance scheme for overseas Bangladeshis sending personal remittances home: it does not apply to freelance or IT earnings. Freelancers fall under a separate export cash incentive: Bangladesh Bank confirmed unchanged rates for FY2026-27 (covering earnings from 1 July 2026 to 30 June 2027) at 2.5% for individual freelancers and 6% for registered software/ITES firms. This incentive is only claimable via proper banking channels with a FIRC. Payoneer-to-bKash withdrawals do not qualify, and bKash's own Payoneer page states that the government's 2.5% incentive does not apply to that service. A Bangladesh Bank circular dated 22 July 2026 restates the rules letting mobile financial service and payment service providers bring in freelancers' earnings and lets banks accept platform statements as evidence of foreign income, but the circular says nothing about the cash incentive, so treat the bank route as the only one we can confirm qualifies. Importantly, these incentives are expected to be phased out around Bangladesh's LDC graduation to comply with WTO rules. That graduation had been due on 24 November 2026. The UN Committee for Development Policy concluded that an extension would be appropriate provided Bangladesh makes significant progress on domestic reforms, on 21 July 2026 the UN Economic and Social Council took note of that and recommended that the General Assembly take the final decision, and on 29 October 2026 the UN General Assembly adopted a resolution extending Bangladesh's preparatory period. Press reports of the decision put the new graduation date at 24 November 2029. Verify the current rate and eligibility before relying on it."
+          "text": "No. The widely-known 2.5% government cash incentive is the Wage-Earner Remittance scheme for overseas Bangladeshis sending personal remittances home: it does not apply to freelance or IT earnings. Freelancers who export software or IT-enabled services fall under a separate export cash incentive instead. Press reports of Bangladesh Bank's circular of 5 July 2026 say the rates are unchanged for FY2026-27 (covering exports from 1 July 2026 to 30 June 2027): 2.5% for individual freelancers exporting software and IT-enabled services, and 6% for software, hardware and IT-enabled services exports. We could not open the circular on Bangladesh Bank's own site. This incentive is only claimable via proper banking channels with a FIRC. Payoneer-to-bKash withdrawals do not qualify, and bKash's own Payoneer page states that the government's 2.5% incentive does not apply to that service. A Bangladesh Bank circular dated 22 July 2026 restates the rules letting mobile financial service and payment service providers bring in freelancers' earnings and lets banks accept platform statements as evidence of foreign income, but the circular says nothing about the cash incentive, so treat the bank route as the only one we can confirm qualifies. Importantly, these incentives are expected to be phased out around Bangladesh's LDC graduation to comply with WTO rules. That graduation had been due on 24 November 2026. The UN Committee for Development Policy concluded that an extension would be appropriate provided Bangladesh makes significant progress on domestic reforms, on 21 July 2026 the UN Economic and Social Council took note of that and recommended that the General Assembly take the final decision, and on 29 October 2026 the UN General Assembly adopted a resolution extending Bangladesh's preparatory period. Press reports of the decision put the new graduation date at 24 November 2029. Verify the current rate and eligibility before relying on it."
          }
         },
         {
@@ -2340,8 +2340,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 4908,
-   "mainTextHash": "1b4262459e2b"
+   "wordCount": 4940,
+   "mainTextHash": "30ae75e348a3"
   },
   "/receive/usd-to-ngn": {
    "title": "Receive USD in Nigeria: cheapest apps, 2026 | Paid Across",
@@ -2810,7 +2810,7 @@
    ],
    "status": 200,
    "wordCount": 4487,
-   "mainTextHash": "56ce578d2312"
+   "mainTextHash": "eff8ac5390a2"
   },
   "/receive/usd-to-php": {
    "title": "How to receive USD in the Philippines, 2026 | Paid Across",
@@ -2857,7 +2857,7 @@
        "@id": "https://paidacross.com/receive/usd-to-php#article",
        "headline": "How to receive USD in the Philippines: fees, FX spread, and what you actually net",
        "datePublished": "2026-07-05T00:00:00+00:00",
-       "dateModified": "2026-12-10T00:00:00+00:00",
+       "dateModified": "2026-12-17T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-php",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -2951,7 +2951,7 @@
          "name": "Do I need to register with the BIR as a freelancer, and how much tax will I pay?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, register as a self-employed professional. You then pick one of two regimes. The 8% flat option taxes gross receipts at 8% (with the first 250,000 PHP exempt for pure freelancers) and replaces both the graduated income tax and the 3% percentage tax; it is available while your gross receipts stay under 3 million PHP a year. The alternative is the graduated 0-35% schedule, usually paired with the 40% Optional Standard Deduction. If you are VAT-registered, services rendered to clients doing business outside the Philippines and paid in acceptable foreign currency accounted for under BSP rules can qualify for VAT zero-rating under Section 108(B)(2) of the Tax Code, which is why keeping each bank Certificate of Inward Remittance matters. Thresholds shift with tax reform bills, so confirm the current numbers with the BIR or a Philippine accountant. This site covers transfer fees, not tax advice."
+          "text": "Yes, register as a self-employed professional. You then pick one of two regimes. The 8% flat option taxes gross receipts at 8% (with the first 250,000 PHP exempt for pure freelancers) and replaces both the graduated income tax and the 3% percentage tax; it is available while your gross receipts do not exceed 3 million PHP a year. The alternative is the graduated 0-35% schedule, usually paired with the 40% Optional Standard Deduction. If you are VAT-registered, services rendered to clients doing business outside the Philippines and paid in acceptable foreign currency accounted for under BSP rules can qualify for VAT zero-rating under Section 108(B)(2) of the Tax Code, which is why keeping each bank Certificate of Inward Remittance matters. Thresholds shift with tax reform bills, so confirm the current numbers with the BIR or a Philippine accountant. This site covers transfer fees, not tax advice."
          }
         },
         {
@@ -3309,8 +3309,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 5371,
-   "mainTextHash": "bdfeaa1ad78c"
+   "wordCount": 5525,
+   "mainTextHash": "25ab8db41373"
   },
   "/receive/usd-to-gel": {
    "title": "Receive USD in Georgia: hold dollars or lari? | Paid Across",
@@ -3357,7 +3357,7 @@
        "@id": "https://paidacross.com/receive/usd-to-gel#article",
        "headline": "How to receive USD in Georgia: holding dollars, converting to lari, and the 1% question",
        "datePublished": "2026-08-28T00:00:00+00:00",
-       "dateModified": "2026-12-11T00:00:00+00:00",
+       "dateModified": "2026-12-18T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-gel",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -3781,8 +3781,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 5059,
-   "mainTextHash": "a6e9f051366b"
+   "wordCount": 5194,
+   "mainTextHash": "4ffda2ffe40f"
   },
   "/receive/usd-to-eur-portugal": {
    "title": "Receive USD in Portugal: cheapest way, 2026 | Paid Across",
@@ -3829,7 +3829,7 @@
        "@id": "https://paidacross.com/receive/usd-to-eur-portugal#article",
        "headline": "How to receive USD in Portugal: conversion costs, invoicing, and what you actually keep",
        "datePublished": "2026-08-28T00:00:00+00:00",
-       "dateModified": "2026-11-28T00:00:00+00:00",
+       "dateModified": "2026-12-19T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-eur-portugal",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -3883,7 +3883,7 @@
          "name": "Wise or Revolut for receiving dollars in Portugal, which is actually cheaper?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "It depends on how much you convert and when, which is why nobody gives you a straight answer. Wise shows its fee before you confirm and converts at the real mid-market rate, and the fee moves with the size of the transfer and the route rather than with the day of the week: its US send page for Portugal shows 3.42 dollars on 1,000 dollars from a Wise balance and says you pay less on transfers over 25,000 dollars. We could not find in any Revolut source we could open what a Portugal-resident account pays to receive dollars, and Revolut prices the currency exchange separately: Standard users are reported to get a monthly allowance of exchange at the interbank rate, with a percentage charge above it and a further charge on weekend conversions. One modest invoice a month converted midweek, inside the allowance, may well come out cheaper on Revolut than on Wise, though we could not price it from Revolut's own pages. A freelancer converting several thousand euros a month blows through the allowance and pays the over-allowance rate on most of it, at which point Wise is usually cheaper and considerably more predictable. One caveat about our own table: it shows Revolut separately and does not rank it, because Revolut's receiving cost for a Portugal-resident account is not in any source we could open and the table cannot represent the allowance running out. That is a limitation of our sources, not a claim about Revolut. We have read Wise's Portuguese receive pricing but not a Portuguese page for its conversion fee, and we could not open Revolut's Portuguese pricing pages at all. Revolut's published numbers also differ between its US and European entities, so check both in-app for a conversion of your actual size before committing. If you want one answer and no arithmetic, Wise is the safer default."
+          "text": "It depends on how much you convert and when, which is why nobody gives you a straight answer. Wise shows its fee before you confirm and converts at the real mid-market rate, and the fee moves with the size of the transfer and the route rather than with the day of the week: its US send page for Portugal showed 3.42 dollars on 1,000 dollars from a Wise balance when we checked on 7 November 2026 and 3.40 on 19 December 2026, and says you pay less on transfers over 25,000 dollars. We could not find in any Revolut source we could open what a Portugal-resident account pays to receive dollars, and Revolut prices the currency exchange separately: Standard users are reported to get a monthly allowance of exchange at the interbank rate, with a percentage charge above it and a further charge on weekend conversions. One modest invoice a month converted midweek, inside the allowance, may well come out cheaper on Revolut than on Wise, though we could not price it from Revolut's own pages. A freelancer converting several thousand euros a month blows through the allowance and pays the over-allowance rate on most of it, at which point Wise is usually cheaper and considerably more predictable. One caveat about our own table: it shows Revolut separately and does not rank it, because Revolut's receiving cost for a Portugal-resident account is not in any source we could open and the table cannot represent the allowance running out. That is a limitation of our sources, not a claim about Revolut. We have read Wise's Portuguese receive pricing but not a Portuguese page for its conversion fee, and we could not open Revolut's Portuguese pricing pages at all. Revolut's published numbers also differ between its US and European entities, so check both in-app for a conversion of your actual size before committing. If you want one answer and no arithmetic, Wise is the safer default."
          }
         },
         {
@@ -3915,7 +3915,7 @@
          "name": "Does my US client have to withhold the 23% retencao na fonte?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No. A US client with no establishment in Portugal has no obligation to withhold Portuguese IRS, so you issue the receipt marked as being without withholding and you receive the full invoice amount. The 23% people are thinking of is what a Portuguese business client with organised accounting withholds on a domestic invoice and pays to the tax authority on your behalf, and it is the rate for the professional activities listed in the table referenced by Article 151 of the CIRS. Other activities are reported to carry a different and lower rate, and there is also a reported exemption from withholding for freelancers below an annual turnover threshold, so 23% is not automatically your number even on domestic work. That money is not lost when it is withheld, it is a payment on account against your eventual IRS bill, but with foreign clients it simply never happens. The practical consequence is that your tax is not being prepaid during the year, so budget for the full amount at settlement rather than being surprised by it."
+          "text": "No. A US client with no establishment in Portugal has no obligation to withhold Portuguese IRS, so you issue the receipt marked as being without withholding and you receive the full invoice amount. The 23% people are thinking of is what a Portuguese business client with organised accounting withholds on a domestic invoice and pays to the tax authority on your behalf, and it is the rate for the professional activities listed in the table referenced by Article 151 of the CIRS. Most other service income carries a lower rate, 11.5% under Article 101 of the CIRS, and Article 101-B lets you opt out of withholding while you expect your income for the year to stay below the threshold of the IVA small-business exemption in Article 53 of the CIVA, provided you did not reach it the year before, so 23% is not automatically your number even on domestic work. That rate may also change in 2027. The 2027 State Budget approved by parliament adds a rule that the 23% is adjusted according to the gross income you have earned so far in the calendar year, on terms to be set by a Finance Ministry portaria, and it sets no new rates itself. When we checked on 19 December 2026 we could not find the budget law published in the Diario da Republica or the portaria, so check what a Portuguese client withholds from January 2027. That money is not lost when it is withheld, it is a payment on account against your eventual IRS bill, but with foreign clients it simply never happens. The practical consequence is that your tax is not being prepaid during the year, so budget for the full amount at settlement rather than being surprised by it."
          }
         },
         {
@@ -4240,8 +4240,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 4740,
-   "mainTextHash": "c75a985d0849"
+   "wordCount": 4911,
+   "mainTextHash": "94494b992abe"
   },
   "/receive/usd-to-thb": {
    "title": "Receive USD in Thailand after the Wise change | Paid Across",
@@ -4288,7 +4288,7 @@
        "@id": "https://paidacross.com/receive/usd-to-thb#article",
        "headline": "How to receive USD in Thailand: what the Wise change means and what still works",
        "datePublished": "2026-08-28T00:00:00+00:00",
-       "dateModified": "2026-12-13T00:00:00+00:00",
+       "dateModified": "2026-12-20T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-thb",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -4342,7 +4342,7 @@
          "name": "Can I still hold USD in my Wise account in Thailand?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Two separate things are going on, and you should know about both. The first is that Wise's own eligibility page currently says, under additional restrictions, that it has temporarily stopped issuing currencies and account details for customers in Thailand. Wise gives no date for that, does not say whether it covers new customers only or everyone, and no Thailand specific Wise article explains it, while wise.com/th still advertises the account and the details. We cannot resolve that from the outside, so if you do not already hold USD receiving details, find out whether you can get them before you rely on anything else here. The second is the migration. Wise is moving personal customers with a Thai registered address onto a locally incorporated entity licensed by the Bank of Thailand, and Wise says that once you are moved, payments arriving from someone else into your foreign currency receiving details are converted to baht on arrival and charged a conversion fee. Money you add yourself from your own overseas bank account is described as working as before, so the restriction targets client payments specifically. On timing, Wise's current article says customers who signed up before 21 January 2026 see the changes from January 2027, with no changes to their accounts until then. For customers who signed up after 21 January 2026 the changes are rolled out progressively and take effect by September 2026, which has now passed, so if that is you, assume they may already apply. We previously described a 3 August 2026 date pushed back at the end of July, and that is not in Wise's current text, so treat it as withdrawn. The move is keyed to the registered address on your account rather than your nationality, which is worth knowing if you are a foreign resident, and Wise says non-immigrant visas such as the Destination Thailand Visa and Education visas are accepted for the verification it is asking Thai customers to complete. Check your own account rather than planning around a date you read here."
+          "text": "Not for client payments once your account moves, and one earlier worry has eased. In September 2026 Wise's own eligibility page said it had temporarily stopped issuing currencies and account details for customers in Thailand. When we read it on 20 December 2026 that line was gone and Thailand was listed with no additional restriction. Wise has not said what changed, so if you do not already hold USD receiving details, check that the app will issue them before you rely on anything else here. The bigger issue is the migration. Wise is moving personal customers with a Thai registered address onto a locally incorporated entity licensed by the Bank of Thailand, and Wise says that once you are moved, payments arriving from someone else into your foreign currency receiving details are converted to baht on arrival and charged a conversion fee. Money you add yourself from your own overseas bank account is described as working as before, so the restriction targets client payments specifically. On timing, Wise's current article says customers who signed up before 21 January 2026 see the changes from January 2027, with no changes to their accounts until then. For customers who signed up after 21 January 2026 the changes are rolled out progressively and take effect by September 2026, which has now passed, so if that is you, assume they may already apply. We previously described a 3 August 2026 date pushed back at the end of July, and that is not in Wise's current text, so treat it as withdrawn. The move is keyed to the registered address on your account rather than your nationality, which is worth knowing if you are a foreign resident, and Wise says non-immigrant visas such as the Destination Thailand Visa and Education visas are accepted for the verification it is asking Thai customers to complete. Check your own account rather than planning around a date you read here."
          }
         },
         {
@@ -4366,7 +4366,7 @@
          "name": "What is the current state of the rule on money I transfer into Thailand?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Unsettled, which is itself the useful answer, and we had one detail backwards. Revenue Department orders Por. 161/2566 and Por. 162/2566 apply to assessable income brought into Thailand from 1 January 2024, and they work like this. Clause 1 of Por. 161 covers a person who is resident in Thailand in the tax year in which foreign source assessable income arises, and who brings that income into Thailand in that tax year or in any later one. The income is then assessable in the year it is brought in. The Revenue Department's own question and answer on the two orders sets out the same two elements, and answers directly that if you were not in Thailand for 180 days or more in the year the income arose, you do not pay Thai personal income tax on it even when you later bring it in. So the residency test sits on the year you earned, not on the year you transferred, which is the opposite of what this page used to say and matters a great deal to anyone who earned while non-resident and moved to Thailand afterwards. Por. 162/2566 adds that clause 1 does not apply to assessable income arising before 1 January 2024, so pre-2024 income sits under the older treatment. Since then a relief measure has been drafted that would exempt foreign source income remitted in the year it was earned or the following calendar year, which would matter to anyone timing transfers. It needs Cabinet approval, Council of State review and publication in the Royal Gazette. When we checked on 13 December 2026, the Revenue Department's own list of newly issued law, which shows only its ten most recent items and at that point went back to 5 November 2026, had nothing of the kind on it, and we found no report of it reaching the Royal Gazette, so as far as we can tell it is not law. We are not able to tell you why it has not moved. We previously said here that it was stalled for want of a government, and that was wrong: Thailand has had a sitting elected government since spring 2026, so whatever is holding the measure up, it is not that. So it is drafted, widely reported, and not in force as far as we can tell. Do not plan around it as though it were settled, and do not assume it is dead either. Verify the current position before making a decision that depends on it."
+          "text": "Unsettled, which is itself the useful answer, and we had one detail backwards. Revenue Department orders Por. 161/2566 and Por. 162/2566 apply to assessable income brought into Thailand from 1 January 2024, and they work like this. Clause 1 of Por. 161 covers a person who is resident in Thailand in the tax year in which foreign source assessable income arises, and who brings that income into Thailand in that tax year or in any later one. The income is then assessable in the year it is brought in. The Revenue Department's own question and answer on the two orders sets out the same two elements, and answers directly that if you were not in Thailand for 180 days or more in the year the income arose, you do not pay Thai personal income tax on it even when you later bring it in. So the residency test sits on the year you earned, not on the year you transferred, which is the opposite of what this page used to say and matters a great deal to anyone who earned while non-resident and moved to Thailand afterwards. Por. 162/2566 adds that clause 1 does not apply to assessable income arising before 1 January 2024, so pre-2024 income sits under the older treatment. Since then a relief measure has been drafted that would exempt foreign source income remitted in the year it was earned or the following calendar year, which would matter to anyone timing transfers. It needs Cabinet approval, Council of State review and publication in the Royal Gazette. When we checked on 20 December 2026, the Revenue Department's own list of newly issued law, which shows only its ten most recent items and at that point ran from 5 November to 17 December 2026, had nothing of the kind on it, and we found no report of it reaching the Royal Gazette, so as far as we can tell it is not law. We are not able to tell you why it has not moved. We previously said here that it was stalled for want of a government, and that was wrong: Thailand has had a sitting elected government since spring 2026, so whatever is holding the measure up, it is not that. So it is drafted, widely reported, and not in force as far as we can tell. Do not plan around it as though it were settled, and do not assume it is dead either. Verify the current position before making a decision that depends on it."
          }
         },
         {
@@ -4681,24 +4681,24 @@
     }
    ],
    "status": 200,
-   "wordCount": 6249,
-   "mainTextHash": "00aad2bf575a"
+   "wordCount": 6164,
+   "mainTextHash": "6a5cfdbd8113"
   },
   "/receive/usd-to-idr": {
    "title": "Best way to receive USD in Indonesia, 2026 | Paid Across",
-   "description": "How to receive USD in Indonesia now that Wise no longer lets residents hold balances and Revolut does not take them. We price every option on what lands.",
+   "description": "How to receive USD in Indonesia now that Wise no longer lets residents hold balances and Revolut shows no sign of taking them. We price what actually lands.",
    "canonical": "https://paidacross.com/receive/usd-to-idr",
    "robots": null,
    "og": {
     "og:title": "Best way to receive USD in Indonesia, 2026",
-    "og:description": "How to receive USD in Indonesia now that Wise no longer lets residents hold balances and Revolut does not take them. We price every option on what lands.",
+    "og:description": "How to receive USD in Indonesia now that Wise no longer lets residents hold balances and Revolut shows no sign of taking them. We price what actually lands.",
     "og:url": "https://paidacross.com/receive/usd-to-idr",
     "og:type": "article"
    },
    "twitter": {
     "twitter:card": "summary_large_image",
     "twitter:title": "Best way to receive USD in Indonesia, 2026",
-    "twitter:description": "How to receive USD in Indonesia now that Wise no longer lets residents hold balances and Revolut does not take them. We price every option on what lands."
+    "twitter:description": "How to receive USD in Indonesia now that Wise no longer lets residents hold balances and Revolut shows no sign of taking them. We price what actually lands."
    },
    "jsonld": [
     {
@@ -4729,7 +4729,7 @@
        "@id": "https://paidacross.com/receive/usd-to-idr#article",
        "headline": "How to receive USD in Indonesia: why the usual advice is wrong, and what actually works",
        "datePublished": "2026-08-28T00:00:00+00:00",
-       "dateModified": "2026-12-14T00:00:00+00:00",
+       "dateModified": "2026-12-21T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-idr",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -4791,7 +4791,7 @@
          "name": "Is Revolut available in Indonesia?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No. Indonesia is not on Revolut's sign-up list for personal or business accounts, and residents cannot open one. If you opened an account while living in a country Revolut supports and then moved, that account may continue to work, but that is about where you were when you signed up rather than about Indonesia being supported. We list this plainly because our own calculator had Revolut ranked first for Indonesia until we corrected it, and because several of the guides ranking for this question still list it as an option. Treat any article recommending Revolut for an Indonesian freelancer as evidence that its author did not check."
+          "text": "Not as far as we can tell. We found no evidence that Revolut opens personal or business accounts for Indonesian residents. Revolut's help centre refused our automated check of its sign-up lists, so we could not read them ourselves, and the only statement from Revolut itself that we could open, a September 2023 reply in Apple's Indonesian App Store, said it could not yet say when it would launch in Indonesia. Check Revolut's current list before you rely on this either way. If you opened an account while living in a country Revolut supports and then moved, that account may continue to work, but that is about where you were when you signed up rather than about Indonesia being supported. We raise this because our own calculator had Revolut ranked first for Indonesia until we corrected it, and because several of the guides ranking for this question still list it as an option without showing that Indonesian residents can sign up. If an article recommends Revolut to an Indonesian freelancer, ask where it got that from."
          }
         },
         {
@@ -4799,7 +4799,7 @@
          "name": "Can I keep my dollars instead of converting to rupiah?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. We found no rule requiring an individual to convert inbound dollars from services income, and Indonesian banks openly sell foreign currency savings accounts, rekening valas, to residents. It is worth saying that proving a negative is not the same as reading every regulation, so verify the current position if a lot of money depends on it. The rule people confuse this with is the export proceeds retention requirement. Government Regulation 36 of 2023 has been amended three times, by Government Regulation 8 of 2025 and by Government Regulations 2 and 21 of 2026, and in its current form it obliges exporters of natural resources other than oil and gas to place 100% of their export proceeds in a special account at a state owned bank in Indonesia for at least twelve months, and oil and gas exporters to place at least 30% for at least three months. It covers mining, plantations, forestry and fisheries, and the special account obligation starts at an export value of USD 250,000 on the customs export declaration. The state owned bank requirement and that threshold are set out in Government Regulation 2 of 2026, which applied them to export declarations from 26 February 2026. Government Regulation 21 of 2026, in force from 1 June 2026, rewrites a single article: where a bilateral trade agreement or understanding provides for it, mining exporters need only keep at least 30% in place for at least three months, at any bank Bank Indonesia approves for foreign currency business rather than only a state owned one. It also treats exporters whose declarations predate 1 June 2026 and were still under review as having met their obligations. Service exports sit outside it, so it has nothing to do with a freelancer invoicing a foreign client. A separate rule is worth knowing if you plan to build a dollar balance: from 1 July 2026 Bank Indonesia lowered the amount of foreign currency a customer can buy against rupiah without supporting documents to around USD 10,000 a month, and lowered the documentation threshold for transferring foreign currency abroad to around USD 25,000. Neither of those bites on dollars you simply receive and keep, but both bite if you buy dollars with rupiah or send dollars back out. One more thing that is widely reported but that we could not confirm outright: PayPal withdrawals to an Indonesian bank arrive in rupiah. PayPal's Indonesian fee page lists withdrawal fees only in rupiah, so if holding dollars is the goal, do not plan on PayPal. A wire into a valas account is the route."
+          "text": "Yes. We found no rule requiring an individual to convert inbound dollars from services income, and Indonesian banks openly sell foreign currency savings accounts, rekening valas, to residents. It is worth saying that proving a negative is not the same as reading every regulation, so verify the current position if a lot of money depends on it. The rule people confuse this with is the export proceeds retention requirement. Government Regulation 36 of 2023 has been amended three times, by Government Regulation 8 of 2025 and by Government Regulations 2 and 21 of 2026, and in its current form it obliges exporters of natural resources other than oil and gas to place 100% of their export proceeds in a special account at a state owned bank in Indonesia for at least twelve months, and oil and gas exporters to place at least 30% for at least three months. It covers mining, plantations, forestry and fisheries, and the special account obligation starts at an export value of USD 250,000 on the customs export declaration. The state owned bank requirement and that threshold are set out in Government Regulation 2 of 2026, which applied them to export declarations from 26 February 2026. Government Regulation 21 of 2026, in force from 1 June 2026, rewrites a single article: where a bilateral trade agreement or understanding provides for it, mining exporters need only keep at least 30% in place for at least three months, at a foreign exchange bank that Bank Indonesia designates for the purpose rather than only at a state owned one. Bank Indonesia applies that special treatment to export declarations issued from 1 September 2026. It also treats exporters whose declarations predate 1 June 2026 and were still under review as having met their obligations. Service exports sit outside it, so it has nothing to do with a freelancer invoicing a foreign client. A separate rule is worth knowing if you plan to build a dollar balance: from 1 July 2026 Bank Indonesia lowered the amount of foreign currency a customer can buy against rupiah without supporting documents to around USD 10,000 a month, and lowered the documentation threshold for transferring foreign currency abroad to around USD 25,000. Neither of those bites on dollars you simply receive and keep, but both bite if you buy dollars with rupiah or send dollars back out. One more thing that is widely reported but that we could not confirm outright: PayPal withdrawals to an Indonesian bank arrive in rupiah. PayPal's Indonesian fee page lists withdrawal fees only in rupiah, so if holding dollars is the goal, do not plan on PayPal. A wire into a valas account is the route."
          }
         },
         {
@@ -5117,8 +5117,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 4670,
-   "mainTextHash": "3288e9535e84"
+   "wordCount": 4846,
+   "mainTextHash": "a2460eb1660a"
   },
   "/receive/usd-to-mxn": {
    "title": "Receive USD in Mexico: real costs (2026) | Paid Across",
@@ -5165,7 +5165,7 @@
        "@id": "https://paidacross.com/receive/usd-to-mxn#article",
        "headline": "How to receive USD in Mexico: what works, what the guides get wrong, and the IVA trap",
        "datePublished": "2026-09-24T00:00:00+00:00",
-       "dateModified": "2026-12-08T00:00:00+00:00",
+       "dateModified": "2026-12-15T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-mxn",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -5219,7 +5219,7 @@
          "name": "Can a US client pay me by ACH if I live in Mexico?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, but only through a provider that issues you US account details in your own name. Payoneer does, GrabrFi does, and Higlobe does. Wise does not sell the account that would carry them in Mexico. Revolut Mexico does not either, as far as we can establish: it gives you a Mexican CLABE for domestic transfers and receives foreign currency over SWIFT, which is a wire rather than an ACH. The distinction decides who pays and how long you wait. A domestic ACH is free for your client to send and lands in a couple of business days. An international wire costs the sender a fee, can be trimmed by an intermediary bank on the way, and reaches you in one to three business days with less predictability about the exact amount. If your client is a US company with an accounts payable department, handing them US account details usually removes an entire conversation."
+          "text": "Yes, but only through a provider that issues you US account details in your own name. Payoneer does, GrabrFi does, and Higlobe does. Wise does not sell the account that would carry them in Mexico. Revolut Mexico does not either, as far as we can establish: it gives you a Mexican CLABE for domestic transfers and receives foreign currency over SWIFT, which is a wire rather than an ACH. The distinction decides who pays and how long you wait. A standard domestic ACH costs your client little to send, a few dollars or less per payment at the US business banks whose fee pages we checked, and lands in a couple of business days. An international wire costs the sender a fee, can be trimmed by an intermediary bank on the way, and reaches you in one to three business days with less predictability about the exact amount. If your client is a US company with an accounts payable department, handing them US account details usually removes an entire conversation."
          }
         },
         {
@@ -5580,8 +5580,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 5643,
-   "mainTextHash": "82f344db05b7"
+   "wordCount": 5703,
+   "mainTextHash": "5fccb6d1663a"
   },
   "/receive/usd-to-brl": {
    "title": "Receive USD in Brazil: real costs (2026) | Paid Across",
@@ -6064,7 +6064,7 @@
    ],
    "status": 200,
    "wordCount": 5169,
-   "mainTextHash": "1c9580e3526d"
+   "mainTextHash": "7e48edbbc6a6"
   },
   "/receive/usd-to-uzs": {
    "title": "Receive USD in Uzbekistan: real costs (2026) | Paid Across",
@@ -6111,7 +6111,7 @@
        "@id": "https://paidacross.com/receive/usd-to-uzs#article",
        "headline": "How to receive USD in Uzbekistan: why IT Park is the wrong answer for freelancers",
        "datePublished": "2026-09-25T00:00:00+00:00",
-       "dateModified": "2026-11-27T00:00:00+00:00",
+       "dateModified": "2026-12-17T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-uzs",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -6221,7 +6221,7 @@
          "name": "Self-employed or individual entrepreneur, which should a freelancer register as?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Self-employed, for almost anyone reading this. It is free to register through the tax app, your income from registered activity is excluded from aggregate personal income, you can pay a voluntary social tax of at least one base reference value a year to count the time toward your work record, which is the tax authority's reading, though one news report on a February 2026 amendment says a month, so confirm it with the tax office. A draft presidential decree that the Ministry of Economy and Finance put out for public discussion in September 2026 would make a payment of one base reference value a year compulsory from 1 January 2027, payable in parts over the year, and we have not found it adopted. You are also outside the foreign trade registration system entirely. The limits are real but narrow: you cannot hire anyone, and you cannot be self-employed and a registered individual entrepreneur at the same time. The list of activities you can register for also shrank on 1 January 2026, from 112 to 72 according to the Tax Committee, and the government portal now publishes the 72-item list, so check that your service is still on it before you register. Holding a salaried job alongside is narrower than many guides say. The regulation approved by Cabinet of Ministers resolution 806 of 2020 says, in its Uzbek text on lex.uz (chapter 1, clause 5), that a self-employed person may not use hired workers and may not work as a hired employee of a business entity, and the latest edition we read, dated 30 September 2026, leaves that clause unchanged. The Russian page on lex.uz still shows only the act's details and says the text is in Uzbek. Several practitioner guides say a job is fine as long as the activities differ. Our reading is that the clause as written does not support that where your employer is a business, and it does not mention other employers, such as a state body, either way. If you have a job and want to register, ask the tax office rather than taking either answer from a guide, ours included. An individual entrepreneur is a business entity, which means contract registration and more filing. Note that the government page describing entrepreneur registration still quotes an old reference value and still describes the fixed income tax regime that was abolished for 2026, so read it for structure and not for numbers."
+          "text": "Self-employed, for almost anyone reading this. It is free to register through the tax app, your income from registered activity is excluded from aggregate personal income, you can pay a voluntary social tax of at least one base reference value a year to count the time toward your work record, which is the tax authority's reading, though one news report on a February 2026 amendment says a month, so confirm it with the tax office. A draft presidential decree that the Ministry of Economy and Finance put out for public discussion in September 2026 would make a payment of one base reference value a year compulsory from 1 January 2027, payable in parts over the year, and we have not found it adopted. You are also outside the foreign trade registration system entirely. The limits are real but narrow: you cannot hire anyone, and you cannot be self-employed and a registered individual entrepreneur at the same time. The list of activities you can register for also shrank on 1 January 2026, from 112 to 72 according to the Tax Committee, and the government portal now publishes the 72-item list, so check that your service is still on it before you register. You can hold a salaried job alongside, within limits. Presidential resolution PP-49 of 5 February 2026, in force from 9 February 2026, amended resolution PP-4742 of 2020 so that a person working under an employment contract may also register as self-employed for a permitted activity, unless they are a state civil servant. What stays barred is hiring workers, and having an employer in the same line of activity you are registered for. The regulation approved by Cabinet of Ministers resolution 806 of 2020 has not caught up: its Uzbek text on lex.uz (chapter 1, clause 5), in the edition dated 30 September 2026, still says a self-employed person may not work as a hired employee of a business entity at all. The two texts disagree, so if your employer is a business, ask the tax office before you register. An individual entrepreneur is a business entity, which means contract registration and more filing. Note that the government page describing entrepreneur registration still quotes an old reference value and still describes the fixed income tax regime that was abolished for 2026, so read it for structure and not for numbers."
          }
         },
         {
@@ -6237,7 +6237,7 @@
          "name": "Can I join IT Park as a freelancer?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No, and this is the correction we most want to make, because nearly every English article about Uzbekistan leads with IT Park. Asked directly whether an individual entrepreneur can be a resident, IT Park answers that it cannot, because an individual entrepreneur is an individual without the formation of a legal entity, and only legal entities can be residents. So a solo freelancer is out unless they incorporate. And if you do the arithmetic, incorporating to get in is usually the wrong move for one person. The 0% headline is real but specific, and narrower than we said. IT Park's own pages put resident companies outside corporate income tax, VAT, social tax and turnover tax until 1 January 2028. A guide IT Park published in September 2025 lists property tax alongside income tax and social payments at 0% until at least 2040 for export-oriented residents, so property tax may be in the package on the export condition. We found nothing from IT Park on land tax, so do not count that. From 1 January 2028 the same reliefs are reported to run on to 1 January 2040 for a resident whose exports are more than half its revenue, with VAT carved out of the extension, and dividends to a foreign shareholder capped at 5% to 2040 on a similar export condition. Read the export condition before planning around it: IT Park's own page puts it at more than half of revenue, while one large firm's alert on the decree behind it attaches a dollar threshold on export income to most of the provisions, and we could not reconcile the two. None of it covers your own salary out of the company, which is taxed at 7.5% rather than at the standard personal income rate. Against that you take on an approved business plan you have to stick to, monthly contributions to the directorate, an annual mandatory audit, accounting wired into the tax authority's systems and regular portal reporting, with status revocable if you slip. A self-employed person pays 1% of turnover and files almost nothing. For a one-person shop under a billion sum, self-employed wins on both tax and paperwork. IT Park is built for companies with staff, and that is who should use it."
+          "text": "No, and this is the correction we most want to make, because nearly every English article about Uzbekistan leads with IT Park. Asked directly whether an individual entrepreneur can be a resident, IT Park answers that it cannot, because an individual entrepreneur is an individual without the formation of a legal entity, and only legal entities can be residents. So a solo freelancer is out unless they incorporate. And if you do the arithmetic, incorporating to get in is usually the wrong move for one person. The 0% headline is real but specific, and narrower than we said. IT Park's own pages put resident companies outside corporate income tax, VAT, social tax and turnover tax until 1 January 2028. A guide IT Park published in September 2025 lists property tax alongside income tax and social payments at 0% until at least 2040 for export-oriented residents, so property tax may be in the package on the export condition. We found nothing from IT Park on land tax, so do not count that. From 1 January 2028 the same reliefs are reported to run on to 1 January 2040 for a resident whose exports are more than half its revenue, with VAT carved out of the extension, and dividends to a foreign shareholder capped at 5% to 2040 on a similar export condition. Read the export condition before planning around it: IT Park's own page puts it at more than half of revenue, while one large firm's alert on the decree behind it attaches a dollar threshold on export income to most of the provisions, and we could not reconcile the two. In early December 2026 the President announced that IT Park companies in Tashkent and the regional centres would keep their tax benefits only if they work for export, while companies in other districts and cities would keep their existing benefits until 2030 whatever they export. We have not found an act that puts this into law yet, so check the current terms with IT Park before relying on any date here. None of it covers your own salary out of the company, which is taxed at 7.5% rather than at the standard personal income rate. Against that you take on an approved business plan you have to stick to, monthly contributions to the directorate, an annual mandatory audit, accounting wired into the tax authority's systems and regular portal reporting, with status revocable if you slip. A self-employed person pays 1% of turnover and files almost nothing. For a one-person shop under a billion sum, self-employed wins on both tax and paperwork. IT Park is built for companies with staff, and that is who should use it."
          }
         },
         {
@@ -6245,7 +6245,7 @@
          "name": "Is there an e-resident programme I can use?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We could not confirm one exists, and we looked. IT Park lists five support programmes on its own site: resident status, IT Visa, One Stop Shop, Zero Risk and Local2Global. No e-resident scheme is among them, and the two domains people point to for it did not resolve for us at all. Secondary sources do refer to an electronic resident programme having launched. What we can confirm is the IT Visa, which is a different thing: a multiple entry visa of up to three years for foreign investors, IT professionals and founders of IT Park residents, with access to medical and education services on the same terms as citizens and permission to buy property at any value. If you are a resident of Uzbekistan reading this page, none of that is what you need anyway."
+          "text": "We could not confirm one exists, and we looked. IT Park lists five support programmes on its own site: resident status, IT Visa, One Stop Shop, Zero Risk and Local2Global. No e-resident scheme is among them, and the two domains people point to for it did not resolve for us at all. Secondary sources do refer to an electronic resident programme having launched. What we can confirm is the IT Visa, which is a different thing: a multiple entry visa of up to three years for foreign investors, IT professionals and founders of IT Park residents, with access to medical and education services on the same terms as citizens and permission to buy property at any value. In December 2026 the President announced that its validity would be extended from three to five years, and we have not found the act that does it yet. If you are a resident of Uzbekistan reading this page, none of that is what you need anyway."
          }
         },
         {
@@ -6579,8 +6579,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 8379,
-   "mainTextHash": "27d8f33d26dd"
+   "wordCount": 8502,
+   "mainTextHash": "56e8d691c2a3"
   },
   "/receive/usd-to-inr": {
    "title": "Receive USD in India: real costs compared 2026 | Paid Across",
@@ -6627,7 +6627,7 @@
        "@id": "https://paidacross.com/receive/usd-to-inr#article",
        "headline": "How to receive USD in India: the GST nobody quotes, and the register nobody checks",
        "datePublished": "2026-09-25T00:00:00+00:00",
-       "dateModified": "2026-12-11T00:00:00+00:00",
+       "dateModified": "2026-12-18T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-inr",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -6705,7 +6705,7 @@
          "name": "How do I know a provider is allowed to do this?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Check the Reserve Bank's own register. Since the cross-border payment aggregator framework came in, companies that collect export payments for Indian sellers need a specific authorisation, and the RBI publishes the list of everyone holding one, alongside the other payment systems it authorises. It is public and searching it takes a minute. On the version dated 27 November 2026 we found Wise Payments India Private Limited, dated 12 March 2026, in the cross-border category for inward transactions, which is the direction that matters here, and Skydo Technologies, Xflow Payments India and GoBrisk Technologies, which is BriskPe, dated 8 January 2026, 18 February 2026 and 26 December 2025. Wise is the company this site earns commission from, so that first entry is a fact for you to check rather than a reason to trust us. Not on the list: PayPal, Payoneer, Karbon, Winvesta and Infinity. Revolut Payments India Private Limited is on the list, but for prepaid payment instruments, dated 4 April 2025, which is a spending licence rather than a receiving one. Now the part most guides get wrong, us included until we read it properly. An absence is not a verdict. Both PayPal and Payoneer have announced Reserve Bank in-principle approval for exactly this activity, PayPal in May 2025 and Payoneer in January 2026, and an in-principle holder does not appear on this list until the full authorisation is granted. Wise itself sat in that gap: it announced in-principle approval in 2025 and appears on the register only from March 2026. So read the register as a check on where a company has got to in a process, not as a list of who is allowed to exist, and if you are about to route serious money through a rail you had not heard of last week, it is still the first place to look."
+          "text": "Check the Reserve Bank's own register. Since the cross-border payment aggregator framework came in, companies that collect export payments for Indian sellers need a specific authorisation, and the RBI publishes the list of everyone holding one, alongside the other payment systems it authorises. It is public and searching it takes a minute. On the version dated 14 December 2026 we found Wise Payments India Private Limited, dated 12 March 2026, in the cross-border category for inward transactions, which is the direction that matters here, and Skydo Technologies, Xflow Payments India and GoBrisk Technologies, which is BriskPe, dated 8 January 2026, 18 February 2026 and 26 December 2025. Wise is the company this site earns commission from, so that first entry is a fact for you to check rather than a reason to trust us. Not on the list: PayPal, Payoneer, Karbon, Winvesta and Infinity. Revolut Payments India Private Limited is on the list, but for prepaid payment instruments, dated 4 April 2025, which is a spending licence rather than a receiving one. Now the part most guides get wrong, us included until we read it properly. An absence is not a verdict. Both PayPal and Payoneer have announced Reserve Bank in-principle approval for exactly this activity, PayPal in May 2025 and Payoneer in January 2026, and an in-principle holder does not appear on this list until the full authorisation is granted. Wise itself sat in that gap: it announced in-principle approval in 2025 and appears on the register only from March 2026. So read the register as a check on where a company has got to in a process, not as a list of who is allowed to exist, and if you are about to route serious money through a rail you had not heard of last week, it is still the first place to look."
          }
         },
         {
@@ -6721,7 +6721,7 @@
          "name": "Do I need GST registration if all my clients are abroad?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Export of services is zero rated, which is not the same as being outside GST, and the registration threshold question is genuinely contested among practitioners. The usual figures are twenty lakh rupees, or ten lakh in the special category states, and whether your export turnover counts toward that threshold is where the disagreement sits. We are not going to resolve an argument that chartered accountants are still having. What we will say is that if you register, the mechanism you want is a letter of undertaking, Form GST RFD-11, filed on the GST portal and renewed each financial year, which lets you export without paying IGST up front. The alternative is paying 18% IGST and claiming it back, which is a cash flow problem you do not need. Take the threshold question to an accountant with your actual numbers."
+          "text": "Export of services is zero rated, which is not the same as being outside GST. For most freelancers the registration threshold is twenty lakh rupees of aggregate turnover in a financial year, or ten lakh in the states the GST law lists as special category, and your foreign invoices count toward it: section 2(6) of the CGST Act defines aggregate turnover to include exports of goods or services, computed across all of India, so billing only clients abroad does not keep you out of the count. If you do register, the mechanism you want is a letter of undertaking, Form GST RFD-11, filed on the GST portal and renewed each financial year, which lets you export without paying IGST up front. The alternative is paying 18% IGST and claiming it back, which is a cash flow problem you do not need. Take your actual numbers to an accountant, because some situations require registration whatever your turnover, and an accountant can tell you whether any of them applies to you."
          }
         },
         {
@@ -7040,8 +7040,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 5190,
-   "mainTextHash": "e062ab92b95b"
+   "wordCount": 5262,
+   "mainTextHash": "aa2f36bbe837"
   },
   "/receive/usd-to-cop": {
    "title": "Receive USD in Colombia: real costs (2026) | Paid Across",
@@ -7088,7 +7088,7 @@
        "@id": "https://paidacross.com/receive/usd-to-cop#article",
        "headline": "How to receive USD in Colombia: free to arrive, hard to keep in dollars",
        "datePublished": "2026-09-27T00:00:00+00:00",
-       "dateModified": "2026-12-12T00:00:00+00:00",
+       "dateModified": "2026-12-19T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-cop",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -7166,7 +7166,7 @@
          "name": "Do I charge IVA to a US client, and what do I have to do to get the 0% rate?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "This is the part of the page most likely to save you real money, so read the mechanism rather than just the rate. Exported services are not outside Colombian IVA; they are exempt at 0% under article 481 of the Estatuto Tributario, which means zero-rated with a right to recover input tax rather than simply out of scope. A DIAN concepto from June 2025 sets four conditions: the service is provided in the country, it is used exclusively abroad by a company or person without business or activities in Colombia, it meets the requirements in the regulation, and you keep the supporting documents for as long as the tax rules require. The regulation DIAN points to then gives the operative checklist: be registered in the RUT as an exporter of services, keep invoices issued properly, keep at least one of three specified documents evidencing the export, and keep a certification from yourself or your legal representative stating that the service was provided for use or consumption exclusively abroad and that you told the buyer so. Here is the sting, and it is in the regulation itself: if you fail any of those requirements, you as the provider are liable for the IVA you did not charge. That is 19% of income you already spent. One genuinely favourable difference from some countries: there is no closed list of qualifying service categories here, so a general consultant or designer is not shut out. And check first whether you are a no responsable de IVA, because if you are, none of this applies to you yet. Article 437 of the Estatuto Tributario gives an individual that status only if all six of its conditions hold, among them gross income from the activity below 3,500 UVT in the previous or the current year, about COP 183 million at the 2026 UVT of COP 52,374, and no single contract to sell taxed goods or services worth 3,500 UVT or more. The UVT changes every January, so confirm where you stand with DIAN or an accountant."
+          "text": "This is the part of the page most likely to save you real money, so read the mechanism rather than just the rate. Exported services are not outside Colombian IVA; they are exempt at 0% under article 481 of the Estatuto Tributario, which means zero-rated with a right to recover input tax rather than simply out of scope. A DIAN concepto from June 2025 sets four conditions: the service is provided in the country, it is used exclusively abroad by a company or person without business or activities in Colombia, it meets the requirements in the regulation, and you keep the supporting documents for as long as the tax rules require. The regulation DIAN points to then gives the operative checklist: be registered in the RUT as an exporter of services, keep invoices issued properly, keep at least one of three specified documents evidencing the export, and keep a certification from yourself or your legal representative stating that the service was provided for use or consumption exclusively abroad and that you told the buyer so. Here is the sting, and it is in the regulation itself: if you fail any of those requirements, you as the provider are liable for the IVA you did not charge. That is 19% of income you already spent. One genuinely favourable difference from some countries: there is no closed list of qualifying service categories here, so a general consultant or designer is not shut out. And check first whether you are a no responsable de IVA, because if you are, none of this applies to you yet. Article 437 of the Estatuto Tributario gives an individual that status only if all six of its conditions hold, among them gross income from the activity below 3,500 UVT in the previous or the current year, about COP 183 million at the 2026 UVT of COP 52,374, and no single contract to sell taxed goods or services worth 3,500 UVT or more. The UVT changes every January. DIAN's draft for 2027, published on 25 November 2026, proposes COP 55,673, which would put 3,500 UVT at about COP 195 million, but we could not find the final resolution when we checked on 19 December 2026, so confirm where you stand with DIAN or an accountant."
          }
         },
         {
@@ -7182,7 +7182,7 @@
          "name": "Can a US client pay me by ACH if I live in Colombia?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, and it is the single cheapest thing you can arrange on this corridor. Colombia is on Wise's list of countries where you can hold money and absent from its list of countries that cannot get USD account details, so you get a routing number and an account number your client pays like any domestic supplier, free to receive. Payoneer will also give you US receiving details and charges 1% on an ACH receipt. The thing to put in the email to your client is the word ACH: Wise charges $6.11 if the same money turns up as a wire or SWIFT payment instead, and a lot of finance departments default to wires."
+          "text": "Yes, and it is the single cheapest thing you can arrange on this corridor. Colombia is on Wise's list of countries where you can hold money and absent from its list of countries that cannot get USD account details, so you get a routing number and an account number your client pays like any domestic supplier, free to receive. Payoneer will also give you US receiving details, and charged 1% on an ACH receipt when we could last read its pricing (verify current). The thing to put in the email to your client is the word ACH: Wise charges $6.11 if the same money turns up as a wire or SWIFT payment instead, and a lot of finance departments default to wires."
          }
         },
         {
@@ -7512,8 +7512,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 5582,
-   "mainTextHash": "2da35325248a"
+   "wordCount": 5762,
+   "mainTextHash": "92efe27c39f7"
   },
   "/receive/usd-to-zar": {
    "title": "Receive USD in South Africa: real costs (2026) | Paid Across",
@@ -7560,7 +7560,7 @@
        "@id": "https://paidacross.com/receive/usd-to-zar#article",
        "headline": "How to receive USD in South Africa: repatriate, but do not convert",
        "datePublished": "2026-10-23T00:00:00+00:00",
-       "dateModified": "2026-12-13T00:00:00+00:00",
+       "dateModified": "2026-12-20T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-zar",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -7662,7 +7662,7 @@
          "name": "Do I charge VAT to a US client, and when do I have to register?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The registration number moved this year and most pages you find will be stale. From 1 April 2026 the compulsory VAT registration threshold rose from R1 million to R2.3 million of turnover, and the voluntary threshold from R50,000 to R120,000. One honest caveat: when we last checked, on 13 December 2026, the change was not yet law. The new thresholds are in the Rates and Monetary Amounts and Amendment of Revenue Laws Bill, which the National Assembly passed on 3 December 2026 and sent to the National Council of Provinces, and which would treat them as in force from 1 April 2026. SARS says the amendment has not yet been promulgated and that the figures are subject to Parliament's legislative process, while it applies them from 1 April 2026 anyway. The practical effect is that most freelancers are nowhere near it and have no VAT obligation, which means the zero-rating question below never engages for them. If you are registered, services supplied to a non-resident are zero-rated, and SARS wants specific proof: a tax invoice, written confirmation from the client that it is not a resident, proof of payment, and one of three further documents. There is a 90 day clock from the earlier of invoice or payment to hold that proof, and if you miss it you must account for output tax and can reverse it later if the documents turn up within five years. Zero-rating is also denied if the client is physically in South Africa when the work is done."
+          "text": "The registration number moved this year and most pages you find will be stale. From 1 April 2026 the compulsory VAT registration threshold rose from R1 million to R2.3 million of turnover, and the voluntary threshold from R50,000 to R120,000. One honest caveat: when we last checked, on 20 December 2026, the change was not yet law. The new thresholds are in the Rates and Monetary Amounts and Amendment of Revenue Laws Bill, which would treat them as in force from 1 April 2026. The National Assembly passed it on 3 December 2026 and sent it to the National Council of Provinces, where it was still under consideration. SARS says the amendment has not yet been promulgated and that the figures are subject to Parliament's legislative process, while it applies them from 1 April 2026 anyway. The practical effect is that most freelancers are nowhere near it and have no VAT obligation, which means the zero-rating question below never engages for them. If you are registered, services supplied to a non-resident are zero-rated, and SARS wants specific proof: a tax invoice, written confirmation from the client that it is not a resident, proof of payment, and one of three further documents. There is a 90 day clock from the earlier of invoice or payment to hold that proof, and if you miss it you must account for output tax and can reverse it later if the documents turn up within five years. Zero-rating is also denied if the client is physically in South Africa when the work is done."
          }
         },
         {
@@ -7976,8 +7976,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 5052,
-   "mainTextHash": "42ca2c055238"
+   "wordCount": 5058,
+   "mainTextHash": "7199ac5de601"
   },
   "/receive/usd-to-ars": {
    "title": "Receive USD in Argentina: real costs (2026) | Paid Across",
@@ -8024,7 +8024,7 @@
        "@id": "https://paidacross.com/receive/usd-to-ars#article",
        "headline": "How to receive USD in Argentina: you can keep the dollars now",
        "datePublished": "2026-10-23T00:00:00+00:00",
-       "dateModified": "2026-12-14T00:00:00+00:00",
+       "dateModified": "2026-12-21T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-ars",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -8094,7 +8094,7 @@
          "name": "Is the official rate still miles below the real one?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No, and this is the other thing readers arrive with backwards. For years the spread between the official rate and the parallel market was so wide that it swamped every provider fee, and choosing how to convert mattered far more than choosing who to receive with. That is no longer the case. On 21 October 2026 Banco Nacion's board rate was 1,495 pesos to buy and 1,545 to sell, the MEP rate was within a peso or two of the official sell rate, and the informal rate was quoted anywhere from level with it to about 2% above it, depending on which aggregator you read. We should be clear about sourcing: the Banco Nacion board rates are primary, while the parallel and financial rates come from market aggregators rather than a regulator, and on the day we checked those aggregators did not agree with each other. The practical consequence is that a cheap provider now beats a clever rate, which has not been the case here for a long time."
+          "text": "No, and this is the other thing readers arrive with backwards. For years the spread between the official rate and the parallel market was so wide that it swamped every provider fee, and choosing how to convert mattered far more than choosing who to receive with. That is no longer the case. On 21 October 2026 Banco Nacion's cash rate was 1,495 pesos to buy and 1,545 to sell, the MEP rate was within a peso or two of the official sell rate, and the informal rate was quoted anywhere from level with it to about 2% above it, depending on which aggregator you read. When we read the board again on 21 December 2026 it still showed the rates for 18 December: 1,600 to buy and 1,650 to sell in cash, and 1,615 and 1,624 for transfers, which is the table that applies to a wire. We did not re-check the MEP or informal rates that day. We should be clear about sourcing: the Banco Nacion board rates are primary, while the parallel and financial rates come from market aggregators rather than a regulator, and on 21 October those aggregators did not agree with each other. The practical consequence is that a cheap provider now beats a clever rate, which has not been the case here for a long time."
          }
         },
         {
@@ -8102,7 +8102,7 @@
          "name": "Does Wise work for getting paid in Argentina?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "In two ways, and only one of them is a single step. Wise carries dollars to an Argentine bank account by SWIFT for a published Swift payout fee of $13.47, with the intermediary bank deductions predicted and pre-funded so you get the full amount. That is the figure in our table, with nothing added for the way your client pays in, because Wise does not charge to receive an ACH payment into your dollar details. It may not be the whole cost: Wise's own worked example for a Swift send paid from a Wise balance adds a separate Wise fee, 1.13 USD in that example, on top of the Swift payout fee, so check the total on your own screen. Combined with the ban on your bank charging you to receive, that is the cheapest clean route here at a thousand dollars, though below roughly 450 dollars Payoneer's roughly 3% dollar withdrawal comes out cheaper on our figures. Pesos are different. Your client cannot send pesos: Wise's US send page says it is not there yet and offers a waiting list. Wise does pay pesos out to any Argentine bank account, and you can reach that by converting dollars you already hold in your Wise account and sending them to your own CBU. You will need the full name, address, CBU and CUIT or CUIL, the pesos can only come from a conversion inside Wise rather than from an outside deposit, and Wise caps it at the equivalent of USD 18,000 per transfer, per calendar month, with a much lower limit of 600,000 pesos per transfer, roughly 400 dollars at the late-October rate, once the pesos are already sitting in your Wise balance. We have left that route out of our table rather than price it, because we could not find a Wise public page that shows a price for it, and the only quotes we could get come from Wise's pricing system, which does not say which ways of paying in can reach a peso payout."
+          "text": "In two ways, and only one of them is a single step. Wise carries dollars to an Argentine bank account by SWIFT for a published Swift payout fee of $13.47, with the intermediary bank deductions predicted and pre-funded so you get the full amount. That is the figure in our table, with nothing added for the way your client pays in, because Wise does not charge to receive an ACH payment into your dollar details. It may not be the whole cost: Wise's own worked example for a Swift send paid from a Wise balance adds a separate Wise fee, 1.13 USD in that example, on top of the Swift payout fee, so check the total on your own screen. Combined with the ban on your bank charging you to receive, that is the cheapest clean route here at a thousand dollars, though below roughly 450 dollars Payoneer's roughly 3% dollar withdrawal comes out cheaper on our figures. Pesos are different. Your client cannot send pesos: Wise's US send page says it is not there yet and offers a waiting list. Wise does pay pesos out to any Argentine bank account, and you can reach that by converting dollars you already hold in your Wise account and sending them to your own CBU. You will need the full name, address, CBU and CUIT or CUIL, the pesos can only come from a conversion inside Wise rather than from an outside deposit, and Wise caps it at the equivalent of USD 18,000 per transfer, per calendar month, with a much lower limit of 600,000 pesos per transfer, roughly 370 dollars at Banco Nacion's transfer selling rate of 1,624 on 18 December 2026, once the pesos are already sitting in your Wise balance. We have left that route out of our table rather than price it, because we could not find a Wise public page that shows a price for it, and the only quotes we could get come from Wise's pricing system, which does not say which ways of paying in can reach a peso payout."
          }
         },
         {
@@ -8110,7 +8110,7 @@
          "name": "How much can I invoice as a monotributista exporting services?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The category ceilings run from about 12 million pesos at the bottom to roughly 126.6 million at the top, on the scale effective from August 2026, and export income counts toward them like any other income. At the late-October rate that top ceiling is around 83,000 dollars a year, which is the number a growing freelancer plans against. Those figures index periodically, so check the current table rather than our conversion. Above the ceiling you move to the general regime. One piece of good news: the tax authority says monotributistas do not have to register in the exporters' registry."
+          "text": "The category ceilings run from about 12 million pesos at the bottom to roughly 126.6 million at the top, on the scale effective from August 2026, and export income counts toward them like any other income. At Banco Nacion's transfer selling rate of 1,624 pesos on 18 December 2026, that top ceiling is around 78,000 dollars a year, which is the number a growing freelancer plans against. Those figures index periodically, and ARCA had not published a newer table when we checked on 21 December 2026, so check the current table rather than our conversion. Above the ceiling you move to the general regime. One piece of good news: the tax authority says monotributistas do not have to register in the exporters' registry."
          }
         },
         {
@@ -8421,8 +8421,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 4468,
-   "mainTextHash": "d6cea0f41b3c"
+   "wordCount": 4624,
+   "mainTextHash": "df5271dd4d37"
   },
   "/receive/usd-to-pln": {
    "title": "Receive USD in Poland: real costs (2026) | Paid Across",
@@ -8872,7 +8872,7 @@
    ],
    "status": 200,
    "wordCount": 4415,
-   "mainTextHash": "c90a7f9c4e4d"
+   "mainTextHash": "6720a24a5081"
   },
   "/receive/usd-to-uah": {
    "title": "Receive USD in Ukraine: real costs (2026) | Paid Across",
@@ -8919,7 +8919,7 @@
        "@id": "https://paidacross.com/receive/usd-to-uah#article",
        "headline": "How to receive USD in Ukraine: nobody makes you convert, and Wise will not take you",
        "datePublished": "2026-10-26T00:00:00+00:00",
-       "dateModified": "2026-11-25T00:00:00+00:00",
+       "dateModified": "2026-12-16T00:00:00+00:00",
        "url": "https://paidacross.com/receive/usd-to-uah",
        "image": "https://paidacross.com/opengraph-image",
        "author": {
@@ -8981,7 +8981,7 @@
          "name": "Is there a deadline for bringing the money into Ukraine?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "There is a 180 day settlement deadline in the resolution, and as written it covers goods rather than services. The point says the limit applies to operations involving the export and import of goods, and the word it uses is goods. Services are not named in it. We are not going to tell you that settles it, for two reasons we could not check. The currency law that sits above the resolution may define goods broadly enough to pull services in, which is how the older currency control regime worked, and we could not open that law's article text despite several attempts. And a separate 2019 resolution sets exceptions to those deadlines, which Ukrainian accounting press says removes service exports from bank supervision entirely, and that document refused us too. So the honest answer is that the deadline as written is about goods, and that you should not assume you are outside it. The Law on Foreign Economic Activity defines a good as any product, services, works, intellectual property rights and other non-property rights intended for sale, which is wide enough to reach a service export, and Ukrainian professional sources disagree among themselves about whether the settlement deadlines bite on services at all. The person to confirm it with is your own bank, because your bank is the one applying currency supervision to your account, and it is the one that will tell you whether your contract is in its file."
+          "text": "There is a 180 day settlement deadline in the resolution, and as written it covers goods rather than services. The point says the limit applies to operations involving the export and import of goods, and the word it uses is goods. Services are not named in it. We are not going to tell you that settles it, for two reasons we could not check. The currency law that sits above the resolution may define goods broadly enough to pull services in, which is how the older currency control regime worked, and we could not open that law's article text despite several attempts. And a separate 2019 resolution sets exceptions to those deadlines, which Ukrainian accounting press says removes service exports from bank supervision entirely, and that document refused us too. So the honest answer is that the deadline as written is about goods, and that you should not assume you are outside it. The Law on Foreign Economic Activity defines a good as any product, services, works, intellectual property rights and other non-property rights intended for sale, which is wide enough to reach a service export, and Ukrainian professional sources have disagreed about whether the settlement deadlines bite on services at all. More recent reporting leans one way: Ukrainian accounting press reported in October 2026 that the tax service lists exports of services and works, other than transport, and of intellectual property rights as outside the settlement deadlines. The tax service page and the exceptions resolution both refused us, so treat that as reported rather than read. The person to confirm it with is your own bank, because your bank is the one applying currency supervision to your account, and it is the one that will tell you whether your contract is in its file."
          }
         },
         {
@@ -9045,7 +9045,7 @@
          "name": "Does my bank charge me to receive the transfer?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "On the two banks whose tariffs we could open, usually not. monobank states that receiving an incoming transfer is free. PrivatBank charges nothing on a personal current account, its Universal card or a premium card, and 1% on its payout and internet cards, while noting that correspondent banks in the chain may take their own cut depending on whether your client chose to pay those charges. PrivatBank's package for IT sole traders prices opening and monthly servicing at nothing, and its IT business page credits Payoneer payouts to a sole trader account from 08:00 to 20:00 on working days rather than at any hour. What you cannot avoid is your client's own bank charging them to send, which is the figure in our table. One gap worth naming: neither bank publishes an inbound commission for a sole trader foreign currency account specifically, so the free figure is read off personal account and package schedules rather than a sole trader tariff."
+          "text": "On the two banks whose tariffs we could open, usually not. monobank states that receiving an incoming transfer is free. PrivatBank charges nothing on a personal current account, its Universal card or a premium card, and 1% on its payout and internet cards, while noting that correspondent banks in the chain may take their own cut depending on whether your client chose to pay those charges. PrivatBank's package for IT sole traders prices opening and monthly servicing at nothing, and its IT business page says the package switches on automatically for an IT activity code, though a separate PrivatBank page adds a condition about receiving salary or payments from a Diia.City resident company, so check with the bank that you qualify. Its IT business page also credits Payoneer payouts to a sole trader account from 08:00 to 20:00 on working days rather than at any hour. What you cannot avoid is your client's own bank charging them to send, which is the figure in our table. One gap worth naming: neither bank publishes an inbound commission for a sole trader foreign currency account specifically, so the free figure is read off personal account and package schedules rather than a sole trader tariff."
          }
         },
         {
@@ -9053,7 +9053,7 @@
          "name": "What paperwork proves the money came from abroad?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "There is no certificate here, and readers arriving from other corridors are often surprised by that. Ukraine issues no equivalent of the inward remittance certificates India or Bangladesh provide, and there is nothing to chase from your bank afterwards. What you keep instead is the statement on your sole trader foreign currency account showing the credit and its date, the contract or the invoice where the invoice works as a public offer, an act of services where your client signs one, and whatever your bank put in its own currency supervision file. Foreign language documents generally need a Ukrainian translation. The closest thing to a form we found is a bank's own process rather than a regulator's: PrivatBank runs a simplified currency control process for IT sole traders, says payments up to the equivalent of 400,000 hryvnia are credited automatically, and gives freelancers paid under platform offers from Upwork, Google and Payoneer an automated way to send foreign trade documents to the bank. Above that amount, PrivatBank's Payoneer page says you add a letter about the offer agreement to Privat24 once, and it links the bank's own template for that letter, while its IT business page says the first credit comes with that letter. Ask the bank which applies to you before your first credit."
+          "text": "There is no certificate here, and readers arriving from other corridors are often surprised by that. Ukraine issues no equivalent of the inward remittance certificates India or Bangladesh provide, and there is nothing to chase from your bank afterwards. What you keep instead is the statement on your sole trader foreign currency account showing the credit and its date, the contract or the invoice where the invoice works as a public offer, an act of services where your client signs one, and whatever your bank put in its own currency supervision file. Foreign language documents generally need a Ukrainian translation. The closest thing to a form we found is a bank's own process rather than a regulator's: PrivatBank runs a simplified currency control process for IT sole traders, says payments up to the equivalent of 400,000 hryvnia are credited automatically as long as the bank sees no signs of risk in them, and gives freelancers paid under platform offers from Upwork, Google and Payoneer an automated way to send foreign trade documents to the bank. Above that amount, PrivatBank's Payoneer page says you add a letter about the offer agreement to Privat24 once, and it links the bank's own template for that letter, while its IT business page says the first credit comes with that letter. Ask the bank which applies to you before your first credit."
          }
         },
         {
@@ -9369,12 +9369,12 @@
     }
    ],
    "status": 200,
-   "wordCount": 5488,
-   "mainTextHash": "09355b5dd7b1"
+   "wordCount": 5714,
+   "mainTextHash": "bf2135b03e8d"
   },
   "/rates/payoneer-usd-to-pkr": {
    "title": "Payoneer USD to PKR rate today: est. 267 rupees net",
-   "description": "Our estimate: about 267.11 PKR per dollar through Payoneer on a 1,000 USD client payment, at the middle of its withdrawal fee range. Mid-market rate: 277.01.",
+   "description": "Our estimate: about 266.81 PKR per dollar through Payoneer on a 1,000 USD client payment, at the middle of its withdrawal fee range. Mid-market rate: 276.70.",
    "canonical": "https://paidacross.com/rates/payoneer-usd-to-pkr",
    "robots": null,
    "og": {
@@ -9645,11 +9645,11 @@
    ],
    "status": 200,
    "wordCount": 2416,
-   "mainTextHash": "983fe4911308"
+   "mainTextHash": "1689035ae9d9"
   },
   "/rates/payoneer-usd-to-bdt": {
-   "title": "Payoneer dollar rate in Bangladesh today: est. 120 taka net",
-   "description": "Our estimate: about 120.41 BDT per dollar through Payoneer on a 1,000 USD client payment, at the middle of its withdrawal fee range. Mid-market rate: 124.87.",
+   "title": "Payoneer dollar rate in Bangladesh today: est. 121 taka net",
+   "description": "Our estimate: about 120.54 BDT per dollar through Payoneer on a 1,000 USD client payment, at the middle of its withdrawal fee range. Mid-market rate: 125.01.",
    "canonical": "https://paidacross.com/rates/payoneer-usd-to-bdt",
    "robots": null,
    "og": {
@@ -9701,7 +9701,7 @@
        "headline": "Payoneer USD to BDT rate today, and what you can expect to receive",
        "description": "Today's mid-market USD to BDT rate, what Payoneer's fees take out, and roughly what reaches your Bangladeshi bank or bKash. Payoneer publishes no rate.",
        "datePublished": "2026-10-26T00:00:00+00:00",
-       "dateModified": "2026-12-08T00:00:00+00:00",
+       "dateModified": "2026-12-15T00:00:00+00:00",
        "author": {
         "@type": "Person",
         "name": "George I.",
@@ -9780,7 +9780,7 @@
          "name": "Does a Payoneer withdrawal count for the 2.5% freelancer incentive?",
          "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Only a withdrawal to a bank account can, because the incentive needs a Foreign Inward Remittance Certificate and only a bank issues one, so ask yours whether it will do so for a Payoneer withdrawal. Payoneer to bKash produces no certificate, and bKash's own Payoneer page says the government incentive does not apply to that service. Bangladesh Bank confirmed the 2.5% rate for individual freelancers for the year from 1 July 2026. These incentives are expected to be phased out around the country's graduation from least developed country status. That graduation had been due on 24 November 2026, but on 29 October 2026 the UN General Assembly extended Bangladesh's preparatory period, and press reports of the decision put the new date at 24 November 2029. Check the current position with your bank before counting on it."
+          "text": "Only a withdrawal to a bank account can, because the incentive needs a Foreign Inward Remittance Certificate and only a bank issues one, so ask yours whether it will do so for a Payoneer withdrawal. Payoneer to bKash produces no certificate, and bKash's own Payoneer page says the government incentive does not apply to that service. Press reports of Bangladesh Bank's circular of 5 July 2026 put the rate at 2.5% for individual freelancers exporting software and IT-enabled services, for the year from 1 July 2026. These incentives are expected to be phased out around the country's graduation from least developed country status. That graduation had been due on 24 November 2026, but on 29 October 2026 the UN General Assembly extended Bangladesh's preparatory period, and press reports of the decision put the new date at 24 November 2029. Check the current position with your bank before counting on it."
          }
         },
         {
@@ -9895,8 +9895,8 @@
     }
    ],
    "status": 200,
-   "wordCount": 1626,
-   "mainTextHash": "bd0e18a4a387"
+   "wordCount": 1640,
+   "mainTextHash": "5da2450cb25e"
   }
  }
 }
