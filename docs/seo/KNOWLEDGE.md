@@ -15,7 +15,7 @@ wins until someone updates both.
 |---|---|---|
 | Auto-merge reports | no | Owner only. When `yes`, the weekly audit may merge its own PR if it touches nothing outside `docs/seo/` and `SEO_PLAN.md`. |
 | Audit cadence | weekly | Owner |
-| Last checked (WATCH) | 2026-12-14 | The agent, every run, to the run date |
+| Last checked (WATCH) | 2026-12-21 | The agent, every run, to the run date |
 | Search Console property | paidacross.com (domain), OpenRush website_id `aab70b77-7a4d-4d6e-9f13-85584c82a534` | |
 | Bing property | `https://paidacross.com/`, read through the Hermoso MCP `call_tool` (read tools only) | |
 | Scheduled host session | `session_01VKcrwYQyMXZjGMh7HhZDFH` ("SEO audit host (repo at start)"), created 2026-10-30 with `source_url`, Sonnet, pushes to `claude/seo-audit`. Recorded at creation as having no MCP connectors, but its 2026-11-04 run read Search Console through OpenRush and Bing through Hermoso, and listed a PostHog MCP. Check the tool list at the start of each run instead of assuming either way; when the tools are present, SKILL.md steps 7a and 7b are due in the first audit of the month. On 2026-11-09 its PostHog MCP was connected to a project with no paidacross.com events at all (the 2026-11-01 read had found them in the same window): select the paidacross.com project before step 7b, and treat a zero with a zero denominator as unmeasured, never as zero. | Owner or an interactive session |
@@ -27,12 +27,13 @@ Only primary sources can change a verdict. Industry coverage may raise a questio
 
 | Source | How to read it | What to look for |
 |---|---|---|
-| Google Search Status Dashboard | `https://status.search.google.com/incidents.json` (JSON, machine readable) | Core, spam, helpful-content and ranking updates: begin and end dates. A ranking read taken during a rollout is noise. Google now preannounces some updates here (first seen 2026-11-24, the December 2026 core update): such an incident's `begin` is the announcement time and it has no "Released" update, so `begin` is not the rollout start; the rollout starts at the first update whose text says "Released". |
+| Google Search Status Dashboard | `https://status.search.google.com/incidents.json` (JSON, machine readable) | Core, spam, helpful-content and ranking updates: begin and end dates. A ranking read taken during a rollout is noise. Google now preannounces some updates here (first seen 2026-11-24, the December 2026 core update): such an incident's `begin` is the announcement time, so `begin` is not the rollout start. The rollout starts on the date the "Released" update's text gives, which can be earlier than that update's own timestamp: the December 2026 core update's "Released" update was posted 2026-12-16 and says "Released the December 2026 core update on December 2, 2026". Re-read every window that overlaps a preannounced update once it is released. |
 | Google Search Central ranking updates | `https://developers.google.com/search/updates/ranking`, which on 2026-10-29 returned a 301 to `https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history` (the same data as `incidents.json`); read the announcement each incident links to for what the update targets | Named updates and what they target |
 | Google Search Central blog | `https://developers.google.com/search/blog` | Policy changes (spam policies, structured data support, AI features guidance) |
 | Google Search Central documentation updates | `https://developers.google.com/search/updates` ("Latest documentation updates", also offered as RSS) | Feature deprecations and documentation removals that get no blog post. The FAQ rich result was deprecated here (entry of 2026-05-08: not shown from 2026-05-07) and its documentation removed on 2026-06-15, with no blog post, so a blog-only read missed it until 2026-10-30 |
 | Bing Webmaster blog | `https://blogs.bing.com/webmaster/feed/` (RSS; fetch with redirects and a browser user agent) | Bing and Copilot changes, AI Performance reporting, IndexNow, sitemap guidance |
 | Bing Webmaster Tools for the site | Hermoso `bing_webmaster_crawl`, `bing_webmaster_query_stats`; AI Performance and its Topics Portfolio tab in the BWT UI (owner) | Crawl issues, the long chatbot-style queries, grounding queries and Opportunity Queries once the site has enough AI Search data for Bing to show them |
+| Search Console data anomalies | `https://support.google.com/webmasters/answer/6211453` | Logging errors and reporting changes that move Search Console numbers with no change in Search. Read it before explaining any dip or spike. On 2026-12-21: generative AI report impressions under-logged 2026-11-09 to 11-11; nothing listed for December 2026 |
 
 ### Site-specific thresholds (used by `scripts/seo/checks.mjs`)
 
@@ -409,14 +410,20 @@ Reconciled rules for a site with about 355 impressions and 2 clicks a month:
    The November 2026 core update began 2026-11-10 (incident WLxcJyC6jMWMfryxsKMc, "may take up to 2 weeks"); on
    2026-11-16 both 28-day windows were contaminated, the earlier one by the September 2026 spam update. It completed
    2026-11-24 ("The rollout was complete as of November 24, 2026"), so ranking reads were allowed from 2026-12-01, but
-   every 28-day window ending on or before 2026-12-21 still holds part of it. The December 2026 core update was
-   preannounced on 2026-11-24 (incident AXrqxXXdtSjj3672ux7X, "scheduled to be released in December 2026", focused on
-   ranking "including for longer and more complex questions" and on personalized results); still not released on
-   2026-12-14 (no "Released" update). The December 2026 spam update (incident heo3hA3QQ3rnMjqxFW5z) was released
-   2026-12-08 and complete 2026-12-09; Google's spam updates page gives no post-rollout wait
-   (https://developers.google.com/search/docs/appearance/spam-updates), so a window holding those two days says so. That
-   leaves 2026-12-01 to 2026-12-07 against 2026-11-03 to 2026-11-09 as the one pair of clean weeks around the November
-   update. Reads due in December and January state whether their window overlaps either. Google's ranking docs ask for "at least a
+   every 28-day window ending on or before 2026-12-21 still holds part of it. The December 2026 core update (incident
+   AXrqxXXdtSjj3672ux7X) was preannounced on 2026-11-24 ("scheduled to be released in December 2026", focused on ranking
+   "including for longer and more complex questions" and on personalized results). Its "Released" update was posted only on
+   2026-12-16 and dates the release back: "Released the December 2026 core update on December 2, 2026"; then "The rollout
+   was complete as of December 18, 2026". Ranking reads are therefore allowed from 2026-12-25, and the 2026-12-01 to
+   2026-12-07 week earlier runs called clean holds six days of this rollout. No week after the November update is clean:
+   2026-11-25 to 2026-12-01 is its settling week and the December rollout began 2026-12-02. The December 2026 spam update
+   (incident heo3hA3QQ3rnMjqxFW5z) was released 2026-12-08 and complete 2026-12-09; Google's spam updates page gives no
+   post-rollout wait (https://developers.google.com/search/docs/appearance/spam-updates), so a window holding those two days
+   says so. The January 2027 core update was preannounced on 2026-12-16 (incident fU879N8NogSGvAqh2dqp, "focuses on improving
+   how our systems evaluate content, including freshness, especially when people ask longer, more complex questions",
+   "scheduled to be released in January 2027"). The next clean window runs from 2026-12-25 to the day before that release and
+   falls over the year-end holidays, so a read from it is direction only. Reads due in December and January state whether their
+   window overlaps any of these. Google's ranking docs ask for "at least a
    week of post-rollout data" (https://developers.google.com/search/docs/ranking/stay-informed).
 10. **Engagement.** Ranking claims about user signals are unproven (row 18), but whether people use the
     calculator is the product question. Add the PostHog `calc_run` event (SEO_PLAN item 5, needs owner go-ahead)
@@ -799,3 +806,14 @@ Every edit the agent proposes to this file and the orchestrator applies gets one
   wait stays specific to core updates. Documentation updates: explicit video files (2026-12-09) and UGC Fresh Data Program
   eligibility for forum and Q&A platforms (2026-12-11), not relevant. Search Central blog: no dated post list could be read
   this run (not assessed). Bing feed: newest item still 2026-10-13. No verdict change. Last checked set to 2026-12-14.
+- 2026-12-21: Weekly WATCH, window 2026-12-15 to 2026-12-21. Status Dashboard (`incidents.json`, fetched 2026-12-21): the
+  December 2026 core update (AXrqxXXdtSjj3672ux7X) got its "Released" update on 2026-12-16, backdated to a 2026-12-02
+  release, and completed 2026-12-18; rule 9 corrected (the 2026-12-01 to 12-07 week is not clean) and the watchlist row now
+  says a "Released" update can be backdated. New incident fU879N8NogSGvAqh2dqp: January 2027 core update preannounced
+  2026-12-16, focused on how content is evaluated "including freshness", scheduled for January 2027; recorded in rule 9.
+  Documentation updates: newest entry still 2026-12-11. Search Central blog: no dated post list could be read (not assessed).
+  Bing feed: newest item still 2026-10-13. Search Console data anomalies page
+  (https://support.google.com/webmasters/answer/6211453) added to the watchlist: generative AI impressions under-logged
+  2026-11-09 to 11-11, nothing for December. Also read for the site's Vercel 403s: Google's robots.txt specification (4xx
+  other than 429 is treated as no robots.txt) and the 2026-11-11 CDN post (recorded 2026-11-16); no verdict change. Last
+  checked set to 2026-12-21.
