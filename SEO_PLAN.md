@@ -844,6 +844,18 @@ read for those pages is a bundle. **Decided 2026-10-30 (item 14): ship; those pa
   money on your wise account and you are located in the philippines" and "if the client sends me thru my dollar account wise
   will i pay for the conversion fee in peso"; first check whether "Is Wise available in the Philippines, and can I get USD
   account details?" already answers the receiving fee. "payoneer currency conversion fee" on `/` 401 at 42.9 (90 days).
+  **2026-12-22: #7 shipped (interactive session).** "What rate does Payoneer give for USD to PHP?" on `/receive/usd-to-php`
+  (`updatedDate` 2026-12-22). Pipeline: researcher, humanizer, verifier (6 items), reviewer (2 approve, 4 amend, 0 reject,
+  `safe_to_apply: true`), humanizer again, REVIEW: SHIP. Every payoneer.com page returned 403, so the answer rests on Payoneer
+  help centre a_id 18605 ("the fee is included in the conversion rate"), the converter disclaimer already live on the PKR rate
+  page, and our own 2.6% estimate; it does not restate the 1.2% to 4% or "up to 2%" figures, which could not be re-opened.
+  The reviewer rejected the verifier's a_id 45614 source as the Bridge stablecoin wallet article. The quote snapshot is
+  byte-identical, so no ranking moved. Baseline "payoneer usd to php" 4 impressions at 53.3. After merge: request indexing for
+  `/receive/usd-to-php` and log the date; read page plus query from 4 weeks after the recrawl (about 2027-01-19 at the earliest),
+  direction only, and say that the January 2027 core update probably overlaps. Next FAQ no earlier than 2026-12-29; candidate:
+  the Wise receiving-fee question above. Also for the next Philippines rotation day: whether the 1.2% to 4% range applies to
+  USD to PHP is unconfirmed (other Payoneer pages give 2.5%, 3% and 4% for different-currency withdrawals) and needs an opened
+  fee schedule.
 - [ ] **You:** one pitch or correction email a day (newsletters, PK and BD tech press, authors still
   quoting Payoneer "up to 2%"), plus two helpful Reddit or Quora answers a week from a branded account
   that says who you are. Never astroturf.

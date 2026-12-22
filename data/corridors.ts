@@ -403,7 +403,7 @@ export const CORRIDORS: Corridor[] = [
     intro:
       'If you receive USD in the Philippines, you are in better shape than freelancers in most of the countries we cover. Wise is fully available in the Philippines, so you can hold a real USD balance with US ACH receiving details and convert to pesos at the mid-market rate for a conversion fee Wise shows before you confirm (we model about 0.65%, an estimate). GCash launched its own Virtual US Account in November 2025, putting USD receiving inside a wallet most Filipinos already carry. Payoneer remains the default for Upwork and Fiverr at roughly 3.6% all-in on our model, and PayPal, while everywhere, stacks a 4.4% receiving fee on top of a 3% currency conversion fee. One more thing worth knowing up front: there is no forced conversion rule. You can keep your dollars in a bank FCDU account or a multi-currency wallet and convert only when the rate suits you. One thing to read the comparison with: six providers are covered on this page, but only Wise, Payoneer, PayPal and a bank wire have enough fee data for us to price them, and several of those prices are estimates, marked as such in the table. GCash and Western Union are real receiving options here and are described below, but neither appears in the ranked table.',
     publishedDate: '2026-07-05',
-    updatedDate: '2026-12-17',
+    updatedDate: '2026-12-22',
     providers: [
       {
         slug: 'wise',
@@ -515,6 +515,10 @@ export const CORRIDORS: Corridor[] = [
       {
         q: 'How much can I send from Wise to GCash, and why can a transfer take days?',
         a: 'Wise caps each transfer to a mobile wallet such as GCash or Maya at 50,000 PHP, and warns that wallet providers can have their own receiving or account limits, which can get a payment rejected, so check your GCash limit in the app too. Wise says transfers to PHP are instant up to 50,000 PHP, that larger amounts usually take 1 to 2 working days to reach a bank account, and that converting your money can itself take up to 2 working days, so a transfer that includes a conversion can take days even when it goes to a wallet. For a large invoice, sending it to your own bank account avoids splitting it into 50,000 PHP wallet transfers, though the Wise limit of 10,000 USD or equivalent per conversion or transfer for Philippine accounts still applies.',
+      },
+      {
+        q: 'What rate does Payoneer give for USD to PHP?',
+        a: 'Payoneer shows the rate it applies to a USD to PHP withdrawal inside your own account, when you start the withdrawal. The currency converter on its website says its rates do not represent Payoneer\'s exchange rates. Payoneer\'s help centre says that when a withdrawal involves a currency conversion, the fee is included in the conversion rate. So you pay for the conversion through the rate you get, not as a separate charge. The withdrawal summary shows the fees and amounts before you submit, and if the exchange rate has changed by the time you click Withdraw, Payoneer may ask you to review the updated amounts and submit again. Payoneer\'s fee schedule gives that cost as a percentage range rather than as a rate, and its guide for Filipinos gives a different figure, so our table models 2.6%, the midpoint of the fee schedule range, and marks it as an estimate. For a close reading of the real figure, compare the rate on your withdrawal screen with the mid-market rate at the same moment. The difference is roughly what the conversion costs you.',
       },
     ],
     altReceivingNote:
