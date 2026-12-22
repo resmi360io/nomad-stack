@@ -76,7 +76,9 @@ export PW_CHROMIUM=/opt/pw-browsers/chromium   # cloud sessions only; omit local
     - the report to `docs/seo/reports/YYYY-MM-DD.md`, verbatim except for removing any em or en dashes;
     - `cp $RUN/seo.slim.json docs/seo/snapshots/latest.json` (next week's baseline) and
       `cp $RUN/sitemap.xml docs/seo/snapshots/sitemap.xml` (`diff.mjs` reads the sitemap next to each
-      snapshot, so without this step 4 prints "sitemap URLs identical: null");
+      snapshot, so without this step 4 prints "sitemap URLs identical: null") and
+      `cp $RUN/robots.txt docs/seo/snapshots/robots.txt` (same reason: without a saved baseline the diff
+      prints "robots.txt identical: false" for an unchanged file);
     - the analyst's proposed edits to `SEO_PLAN.md` and `docs/seo/KNOWLEDGE.md`, applied exactly, but
       ONLY edits to those two files. Anything that changes page copy, data, fees or code becomes an
       action item, never an edit here.

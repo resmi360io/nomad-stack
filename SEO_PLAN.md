@@ -449,6 +449,15 @@ watermark remover", and are ignored. What survives a sceptical read:
     saw nothing because the scheduled host has no PostHog connector. Baseline excluding the owner's country (GE): 70
     people and 109 pageviews; Google 27 people, Bing 3; `calc_run` 2 (2 people, last 2026-11-11); `affiliate_click` 0
     (the 3 recorded are the owner's, 2026-10-29, so the first production click with `placement` is still to come).
+    **Read 2026-12-22 (interactive, PostHog project 430719), 28 days to 2026-12-22:** `$pageview` 193 from 165 people;
+    `calc_run` 12 runs from 7 people (28 since 2026-10-30, last 2026-12-19); `affiliate_click` 0 (44 all time, last 2026-10-29,
+    so no click with `placement` has arrived since PR #93 shipped on 2026-11-12; at this traffic that is not proof the tracking
+    is broken, but it is unproven). Referrers excluding the owner's country (GE, 2 pageviews): direct 120, www.google.com 59
+    pageviews from 56 people, www.youtube.com 4, chatgpt.com 1 (the only AI referral; none from perplexity, copilot, gemini or
+    claude). By country the US shows 83 pageviews from 82 people, mostly one page each, and CN 22: both look like bots rather
+    than readers, so treat the people count as an upper bound. Top pages: `/` 32, `/receive/usd-to-bdt` 24, `-brl` 15,
+    `-thb` 12, the BDT rate page 11, `-ngn` 11, the pillar 10. Against the quarter targets: calculator runs 12 of 40, AI
+    referrals 1 of 5. To close the click question, click one provider button on a rate page yourself and re-run the query.
 32. [ ] **You decide, Claude proposes:** both rate pages print "Fee figures last checked 2026-06-02" (Payoneer
     `lastVerified`) on pages answering "rate today", which held 280 of 848 impressions in the 28 days to 2026-11-09.
     AGENTS.md allows the bump only when every Payoneer row has been re-read. Options: (a) after one full rotation week
@@ -482,6 +491,12 @@ watermark remover", and are ignored. What survives a sceptical read:
     `#provider-wise` anchor counted as a protected removal. (c) recurred.
     **2026-12-21 audit: still overdue.** (a) "Current production" still names `02d79ad` (PR #93) while `main` is `e6d6efc`
     after rotation PRs #126 to #130. (c) recurred.
+    **Done 2026-12-22, pending merge:** (a) RELEASES.md now has a row for every merge from #94 to #131 and "Current production" is
+    `36e3b3f` with rollback point `e6d6efc` (PR #130, the last release that changed what readers see). (b) `diff.mjs` reports
+    "headingTextChanged" when the page lost no anchor id and a same-level heading was added; tested on a synthetic rewrite
+    (0 protected regressions) and a synthetic deletion (still protected). Snapshots do not tie a heading to its id, so the
+    pairing is by level, not by identity: a reader should still skim the list. (c) SKILL.md step 10 saves `robots.txt` and
+    `docs/seo/snapshots/robots.txt` is seeded from production; the review diff then printed "robots.txt identical: true".
 36. [ ] **You decide (raised 2026-11-20 by the rate-page reviewer):** ExchangeRate-API's free-tier terms. When the site
     falls back to open.er-api.com (only when FastForex fails), its pages print "from open.er-api.com" without the required
     link text "Rates By Exchange Rate API" (https://www.exchangerate-api.com/docs/free), and `/api/rates` re-serves that
@@ -500,6 +515,15 @@ watermark remover", and are ignored. What survives a sceptical read:
     **2026-12-21 audit: third consecutive week.** All four re-dated to 2026-12-21T09:30:42.242Z while the diff reports all four
     unchanged. The January 2027 core update (preannounced 2026-12-16) "focuses on improving how our systems evaluate content,
     including freshness", which raises the value of accurate dates. Not started.
+    **Done 2026-12-22 (REVIEW: SHIP WITH CHANGES, applied), pending merge.** `/` and the pillar now take the newest corridor
+    `updatedDate` (2026-12-21), `/how-we-make-money` the newer of its printed "Last updated" and the affiliate table's date
+    (2026-10-30, from the new `HOW_WE_MAKE_MONEY_UPDATED` constant the page now reads too), `/about/author` a fixed 2026-11-18.
+    The analyst caught that my first version used the affiliate table's 2026-06-17, which the page does not print as its own
+    date. Build and 60 tests pass; the local sitemap carries those dates; the SEO diff against the 2026-12-21 production
+    snapshot shows 0 protected regressions and robots.txt identical. Know it worked when the 2026-12-28 and 2027-01-04
+    sitemaps keep the lastmod of every page that did not change. Two caveats from the verdict: the corridor-date proxy
+    re-dates `/` and the pillar on a prose-only corridor bump even though their tables did not change, and `/about/author`
+    depends on someone editing its date by hand. Follow-up filed as item 40.
 35. [ ] **You decide, Claude proposes:** the rotation's metadata and heading changes through the SEO diff. In the week to
     2026-11-16 it changed 7 meta descriptions and 2 H2s with no REVIEW verdict recorded, which AGENTS.md requires for
     "metadata, titles, descriptions, headings". Proposal: the rotation's stage 3 snapshots its local build, runs
@@ -523,6 +547,47 @@ watermark remover", and are ignored. What survives a sceptical read:
     and they are reported unresolved. `/receive/usd-to-brl` has had no copy change since 2026-11-25 (26 days). Brazil's
     year-in-title change waits for this item. Also check whether `/rates/payoneer-usd-to-pkr` restates the Payoneer to PKR bank
     timing answer the PKR corridor changed on 2026-12-21 (rate page `lastmod` still 2026-11-23).
+    **Brief 2026-12-22 (Claude prepared; the decisions are yours).**
+    - **PKR rate page: no carry-over needed.** The 2026-12-21 PKR change replaced the unsourced "SWIFT wire 3 to 7 business days"
+      with Chase's 1 to 5 business days (a general figure). `/rates/payoneer-usd-to-pkr` does not state wire timing, so nothing
+      restates it, and its `updatedDate` correctly stays 2026-11-23.
+    - **`-ngn` and `-uah` passed clean.** Nigeria (PR #125, 2026-12-16): 0 items across 64 claims. Ukraine: corrected and
+      shipped the same day (`updatedDate` 2026-12-16). Neither is held.
+    - **Brazil is held and nothing has shipped since 2026-11-25** (held 12-09 in #118 and again 12-16 in #125). The reviewer's
+      three owner items: (1) Higlobe's pricing page now says 30 bps for Brazil where the row models 20 (copy and `fxMarkupBps`
+      must move in one commit). The reviewer computed the ranked order at $200, $500, $1,000, $2,000 and $5,000 before and after:
+      order and badge do not change, Higlobe lands about 0.1% of the amount lower (about $1 per $1,000) and its lead over Wise
+      shrinks from 0.3 to 0.2 points. It is still ranking-moving by this file's definition because it edits the badge row.
+      (2) Payoneer's pricing pages block us, so its Brazil rows stay unconfirmed. (3) Wise Brazil's 0.5% cannot be confirmed
+      above $200 on the public send page. The reviewer says seven copy-only fixes could ship alone once released: Wise ACH
+      timing, Pix (now sourced to Resolution BCB 1), the Wise 250 BRL fee, Remessa Online's 0.60%, the intro IOF clause, Husky
+      timing and the Payoneer annual-fee first-year grace. **Recommendation: approve the 30 bps row and the seven fixes
+      together.** The cost is the freeze: 27 days without a Brazil correction and "2027" in its title waiting on it.
+    - **Uzbekistan** (held 12-10, corridor later took copy on 12-17, `updatedDate` 2026-12-17). Still not live, checked by search:
+      the reviewed meta description ("Residents cannot hold a Wise balance and the transfer apps bar business use", 160
+      characters, needs REVIEW). Open owner item: marking Payoneer UZ/UZS `availability: 'unverified'` leaves the bank wire the
+      only ranked row at every amount (Payoneer is first today at $200, $500 and $1,000, crossover about $1,108); no badge
+      either way because every row is an estimate. Recommendation: mark it unverified, since no Payoneer page names Uzbekistan
+      and our own copy already says eligibility is unconfirmed.
+    - **Portugal** (held 12-12 in #121, owner items again 12-19 in #128). The two reads disagree: on 12 December Wise's US page
+      priced 1,000, 2,000 and 5,000 (3.41, 6.30, 14.98 from a balance, a fit of 0.52 + 0.2892%), and on 19 December the page
+      showed only 3.40 at 1,000. The current row is a pure 0.342%, which overcharges 0.54 at 2,000 and 2.12 at 5,000 against the
+      12 December figures. Wise stays first with the badge at every amount under either model, so this changes the amounts, not
+      the order. Per this file's own rule a second public amount is needed before a fee split ships, so the rule says wait
+      for a re-read that shows the page pricing other amounts again. Recommendation: leave the row, and date the 3.42 reading.
+    - **Not resolved by any later pass, owner items for the rest of the week's corridors** (each is "no change made", with its
+      order consequence in the PR): India Wise INR row and Payoneer 1.00 USD minimum (#127); Thailand and South Africa bank
+      wire fixed fee and Wise ZAR row (#122, #129); Indonesia PayPal 350 vs 300 bps and Western Union `maxAmount` and
+      `personalRemittancePricing` (#123, #130); Argentina Higlobe 0 bps and Payoneer 2% rows (#123, #130); Payoneer's pricing
+      pages blocked on every corridor. Dated year-end items: Georgia deposit-insurance limit and Standard Bank's 2027 guide
+      (re-read after New Year), Colombia 2027 UVT, Ukraine PayPal schedule ending 2026-12-31.
+40. [ ] **Claude, through the pipeline:** `dateModified` in JSON-LD disagrees with the sitemap on two pages, found by the item 37
+    review. The pillar's schema says 2026-11-09 (`app/receive-international-payments/page.tsx` line 51) while its sitemap
+    date is now 2026-12-21, and `/pay-freelancers-internationally` has sitemap 2026-10-26 against schema 2026-10-29. Both are
+    claims to readers and engines, so they should match what changed. Decide a rule (the pillar's schema follows the newest
+    corridor `updatedDate`, as its sitemap now does), then ship it with a REVIEW verdict. Also from that review: if item 35
+    ships and the rotation calls REVIEW only when the diff exits 1 or a title changes, make `headingTextChanged` a trigger
+    too, because the diff no longer exits 1 for an in-place heading rewrite. Effort S.
 39. [ ] **You, S, in the item 21 sitting:** rule out a crawl block from the Vercel Firewall. Evidence: on 2026-12-16 curl got a
     Vercel Security Checkpoint (403) on pages and `/robots.txt`, and `/sitemap.xml` returned 403 once on 2026-12-21; the
     Firewall showed Bot Protection Inactive, Custom Rules 0, System Mitigations Active, DDoS Mitigation 1.8k and a challenged

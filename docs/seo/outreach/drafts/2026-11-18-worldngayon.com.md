@@ -10,6 +10,9 @@
 - Type: correction (Payoneer's US-only fixed-fee band, withdrawal range, missing annual fee rule)
 - Numbers: calculate() at the 29 October 2026 rate fixture, 1,000 USD from the US. Payoneer 3.57% all-in is
   partly estimated (midpoint of Payoneer's published 1.2% to 4% range).
+- Re-run 2026-12-22 with `calculate()` (rate fixture of 29 October 2026, the date the email states): Payoneer to the
+  Philippines 3.57% all-in on 1,000 USD, estimated, unchanged, so the email text is unchanged. The article was not
+  re-opened this run: do that before sending, as the checklist says.
 - Check before sending: (1) the article still has the "$50,000 monthly band" sentence and still leaves out the
   annual fee; (2) payoneer.com/pricing still ties the 1.50 USD / 50,000 USD band to "certain US customers" (read
   on 2026-11-18); (3) help article a_id 43738 still lists the Philippines at 6,000 USD.

@@ -5,6 +5,44 @@ is the release identifier. Record each release here when it ships, with how it w
 
 | Date (UTC) | Commit on `main` | PR | What | Verified |
 |---|---|---|---|---|
+| 2026-12-22 | `36e3b3f` | #131 | SEO audit 2026-12-21 | Docs and tooling only, no page change. |
+| 2026-12-21 | `e6d6efc` | #130 | Rotation 2026-12-21: Pakistan, Indonesia, Argentina | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-20 | `5bd1830` | #129 | Rotation 2026-12-20: Thailand, South Africa | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-19 | `2c9654b` | #128 | Rotation 2026-12-19: Portugal, Colombia | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-18 | `3178979` | #127 | Rotation 2026-12-18: Georgia, India | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-17 | `8607eb7` | #126 | Rotation 2026-12-17: Philippines, Uzbekistan | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-16 | `1217929` | #116 | SEO audits 2026-12-07 and 2026-12-14, owner exports of 2026-12-16 | Docs and tooling only, no page change. |
+| 2026-12-16 | `0fffc3a` | #125 | Rotation 2026-12-16: Ukraine | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-15 | `a408982` | #124 | Rotation 2026-12-15: Bangladesh, Mexico | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-14 | `019a672` | #123 | Rotation 2026-12-14: Pakistan, Indonesia, Argentina | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-13 | `4846f7e` | #122 | Rotation 2026-12-13: Thailand, South Africa | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-12 | `1781595` | #121 | Rotation 2026-12-12: Colombia copy corrections (Portugal held) | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-11 | `e96267c` | #120 | Rotation 2026-12-11: Georgia and India copy corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-10 | `d0a5b72` | #119 | Rotation 2026-12-10: Philippines copy corrections (Uzbekistan held) | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-09 | `0d73a96` | #118 | Rotation 2026-12-09: Nigeria copy corrections (Brazil held) | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-08 | `232bb6f` | #117 | Rotation 2026-12-08: Bangladesh, Mexico and Poland copy corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-11-30 | `ae1ce6d` | #115 | Rotation 2026-11-30: Pakistan, Indonesia and Argentina copy corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-11-29 | `408fdeb` | #114 | Rotation 2026-11-29: Thailand copy corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-11-28 | `9734549` | #113 | Rotation 2026-11-28: Portugal and Colombia copy corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-11-27 | `affc58c` | #112 | Rotation 2026-11-26 and 11-27: Philippines, Uzbekistan, Georgia and India copy corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-11-25 | `51ab579` | #111 | Rotation 2026-11-25: Nigeria, Brazil and Ukraine copy corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-11-24 | `096a778` | #110 | Rotation 2026-11-24: Bangladesh (and its Payoneer rate page), Mexico and Poland copy corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-11-23 | `288051c` | #109 | Rotation 2026-11-23: Pakistan (and its Payoneer rate page), Indonesia and Argentina copy corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-11-22 | `49b8393` | #108 | Rotation 2026-11-22: Thailand and South Africa copy corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-11-21 | `ea6cf76` | #107 | Rotation 2026-11-21: Portugal and Colombia copy corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-11-20 | `6e6b59a` | #106 | Rate pages: today's estimate in the search title and description; FastForex FAQ fix; daily plan and docs | See the pull request. |
+| 2026-11-20 | `2da470f` | #105 | Rotation 2026-11-20: Georgia and India copy corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-11-19 | `cd9ea16` | #104 | Rotation 2026-11-19: Philippines and Uzbekistan copy corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-11-18 | `1310e0b` | #103 | Colombia: Wise COP fee and 2,900 dollar cap; Mexico: Higlobe as an unranked priced row | See the pull request. |
+| 2026-11-18 | `1966da4` | #102 | Rotation 2026-11-18: usd-to-ngn, usd-to-brl, usd-to-uah | Verified by the rotation (merged by the scheduled job). |
+| 2026-11-18 | `ea4e2dc` | #101 | Rates: FastForex first when a key is set, open.er-api.com as the fallback | See the pull request. |
+| 2026-11-17 | `80425db` | #100 | Ship usd-to-pln and usd-to-mxn, add a per-transfer cap, state the daily rate source | See the pull request. |
+| 2026-11-17 | `b43fcd0` | #99 | Rotation 2026-11-17: usd-to-bdt (+rate page) | Verified by the rotation (merged by the scheduled job). |
+| 2026-11-17 | `edee7a3` | #98 | SEO audit 2026-11-16, records and audit tooling | Docs and tooling only, no page change. |
+| 2026-11-16 | `97212b9` | #97 | Rotation 2026-11-16: usd-to-pkr (+rate page), usd-to-idr, usd-to-ars | Verified by the rotation (merged by the scheduled job). |
+| 2026-11-15 | `65b2ef4` | #96 | Rotation 2026-11-15: usd-to-thb and usd-to-zar corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-11-14 | `5933a9a` | #95 | Rotation 2026-11-14: usd-to-eur-portugal, usd-to-cop held | Verified by the rotation (merged by the scheduled job). |
+| 2026-11-13 | `81603a5` | #94 | Rotation 2026-11-13: usd-to-gel, usd-to-inr held | Verified by the rotation (merged by the scheduled job). |
 | 2026-11-12 | `02d79ad` | #93 | Weekly FAQs #5 and #6 (owner exceptions to the cadence), Pakistan tax and Bangladesh ERQ answer corrections, Payoneer 3% Pakistan answer hedged, `affiliate_click` with `placement` on the rate-page, pillar and sender-page provider links | Reviewer-approved copy; `npm test` and `npm run build` pass; live check after deploy (owner and Claude). Production `affiliate_click` with `placement` still to confirm in PostHog. |
 | 2026-11-12 | `9d88798` | #84 | SEO audits 2026-11-04 and 2026-11-09, quarter targets in SEO_PLAN | Docs only, no page change. |
 | 2026-11-12 | `1fb967d` | #92 | Rotation: usd-to-php and usd-to-uzs (merged by the scheduled job) | Verified by the rotation. |
@@ -32,7 +70,7 @@ is the release identifier. Record each release here when it ships, with how it w
 | 2026-10-29 | `bef6577c88298ff753254d3dd4d6162138511c71` | #68 | Passbook redesign, iteration 1 | Smoke test of key routes after deploy. |
 | 2026-10-29 | `5d869fc` | #67 | Last release before any redesign | n/a |
 
-**Current production: `02d79ad` (PR #93). Rollback point: `1fb967d`** (PR #92, the rotation's 2026-11-12 release; rolling back to it undoes only the PR #93 FAQs, corrections and click tracking).
+**Current production: `36e3b3f` (PR #131, docs only). Rollback point: `e6d6efc`** (PR #130, the rotation's 2026-12-21 release; the last commit that changed what readers see).
 
 ## How to roll back
 
