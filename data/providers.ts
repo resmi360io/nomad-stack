@@ -310,8 +310,10 @@ export const PROVIDERS: Provider[] = [
       },
       // INR and COP read from Wise's own quote endpoint on 2026-09-25, payIn BALANCE and
       // payOut BANK_TRANSFER, which is the case these corridors price. Wise does NOT publish
-      // a USD to INR conversion fee anywhere: wise.com/in/pricing/business/receive says only
-      // "Our conversion fee depends on the currency". No 0.25% appears on wise.com/in/business,
+      // a USD to INR conversion fee for INDIA BUSINESS accounts: wise.com/in/pricing/business/receive
+      // says only "Our conversion fee depends on the currency". Its US send page does price USD to INR
+      // from a Wise balance (4.77 on 1,000, 8.96 on 2,000, 21.50 on 5,000 USD, read 2026-12-25), but
+      // that is a US sender's product, so it neither confirms nor refutes this row. No 0.25% appears on wise.com/in/business,
       // /in/pricing/business or /in/pricing/receive as of 2026-11-20. The endpoint is the only
       // source for this figure, and per AGENTS.md an endpoint figure is not a published price.
       //   INR RE-DERIVED 2026-09-25 with the INDIA BUSINESS PROFILE, which is the parameter set
