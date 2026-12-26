@@ -96,6 +96,14 @@ export const LISTED_ROUTES: ListedRoute[] = [
     routeType: 'recipient-account',
     summary: "GrabrFi's own help centre lists Georgia among the countries where it opens accounts, but another of its articles leaves it out and its fee schedule lists no lari withdrawal, so we have not confirmed or priced this route.",
   },
+  {
+    country: 'PT',
+    provider: 'grabrfi',
+    name: 'GrabrFi',
+    status: 'unverified',
+    routeType: 'recipient-account',
+    summary: 'GrabrFi lists Portugal among the countries where it opens accounts, but it says SWIFT transfers are not available to residents of the European Economic Area and it lists no euro withdrawal, so we have not confirmed a direct way to a Portuguese bank account and do not price it.',
+  },
 ];
 
 export function listedRoutesFor(country: CountryCode): ListedRoute[] {
