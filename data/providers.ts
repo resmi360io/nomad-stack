@@ -310,8 +310,10 @@ export const PROVIDERS: Provider[] = [
       },
       // INR and COP read from Wise's own quote endpoint on 2026-09-25, payIn BALANCE and
       // payOut BANK_TRANSFER, which is the case these corridors price. Wise does NOT publish
-      // a USD to INR conversion fee anywhere: wise.com/in/pricing/business/receive says only
-      // "Our conversion fee depends on the currency". No 0.25% appears on wise.com/in/business,
+      // a USD to INR conversion fee for INDIA BUSINESS accounts: wise.com/in/pricing/business/receive
+      // says only "Our conversion fee depends on the currency". Its US send page does price USD to INR
+      // from a Wise balance (4.77 on 1,000, 8.96 on 2,000, 21.50 on 5,000 USD, read 2026-12-25), but
+      // that is a US sender's product, so it neither confirms nor refutes this row. No 0.25% appears on wise.com/in/business,
       // /in/pricing/business or /in/pricing/receive as of 2026-11-20. The endpoint is the only
       // source for this figure, and per AGENTS.md an endpoint figure is not a published price.
       //   INR RE-DERIVED 2026-09-25 with the INDIA BUSINESS PROFILE, which is the parameter set
@@ -1514,7 +1516,7 @@ export const PROVIDERS: Provider[] = [
         typicalHours: 24,
         // westernunion.com/us/en/send-money-to-mexico.html, read 2026-11-17: "$2,750 for receiving in a bank account, or the
         // equivalent in Mexican pesos, by person, transaction or day". calculate() prices a larger send as one transfer but
-        // leaves it unranked (status 'over-cap'). The first-transfer promotion on the page was set to end on 15 December; still shown, with no standard fee, on 2026-12-15.
+        // leaves it unranked (status 'over-cap'). The bank account and wallet promotion was set to end on 15 December 2026 (promotion.html still lists that expiry on 2026-12-22); on 2026-12-22 the Mexico page instead showed a new customer $0 fee on a first online transfer, with no end date and no standard fee.
         maxAmount: 2750,
         fxMarkupEstimated: true,
         notes: 'Strong US→MX network; near-instant cash pickup available',

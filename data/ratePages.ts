@@ -91,7 +91,7 @@ export const RATE_PAGES: RatePage[] = [
       {
         q: 'Did Payoneer add a 3% withdrawal fee in Pakistan?',
         a:
-          'Possibly, but we cannot confirm it for Pakistan. Pakistani press reported a 3% withdrawal fee in May 2025, and Payoneer\'s help centre has a fee update article that lists 3% of the transaction amount for a withdrawal to a bank account in a different currency, or in a currency that is not your local one. That article\'s table changes with the country you select, and Payoneer says the date a change takes effect does too. With no country selected, its 3% withdrawal rows show 20 October 2024, and we could not see which of its rows, if any, apply to Pakistan. The reports said withdrawals to a bank account in a foreign currency, such as dollars, euros or pounds, and transfers to third-party bank accounts, now carry a flat 3%. Profit, citing The Express Tribune, added that Payoneer\'s currency conversion fees stayed in place with the new charges on top, and none of the reports we read said the 3% applies to a withdrawal converted to rupees. Profit also reported that Payoneer had not issued a statement, and none of the other outlets we read quoted Payoneer at all. A 3% charge would sit inside the 1.2% to 4% band in Payoneer\'s fee schedule, last updated 1 January 2026, and at the top of the 0.5% to 3% range in Payoneer\'s Pakistan article, which gives that range in its FAQ and 1.2% to 4% in its summary, but it is 0.4 points above the 2.6% our table uses, so if it applies to your rupee withdrawals you will net a little less than the table shows. If you withdraw dollars to a dollar account, read the fee on the withdrawal screen before you confirm.',
+          'Possibly, but we cannot confirm it for Pakistan. Pakistani press reported a 3% withdrawal fee in May 2025, and Payoneer\'s help centre has a fee update article that lists 3% of the transaction amount for a withdrawal to a bank account in a different currency, or in a currency that is not your local one. That article\'s table changes with the country you select, and Payoneer says the date a change takes effect does too. With no country selected, its 3% withdrawal rows show 20 October 2024, and we could not see which of its rows, if any, apply to Pakistan. The reports said withdrawals to a bank account in a foreign currency, such as dollars, euros or pounds, and transfers to third-party bank accounts, now carry a flat 3%. Profit, citing The Express Tribune, added that Payoneer\'s currency conversion fees stayed in place with the new charges on top, and none of the reports we read said the 3% applies to a withdrawal converted to rupees. Profit also reported that Payoneer had not issued a statement, and none of the other outlets we read quoted Payoneer at all. A 3% charge would sit inside the 1.2% to 4% band in Payoneer\'s fee schedule, last updated 1 January 2026, and at the top of the 0.5% to 3% range in Payoneer\'s Pakistan article, which gives that range in its FAQ and 1.2% to 4% in its summary, but it is 0.4 points above the 2.6% our table uses, so if it applies to your rupee withdrawals you will net a little less than the table shows. If you withdraw dollars to a dollar account, read the fee on the withdrawal screen before you confirm. The 3% reported for withdrawals to a JazzCash wallet is a separate figure, covered in the JazzCash question on this page.',
       },
       {
         q: 'Why is the Payoneer exchange rate lower than the rate on Google?',
@@ -116,12 +116,12 @@ export const RATE_PAGES: RatePage[] = [
       {
         q: 'Which Pakistani banks does a Payoneer withdrawal reach?',
         a:
-          'Our Pakistan page records HBL, UBL, MCB and Meezan as working reliably, with HBL and Meezan having official real-time withdrawal integrations with Payoneer. There is also an announced Payoneer route to a JazzCash mobile wallet, marketed as near real time rather than the one to three days a bank withdrawal usually takes. Neither company publishes a clear fee for the wallet route and third-party guides disagree about what it costs, so check the fee and the rate quoted in your own account before using it. If you claim the 0.25% PSEB tax rate, confirm with your bank or tax adviser that a wallet withdrawal still gives you the documentation you need.',
+          'Our Pakistan page records HBL, UBL, MCB and Meezan as working reliably, with HBL and Meezan having official real-time withdrawal integrations with Payoneer. There is also an announced Payoneer route to a JazzCash mobile wallet, marketed as near real time. The Payoneer help centre says most bank withdrawals land the same day and some take up to 2 business days. For the wallet route, third-party guides that cite the JazzCash remittance page report a standard 3% Payoneer charge and no JazzCash charge to receive the money. We could not open that page to confirm it, so check the fee and the rate quoted in your own account before using it. If you claim the 0.25% PSEB tax rate, confirm with your bank or tax adviser that a wallet withdrawal still gives you the documentation you need.',
       },
       {
         q: 'What is the Payoneer to JazzCash dollar rate today?',
         a:
-          'There is no separate published rate for it. The JazzCash route is a Payoneer withdrawal to a mobile wallet instead of a bank, so the dollars are converted by Payoneer at its own rate, the same way as any rupee withdrawal, and neither company publishes a clear fee or rate for the wallet route. Third-party guides quote figures that disagree with each other. Before you use it, compare the rupee amount your Payoneer withdrawal screen shows for JazzCash with the amount it shows for your bank at the same moment. If the wallet amount is lower, the difference is the price of speed. Do not confuse this with the Request a Payment option in the JazzCash app. That sends your client a Payoneer payment link, and the money lands in your Payoneer account, not the wallet, so you still withdraw it afterwards.',
+          'There is no separate published rate for it. The JazzCash route is a Payoneer withdrawal to a mobile wallet instead of a bank, so the dollars are converted by Payoneer at its own rate, the same way as any rupee withdrawal, and we found no published rate from either company for the wallet route. The fee is reported rather than confirmed. We could not open the JazzCash remittance page, but three third-party guides that cite it, checked between October and December 2026, say it puts the standard Payoneer charge at 3%, with no JazzCash charge to receive the money. A sponsored article from January 2020 said 2%. The three recent guides do not say whether the exchange rate margin is included in the 3%. Before you use it, compare the rupee amount your Payoneer withdrawal screen shows for JazzCash with the amount it shows for your bank at the same moment. If the wallet amount is lower, the difference is the price of speed. Do not confuse this with the Request a Payment option in the JazzCash app. That sends your client a Payoneer payment link, and the money lands in your Payoneer account, not the wallet, so you still withdraw it afterwards.',
       },
       {
         q: 'How often does this page update?',
@@ -130,7 +130,7 @@ export const RATE_PAGES: RatePage[] = [
       },
     ],
     publishedDate: '2026-10-26',
-    updatedDate: '2026-11-23',
+    updatedDate: '2026-12-28',
   },
   // Second page, on the same evidence rule as the first. GSC for 2026-07-29 to 2026-10-26 shows
   // the BDT corridor page already ranking for "payoneer dollar rate in bangladesh today" around
@@ -181,7 +181,7 @@ export const RATE_PAGES: RatePage[] = [
       {
         q: 'Does a Payoneer withdrawal count for the 2.5% freelancer incentive?',
         a:
-          'Only a withdrawal to a bank account can, because the incentive needs a Foreign Inward Remittance Certificate and only a bank issues one, so ask yours whether it will do so for a Payoneer withdrawal. Payoneer to bKash produces no certificate, and bKash\'s own Payoneer page says the government incentive does not apply to that service. Press reports of Bangladesh Bank\'s circular of 5 July 2026 put the rate at 2.5% for individual freelancers exporting software and IT-enabled services, for the year from 1 July 2026. These incentives are expected to be phased out around the country\'s graduation from least developed country status. That graduation had been due on 24 November 2026, but on 29 October 2026 the UN General Assembly extended Bangladesh\'s preparatory period, and press reports of the decision put the new date at 24 November 2029. Check the current position with your bank before counting on it.',
+          'Only a withdrawal to a bank account can, because the incentive needs a Foreign Inward Remittance Certificate and only a bank issues one, so ask yours whether it will do so for a Payoneer withdrawal. Payoneer to bKash produces no certificate, and bKash\'s own Payoneer page says the government incentive does not apply to that service. Bangladesh Bank\'s FEPD-1 Circular No. 17 of 5 July 2026 sets the rate at 2.5% for individual freelancers exporting software and IT-enabled services, for the year from 1 July 2026. These incentives are expected to be phased out around the country\'s graduation from least developed country status. That graduation had been due on 24 November 2026, but on 29 October 2026 the UN General Assembly extended Bangladesh\'s preparatory period, and press reports of the decision put the new date at 24 November 2029. Check the current position with your bank before counting on it.',
       },
       {
         q: 'How much can I send from Payoneer to bKash at once?',
@@ -195,6 +195,6 @@ export const RATE_PAGES: RatePage[] = [
       },
     ],
     publishedDate: '2026-10-26',
-    updatedDate: '2026-12-15',
+    updatedDate: '2026-12-22',
   },
 ];
