@@ -403,7 +403,7 @@ export const CORRIDORS: Corridor[] = [
     intro:
       'If you receive USD in the Philippines, you are in better shape than freelancers in most of the countries we cover. Wise is fully available in the Philippines, so you can hold a real USD balance with US ACH receiving details and convert to pesos at the mid-market rate for a conversion fee Wise shows before you confirm (we model about 0.65%, an estimate). GCash launched its own Virtual US Account in November 2025, putting USD receiving inside a wallet most Filipinos already carry. Payoneer remains the default for Upwork and Fiverr at roughly 3.6% all-in on our model, and PayPal, while everywhere, stacks a 4.4% receiving fee on top of a 3% currency conversion fee. One more thing worth knowing up front: there is no forced conversion rule. You can keep your dollars in a bank FCDU account or a multi-currency wallet and convert only when the rate suits you. One thing to read the comparison with: six providers are covered on this page, but only Wise, Payoneer, PayPal and a bank wire have enough fee data for us to price them, and several of those prices are estimates, marked as such in the table. GCash and Western Union are real receiving options here and are described below, but neither appears in the ranked table.',
     publishedDate: '2026-07-05',
-    updatedDate: '2026-12-24',
+    updatedDate: '2026-12-28',
     providers: [
       {
         slug: 'wise',
