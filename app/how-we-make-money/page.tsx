@@ -4,6 +4,7 @@ import { PROVIDERS } from '@/data/providers';
 import {
   AFFILIATE_STATUS,
   getLatestAffiliateUpdate,
+  HOW_WE_MAKE_MONEY_UPDATED,
   type AffiliateStatus,
 } from '@/data/affiliate-status';
 
@@ -27,7 +28,7 @@ export const metadata: Metadata = {
   },
 };
 
-const PAGE_UPDATED = '2026-10-30';
+const PAGE_UPDATED = HOW_WE_MAKE_MONEY_UPDATED;
 
 const pageJsonLd = {
   '@context': 'https://schema.org',

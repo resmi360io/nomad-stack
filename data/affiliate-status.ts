@@ -40,3 +40,6 @@ export function getLatestAffiliateUpdate(
     entries[0]?.lastUpdated ?? '',
   );
 }
+
+/** Page-level "Last updated" for /how-we-make-money (its prose and schema). Bump when the page copy changes. */
+export const HOW_WE_MAKE_MONEY_UPDATED = '2026-10-30';

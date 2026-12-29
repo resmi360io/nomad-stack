@@ -95,8 +95,25 @@ for (const p of b.paths) {
   }
   const hRemoved = x.headings.filter((h) => !y.headings.includes(h));
   const hAdded = y.headings.filter((h) => !x.headings.includes(h));
-  if (hRemoved.length) { d.headingsRemoved = hRemoved; report.protectedRegressions.push(`${p}: headings removed: ${hRemoved.join(' | ')}`); }
-  if (hAdded.length) d.headingsAdded = hAdded;
+  // A heading rewritten in place is a wording change, not a lost section. Snapshots do not tie a
+  // heading to its id, so the test is: the page lost no anchor id, and an added heading of the same
+  // level (the "H2 " prefix) can take the removed one's place. Anything left unpaired stays protected.
+  const idsLost = (x.ids ?? []).some((i) => !(y.ids ?? []).includes(i));
+  const level = (h) => h.split(' ')[0];
+  const freeAdded = [...hAdded];
+  const hChanged = [];
+  const hGone = [];
+  for (const h of hRemoved) {
+    // Pair only when the heading keeps its position among the headings of its level, so deleting one
+    // section and adding an unrelated one elsewhere is not read as a rename.
+    const ord = (list, n) => list.filter((m) => level(m) === level(n)).indexOf(n);
+    const at = idsLost ? -1 : freeAdded.findIndex((n) => level(n) === level(h) && ord(y.headings, n) === ord(x.headings, h));
+    if (at === -1) hGone.push(h);
+    else hChanged.push(`${h} => ${freeAdded.splice(at, 1)[0]}`);
+  }
+  if (hChanged.length) d.headingTextChanged = hChanged;
+  if (hGone.length) { d.headingsRemoved = hGone; report.protectedRegressions.push(`${p}: headings removed: ${hGone.join(' | ')}`); }
+  if (freeAdded.length) d.headingsAdded = freeAdded;
   const key = (l) => `${l.href}\u0000${l.text}\u0000${l.rel}`;
   const lb = new Set(x.links.map(key)), la = new Set(y.links.map(key));
   const show = (k) => k.split('\u0000').slice(0, 2).join(' :: ');
