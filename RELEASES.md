@@ -5,6 +5,14 @@ is the release identifier. Record each release here when it ships, with how it w
 
 | Date (UTC) | Commit on `main` | PR | What | Verified |
 |---|---|---|---|---|
+| 2026-12-29 | `9db41ee` | #140 | Rotation 2026-12-29: Bangladesh, Mexico and Poland corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-28 | `69edad0` | #138 | Rotation 2026-12-28: Pakistan and Argentina corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-27 | `fecce5d` | #137 | Rotation 2026-12-27: Thailand and South Africa corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-26 | `8fe0d41` | #136 | Rotation 2026-12-26: Portugal and Colombia corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-25 | `91ca7d4` | #135 | Rotation 2026-12-25: India corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-24 | `50b5497` | #134 | Rotation 2026-12-24: Philippines and Uzbekistan corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-23 | `864f248` | #133 | Rotation 2026-12-23: Nigeria and Brazil corrections | Verified by the rotation (merged by the scheduled job). |
+| 2026-12-22 | `612cc9e` | #132 | Rotation 2026-12-22: Bangladesh, Mexico, Poland | Verified by the rotation (merged by the scheduled job). |
 | 2026-12-22 | `36e3b3f` | #131 | SEO audit 2026-12-21 | Docs and tooling only, no page change. |
 | 2026-12-21 | `e6d6efc` | #130 | Rotation 2026-12-21: Pakistan, Indonesia, Argentina | Verified by the rotation (merged by the scheduled job). |
 | 2026-12-20 | `5bd1830` | #129 | Rotation 2026-12-20: Thailand, South Africa | Verified by the rotation (merged by the scheduled job). |
@@ -70,7 +78,7 @@ is the release identifier. Record each release here when it ships, with how it w
 | 2026-10-29 | `bef6577c88298ff753254d3dd4d6162138511c71` | #68 | Passbook redesign, iteration 1 | Smoke test of key routes after deploy. |
 | 2026-10-29 | `5d869fc` | #67 | Last release before any redesign | n/a |
 
-**Current production: `36e3b3f` (PR #131, docs only). Rollback point: `e6d6efc`** (PR #130, the rotation's 2026-12-21 release; the last commit that changed what readers see).
+**Current production: the merge of PR #139 (2026-12-29). Rollback point: `9db41ee`** (PR #140, the rotation's 2026-12-29 release).
 
 ## How to roll back
 

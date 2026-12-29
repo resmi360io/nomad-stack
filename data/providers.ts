@@ -2259,15 +2259,16 @@ export const PROVIDERS: Provider[] = [
     caveat: 'Priced on the ACH deposit fee only ($2 under $500, $4 at $500 or more). The conversion fee is not published, so the real cost is higher by an amount shown only in the app.',
   },
   // ─── Higlobe ───────────────────────────────────────────────────────────────
-  // Source: https://higlobe.com/pt-br/pricing (2026-09-24)
-  // Source: https://higlobe.com/pt-br/how-it-works (2026-09-24)
+  // Source: https://higlobe.com/pt-br/pricing (2026-12-29)
+  // Source: https://higlobe.com/pt-br (2026-12-29), for 0.3% with no IOF and no extra fees
+  // Source: https://higlobe.com/pt-br/how-it-works (2026-12-29), for ACH account details and Pix payout; no fee or IOF claim
 
   // MX added 2026-11-18 by owner decision as an UNRANKED row: the pricing page lists Mexico at
   // $0 and 0 bps, but the terms (23 October 2026, sections 1.9 and 2.3) say a spread is charged,
   // so the row carries missingCosts and never ranks or takes the badge. Removing missingCosts
   // would put Higlobe first at every amount on usd-to-mxn: that is ranking-moving and goes to the owner.
-  // Source: https://higlobe.com/pricing (2026-11-18)
-  // Source: https://higlobe.com/terms-and-conditions (2026-11-18)
+  // Source: https://higlobe.com/pricing (2026-12-29)
+  // Source: https://higlobe.com/terms-and-conditions (2026-12-29)
   {
     slug: 'higlobe',
     name: 'Higlobe',
@@ -2276,11 +2277,12 @@ export const PROVIDERS: Provider[] = [
     signupUrl: 'https://higlobe.com',
     affiliateLink: '',
     hasAffiliateProgram: false,
-    lastVerified: '2026-09-24',
+    lastVerified: '2026-12-29',
     supportedSourceCountries: ['US'],
     supportedDestinationCountries: ['BR', 'MX'],
     corridors: [
-      // Higlobe publishes a flat 0.2% spread for BRL, no transfer fee and no maintenance fee,
+      // Higlobe publishes a flat 0.3% spread for BRL (30 bps, read 2026-12-29; it was 0.2% on 2026-09-24, and
+      // /pt-br/withdraw and /articles-en/higlobe-vs-arq still said 0.2% on 2026-12-29), no transfer fee and no maintenance fee,
       // with volume described as unlimited and the quoted amount guaranteed before you confirm:
       // "O valor que você vê antes de confirmar sua transação é exatamente o que você receberá."
       // This is a published spread, so the row is NOT flagged estimated and can take the badge.
@@ -2291,9 +2293,9 @@ export const PROVIDERS: Provider[] = [
         destination: { country: 'BR', currency: 'BRL' },
         fixedFee: 0,
         percentageFee: 0,
-        fxMarkupBps: 20,
+        fxMarkupBps: 30,
         typicalHours: 24,
-        notes: '0.2% spread, no transfer fee, no monthly fee. US account number and routing number for ACH; payout to Brazil by Pix.',
+        notes: '0.3% spread, no transfer fee, no monthly fee. US account number and routing number for ACH; payout to Brazil by Pix.',
       },
       // Pricing page (2026-11-18): "Mexico (MXN) | MXN | $0 | 0 bps (0.00%) | No limits"; the Spanish pricing
       // page shows maintenance fee "$0" and spread "Gratis". No hours are published there. Terms 4.1: "In the vast
@@ -2317,11 +2319,11 @@ export const PROVIDERS: Provider[] = [
     fallbackFee: {
       fixedFee: 0,
       percentageFee: 0,
-      fxMarkupBps: 20,
+      fxMarkupBps: 30,
       typicalHours: 24,
       fxMarkupEstimated: true,
     },
-    notes: 'Higlobe gives a Brazilian resident their own US receiving account, an account number and a routing number to hand a US client, so the client pays by ordinary domestic ACH. Payout to Brazil goes out over Pix. It publishes a flat 0.2% spread for BRL with no transfer fee and no monthly fee, and states that the amount shown before you confirm is the amount you receive. That makes it the cheapest published number on this corridor by a clear margin. What we could not confirm: whether it onboards individuals on a CPF or requires a CNPJ, what onboarding asks for, and how it handles IOF and the contrato de câmbio. Check those before you move real volume.',
+    notes: 'Higlobe gives a Brazilian resident their own US receiving account, an account number and a routing number to hand a US client, so the client pays by ordinary domestic ACH. Payout to Brazil goes out over Pix. It publishes a flat 0.3% spread for BRL with no transfer fee and no monthly fee, and states that the amount shown before you confirm is the amount you receive. That makes it the cheapest published number on this corridor, ahead of the roughly 0.5% we estimate for Wise. What we could not confirm: whether it onboards individuals on a CPF or requires a CNPJ, what onboarding asks for, and how it handles IOF and the contrato de câmbio. Check those before you move real volume.',
     caveat: 'Higlobe publishes its spread per country on its pricing page, and its terms also say a spread is charged. Eligibility and onboarding requirements not verified.',
   },
 ];

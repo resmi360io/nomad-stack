@@ -620,6 +620,10 @@ watermark remover", and are ignored. What survives a sceptical read:
     corridor `updatedDate`, as its sitemap now does), then ship it with a REVIEW verdict. Also from that review: if item 35
     ships and the rotation calls REVIEW only when the diff exits 1 or a title changes, make `headingTextChanged` a trigger
     too, because the diff no longer exits 1 for an in-place heading rewrite. Effort S.
+    **2026-12-29: Higlobe shipped (owner approved).** Row and copy now 0.3% (verifier, reviewer `safe_to_apply: true` 10 approve,
+    4 amend, 1 added, REVIEW: SHIP WITH CHANGES, resolved). Order and badge unchanged; only the 17 US to Brazil quotes moved.
+    The cheapest-route FAQ and the PayPal gap (469) follow, and the copy says Higlobe's withdrawals page still showed 0.2%
+    (recheck on the next Brazil day). The Brazil "2027" title no longer waits on this. The Uzbekistan and Portugal holds stay open.
 39. [ ] **You, S, in the item 21 sitting:** rule out a crawl block from the Vercel Firewall. Evidence: on 2026-12-16 curl got a
     Vercel Security Checkpoint (403) on pages and `/robots.txt`, and `/sitemap.xml` returned 403 once on 2026-12-21; the
     Firewall showed Bot Protection Inactive, Custom Rules 0, System Mitigations Active, DDoS Mitigation 1.8k and a challenged
