@@ -1425,8 +1425,9 @@ export const PROVIDERS: Provider[] = [
     // confirmed ABSENT: GrabrFi publishes none, the rate is shown in-app and locked at
     // confirmation with the margin embedded. Two unknowns on the one provider this site earns
     // a referral commission from is not something to print a price for, so GrabrFi is unranked
-    // and appears as prose only on the corridor page. The US$10 bank rejection fee that other sources
-    // describe is NOT on the 2026-09-03 schedule (only a $1 misdirected ACH return fee); unconfirmed.
+    // and appears as prose only on the corridor page. The US$10 bank rejection fee is on GrabrFi's
+    // own withdrawal guide (help.grabrfi.com, read 2026-12-29), but its terms say a rejected withdrawal is refunded
+    // minus the withdrawal fee, and the 2026-11-27 schedule lists only a $1 misdirected ACH return fee.
     supportedDestinationCountries: ['US', 'GB', 'EU'],
     corridors: [],
     fallbackFee: {
@@ -1951,7 +1952,7 @@ export const PROVIDERS: Provider[] = [
       },
       // USD → Bangladeshi BDT bank account via SWIFT
       // TT buying rate typically 1–2% below mid-market; $35 flat + possible $15-30 correspondent deduction
-      // Formal route: generates FIRC needed for export cash incentive and ERQ account funding
+      // Formal route: the bank can certify the inward remittance, and part of it can fund an ERQ account. The certificate alone does not earn the export cash incentive (FE Circular 29/2021 para 3)
       {
         source: { country: 'US', currency: 'USD' },
         destination: { country: 'BD', currency: 'BDT' },
@@ -1960,7 +1961,7 @@ export const PROVIDERS: Provider[] = [
         fxMarkupBps: 150,
         fxMarkupEstimated: true,  // no bank publishes its inbound spread; this is an assumption
         typicalHours: 72,
-        notes: '$35 flat + TT buying rate ~1 to 2% below mid-market; generates FIRC for export incentive claims.',
+        notes: '$35 flat + TT buying rate ~1 to 2% below mid-market; your bank can certify it as an inward remittance.',
       },
       // USD → Nigerian NGN bank account via SWIFT
       // Nigerian banks (GTBank, Access Bank, Zenith) convert at NFEM window rate + ~2% spread
