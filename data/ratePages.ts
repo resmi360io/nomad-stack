@@ -181,7 +181,7 @@ export const RATE_PAGES: RatePage[] = [
       {
         q: 'Does a Payoneer withdrawal count for the 2.5% freelancer incentive?',
         a:
-          'Only a withdrawal to a bank account can, because the incentive needs a Foreign Inward Remittance Certificate and only a bank issues one, so ask yours whether it will do so for a Payoneer withdrawal. Payoneer to bKash produces no certificate, and bKash\'s own Payoneer page says the government incentive does not apply to that service. Bangladesh Bank\'s FEPD-1 Circular No. 17 of 5 July 2026 sets the rate at 2.5% for individual freelancers exporting software and IT-enabled services, for the year from 1 July 2026. These incentives are expected to be phased out around the country\'s graduation from least developed country status. That graduation had been due on 24 November 2026, but on 29 October 2026 the UN General Assembly extended Bangladesh\'s preparatory period, and press reports of the decision put the new date at 24 November 2029. Check the current position with your bank before counting on it.',
+          'Only a withdrawal to a bank account can, and it is not automatic. The 2021 Bangladesh Bank conditions for individual freelancers, which its circulars of July and December 2026 keep in force, ask for income from an online marketplace recognised by the ICT Division, such as Upwork or Fiverr, a certified application made within 360 days of the money arriving, and a government freelancer ID card. Payment from a direct client is not covered by that wording, so ask your bank before counting on it. Do not count on Payoneer to bKash for this: the certificate banks can issue for wallet money is for income tax purposes only, and bKash\'s own Payoneer page says the government incentive does not apply to that service. Bangladesh Bank\'s FEPD-1 Circular No. 17 of 5 July 2026 sets the rate at 2.5% for individual freelancers exporting software and IT-enabled services, for the year from 1 July 2026. These incentives are expected to be phased out around the country\'s graduation from least developed country status. That graduation had been due on 24 November 2026, but on 29 October 2026 the UN General Assembly extended Bangladesh\'s preparatory period, and press reports of the decision put the new date at 24 November 2029. Check the current position with your bank before counting on it.',
       },
       {
         q: 'How much can I send from Payoneer to bKash at once?',
@@ -195,6 +195,6 @@ export const RATE_PAGES: RatePage[] = [
       },
     ],
     publishedDate: '2026-10-26',
-    updatedDate: '2026-12-22',
+    updatedDate: '2026-12-29',
   },
 ];
