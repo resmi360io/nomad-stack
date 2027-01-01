@@ -94,7 +94,7 @@ export const LISTED_ROUTES: ListedRoute[] = [
     name: 'GrabrFi',
     status: 'unverified',
     routeType: 'recipient-account',
-    summary: "GrabrFi's own help centre lists Georgia among the countries where it opens accounts, but another of its articles leaves it out and its fee schedule lists no lari withdrawal, so we have not confirmed or priced this route.",
+    summary: "We did not find Georgia on GrabrFi's list of countries where it opens accounts when we read it on 1 January 2027, and its fee schedule lists no lari withdrawal, so we have not confirmed or priced this route.",
   },
   {
     country: 'PT',
